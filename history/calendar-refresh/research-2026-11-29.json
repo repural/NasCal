@@ -1,0 +1,1964 @@
+{
+  "asOf": "2026-11-29",
+  "checkedAt": "2026-11-29T03:46:35Z",
+  "collectorTimestamp": "2026-10-10T10:11:31.811Z",
+  "sourceHealth": "Collector stale: MarketWatch 401, BLS and PMI 403; other ok flags apply only to October 10. BLS December page independently accessible today.",
+  "proposals": [],
+  "announcements": "October 9 SCF only, not a current surprise",
+  "nextFlashPmi": {
+    "present": true,
+    "date": "2026-12-16",
+    "timeET": "09:45",
+    "officialDateVerified": false,
+    "requiresReview": true,
+    "publisherEndpointsStatus": 403,
+    "secondaryCorroboration": "https://traderinput.com/terminal/macro/calendar/"
+  },
+  "added": [
+    "2026-11-30-MSCI REBALANCE",
+    "2026-12-01-HUANG HOUSE",
+    "2026-12-02-TETER HOUSE",
+    "2026-12-03-HUANG SENATE",
+    "2026-12-02-ADP",
+    "2026-12-01-MRVL Earnings",
+    "2026-12-02-CRM Earnings",
+    "2026-12-02-SNOW Earnings",
+    "2026-11-28-SAUDI ENERGY UPDATE"
+  ],
+  "sources": {
+    "house": "https://foreignaffairs.house.gov/news/press-releases/jensen-huang-and-nvidia-agree-to-appear-before-congress",
+    "senate": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls",
+    "msci": "https://www.msci.com/downloads/web/msci-com/indexes/quarterly-index-review/insights-from-msci-november-2026-index-review.pdf",
+    "saudi": "https://www.reuters.com/world/middle-east/saudi-arabia-intercepts-missiles-houthis-claim-attacks-riyadh-airport-energy-2026-11-28/",
+    "td": "https://economics.td.com/domains/economics.td.com/documents/reports/bottom-line/USBottomLine_20261127.pdf",
+    "wf": "https://externalcontent.blob.core.windows.net/pdfs/pdfs/WellsFargo25112026.pdf",
+    "jobs": "https://www.reuters.com/business/wall-st-week-ahead-sliding-stock-market-confronts-jobs-data-rate-view-next-tests-2026-11-27/",
+    "adp": "https://adpemploymentreport.com/subscribe.aspx",
+    "mrvl": "https://investor.marvell.com/news-events/press-releases/detail/1041/marvell-technology-inc-announces-conference-call-to-review-third-quarter-of-fiscal-year-2027-financial-results",
+    "mrvlguide": "https://investor.marvell.com/news-events/press-releases/detail/1031/marvell-technology-inc-reports-second-quarter-of-fiscal-year-2027-financial-results",
+    "crm": "https://investor.salesforce.com/news/news-details/2026/Salesforce-Announces-Date-of-Third-Quarter-Fiscal-2027-Earnings-Release-and-Webcast/default.aspx",
+    "crmguide": "https://investor.salesforce.com/news/news-details/2026/Salesforce-Delivers-Record-Second-Quarter-Fiscal-2027-Results/default.aspx",
+    "snow": "https://investors.snowflake.com/events-and-presentations/event-details/2026/Snowflake-Q3-FY27-Earnings/default.aspx",
+    "snowguide": "https://investors.snowflake.com/news/news-details/2026/Snowflake-Reports-Financial-Results-for-the-Second-Quarter-of-Fiscal-2027/default.aspx",
+    "pce": "https://www.bea.gov/data/personal-consumption-expenditures-price-index",
+    "pmi": "https://traderinput.com/terminal/macro/calendar/",
+    "pmiOfficial": "https://pmi.spglobal.com/Public/Release/ReleaseDates?language=en",
+    "opec": "https://www.opec.org/pr-detail/2033620-1-november-2026.html",
+    "fed": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+    "bls": "https://www.bls.gov/schedule/2026/12_sched.htm",
+    "earningsConsensus": "https://www.kiplinger.com/investing/stocks/17494/next-week-earnings-calendar-stocks"
+  },
+  "interpretationReview": [
+    {
+      "id": "2026-11-02-AAPL Earnings",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "decision": "Re-evaluated all three fields against current labor polls, persistent inflation, congressional scrutiny and energy escalation. Dated historical facts and still-valid conditional scenarios retained; no fresh consensus invented."
+    },
+    {
+      "id": "2026-11-02-ISM MFG",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "decision": "Re-evaluated all three fields against current labor polls, persistent inflation, congressional scrutiny and energy escalation. Dated historical facts and still-valid conditional scenarios retained; no fresh consensus invented."
+    },
+    {
+      "id": "2026-11-02-PLTR Earnings",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "decision": "Re-evaluated all three fields against current labor polls, persistent inflation, congressional scrutiny and energy escalation. Dated historical facts and still-valid conditional scenarios retained; no fresh consensus invented."
+    },
+    {
+      "id": "2026-11-02-SLOOS",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "decision": "Re-evaluated all three fields against current labor polls, persistent inflation, congressional scrutiny and energy escalation. Dated historical facts and still-valid conditional scenarios retained; no fresh consensus invented."
+    },
+    {
+      "id": "2026-11-02-SP MFG FINAL",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "decision": "Re-evaluated all three fields against current labor polls, persistent inflation, congressional scrutiny and energy escalation. Dated historical facts and still-valid conditional scenarios retained; no fresh consensus invented."
+    },
+    {
+      "id": "2026-11-02-TREASURY BORROWING",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "decision": "Re-evaluated all three fields against current labor polls, persistent inflation, congressional scrutiny and energy escalation. Dated historical facts and still-valid conditional scenarios retained; no fresh consensus invented."
+    },
+    {
+      "id": "2026-11-03-AMD Earnings",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "decision": "Re-evaluated all three fields against current labor polls, persistent inflation, congressional scrutiny and energy escalation. Dated historical facts and still-valid conditional scenarios retained; no fresh consensus invented."
+    },
+    {
+      "id": "2026-11-03-JOLTS",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "decision": "Re-evaluated all three fields against current labor polls, persistent inflation, congressional scrutiny and energy escalation. Dated historical facts and still-valid conditional scenarios retained; no fresh consensus invented."
+    },
+    {
+      "id": "2026-11-03-MIDTERMS",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "decision": "Re-evaluated all three fields against current labor polls, persistent inflation, congressional scrutiny and energy escalation. Dated historical facts and still-valid conditional scenarios retained; no fresh consensus invented."
+    },
+    {
+      "id": "2026-11-03-SMCI Earnings",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "decision": "Re-evaluated all three fields against current labor polls, persistent inflation, congressional scrutiny and energy escalation. Dated historical facts and still-valid conditional scenarios retained; no fresh consensus invented."
+    },
+    {
+      "id": "2026-11-04-ADP",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "decision": "Re-evaluated all three fields against current labor polls, persistent inflation, congressional scrutiny and energy escalation. Dated historical facts and still-valid conditional scenarios retained; no fresh consensus invented."
+    },
+    {
+      "id": "2026-11-04-ARM Earnings",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "decision": "Re-evaluated all three fields against current labor polls, persistent inflation, congressional scrutiny and energy escalation. Dated historical facts and still-valid conditional scenarios retained; no fresh consensus invented."
+    },
+    {
+      "id": "2026-11-04-ISM SERVICES",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "decision": "Re-evaluated all three fields against current labor polls, persistent inflation, congressional scrutiny and energy escalation. Dated historical facts and still-valid conditional scenarios retained; no fresh consensus invented."
+    },
+    {
+      "id": "2026-11-04-QCOM Earnings",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "decision": "Re-evaluated all three fields against current labor polls, persistent inflation, congressional scrutiny and energy escalation. Dated historical facts and still-valid conditional scenarios retained; no fresh consensus invented."
+    },
+    {
+      "id": "2026-11-04-SP SERVICES FINAL",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "decision": "Re-evaluated all three fields against current labor polls, persistent inflation, congressional scrutiny and energy escalation. Dated historical facts and still-valid conditional scenarios retained; no fresh consensus invented."
+    },
+    {
+      "id": "2026-11-04-TREASURY REFUNDING",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "decision": "Re-evaluated all three fields against current labor polls, persistent inflation, congressional scrutiny and energy escalation. Dated historical facts and still-valid conditional scenarios retained; no fresh consensus invented."
+    },
+    {
+      "id": "2026-11-05-CLAIMS",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "decision": "Re-evaluated all three fields against current labor polls, persistent inflation, congressional scrutiny and energy escalation. Dated historical facts and still-valid conditional scenarios retained; no fresh consensus invented."
+    },
+    {
+      "id": "2026-11-05-H200 IMPORT DELAYS",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "decision": "Re-evaluated all three fields against current labor polls, persistent inflation, congressional scrutiny and energy escalation. Dated historical facts and still-valid conditional scenarios retained; no fresh consensus invented."
+    },
+    {
+      "id": "2026-11-05-HORMUZ INCIDENTS",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "decision": "Re-evaluated all three fields against current labor polls, persistent inflation, congressional scrutiny and energy escalation. Dated historical facts and still-valid conditional scenarios retained; no fresh consensus invented."
+    },
+    {
+      "id": "2026-11-05-PRODUCTIVITY",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "decision": "Re-evaluated all three fields against current labor polls, persistent inflation, congressional scrutiny and energy escalation. Dated historical facts and still-valid conditional scenarios retained; no fresh consensus invented."
+    },
+    {
+      "id": "2026-11-06-CHINA IMPLEMENTATION",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "decision": "Re-evaluated all three fields against current labor polls, persistent inflation, congressional scrutiny and energy escalation. Dated historical facts and still-valid conditional scenarios retained; no fresh consensus invented."
+    },
+    {
+      "id": "2026-11-06-JOBS",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "decision": "Re-evaluated all three fields against current labor polls, persistent inflation, congressional scrutiny and energy escalation. Dated historical facts and still-valid conditional scenarios retained; no fresh consensus invented."
+    },
+    {
+      "id": "2026-11-06-MICH PRE",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "decision": "Re-evaluated all three fields against current labor polls, persistent inflation, congressional scrutiny and energy escalation. Dated historical facts and still-valid conditional scenarios retained; no fresh consensus invented."
+    },
+    {
+      "id": "2026-11-07-IRON GATE",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "decision": "Re-evaluated all three fields against current labor polls, persistent inflation, congressional scrutiny and energy escalation. Dated historical facts and still-valid conditional scenarios retained; no fresh consensus invented."
+    },
+    {
+      "id": "2026-11-09-AI CHIP EXPORT PUSH",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "decision": "Re-evaluated all three fields against current labor polls, persistent inflation, congressional scrutiny and energy escalation. Dated historical facts and still-valid conditional scenarios retained; no fresh consensus invented."
+    },
+    {
+      "id": "2026-11-09-BIS EXTENSION",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "decision": "Re-evaluated all three fields against current labor polls, persistent inflation, congressional scrutiny and energy escalation. Dated historical facts and still-valid conditional scenarios retained; no fresh consensus invented."
+    },
+    {
+      "id": "2026-11-09-CHINA PPI",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "decision": "Re-evaluated all three fields against current labor polls, persistent inflation, congressional scrutiny and energy escalation. Dated historical facts and still-valid conditional scenarios retained; no fresh consensus invented."
+    },
+    {
+      "id": "2026-11-09-UST 3Y",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "decision": "Re-evaluated all three fields against current labor polls, persistent inflation, congressional scrutiny and energy escalation. Dated historical facts and still-valid conditional scenarios retained; no fresh consensus invented."
+    },
+    {
+      "id": "2026-11-10-BOWMAN CFR",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "decision": "Re-evaluated all three fields against current labor polls, persistent inflation, congressional scrutiny and energy escalation. Dated historical facts and still-valid conditional scenarios retained; no fresh consensus invented."
+    },
+    {
+      "id": "2026-11-10-BOWMAN OUTLOOK",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "decision": "Re-evaluated all three fields against current labor polls, persistent inflation, congressional scrutiny and energy escalation. Dated historical facts and still-valid conditional scenarios retained; no fresh consensus invented."
+    },
+    {
+      "id": "2026-11-10-CHINA TARIFF STAY",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "decision": "Re-evaluated all three fields against current labor polls, persistent inflation, congressional scrutiny and energy escalation. Dated historical facts and still-valid conditional scenarios retained; no fresh consensus invented."
+    },
+    {
+      "id": "2026-11-10-CPI",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "negative"
+      ],
+      "decision": "Updated for newly verified poll, dated institutional event, or current transmission risk."
+    },
+    {
+      "id": "2026-11-10-CRWV Earnings",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "decision": "Re-evaluated all three fields against current labor polls, persistent inflation, congressional scrutiny and energy escalation. Dated historical facts and still-valid conditional scenarios retained; no fresh consensus invented."
+    },
+    {
+      "id": "2026-11-10-SECTION 301 EXCLUSIONS",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "decision": "Re-evaluated all three fields against current labor polls, persistent inflation, congressional scrutiny and energy escalation. Dated historical facts and still-valid conditional scenarios retained; no fresh consensus invented."
+    },
+    {
+      "id": "2026-11-10-TSMC Sales",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "decision": "Re-evaluated all three fields against current labor polls, persistent inflation, congressional scrutiny and energy escalation. Dated historical facts and still-valid conditional scenarios retained; no fresh consensus invented."
+    },
+    {
+      "id": "2026-11-10-UST 10Y",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "negative"
+      ],
+      "decision": "Updated for newly verified poll, dated institutional event, or current transmission risk."
+    },
+    {
+      "id": "2026-11-10-WALLER OUTLOOK",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "decision": "Re-evaluated all three fields against current labor polls, persistent inflation, congressional scrutiny and energy escalation. Dated historical facts and still-valid conditional scenarios retained; no fresh consensus invented."
+    },
+    {
+      "id": "2026-11-11-CHINA RARE EARTH STAY",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "decision": "Re-evaluated all three fields against current labor polls, persistent inflation, congressional scrutiny and energy escalation. Dated historical facts and still-valid conditional scenarios retained; no fresh consensus invented."
+    },
+    {
+      "id": "2026-11-11-VETERANS BOND CLOSE",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "decision": "Re-evaluated all three fields against current labor polls, persistent inflation, congressional scrutiny and energy escalation. Dated historical facts and still-valid conditional scenarios retained; no fresh consensus invented."
+    },
+    {
+      "id": "2026-11-12-AMAT Earnings",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "decision": "Re-evaluated all three fields against current labor polls, persistent inflation, congressional scrutiny and energy escalation. Dated historical facts and still-valid conditional scenarios retained; no fresh consensus invented."
+    },
+    {
+      "id": "2026-11-12-BARR AI",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "decision": "Re-evaluated all three fields against current labor polls, persistent inflation, congressional scrutiny and energy escalation. Dated historical facts and still-valid conditional scenarios retained; no fresh consensus invented."
+    },
+    {
+      "id": "2026-11-12-CLAIMS",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "decision": "Re-evaluated all three fields against current labor polls, persistent inflation, congressional scrutiny and energy escalation. Dated historical facts and still-valid conditional scenarios retained; no fresh consensus invented."
+    },
+    {
+      "id": "2026-11-12-NVDA CEO TRANSITION",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "decision": "Re-evaluated all three fields against current labor polls, persistent inflation, congressional scrutiny and energy escalation. Dated historical facts and still-valid conditional scenarios retained; no fresh consensus invented."
+    },
+    {
+      "id": "2026-11-12-NVDA TRADE OVERSIGHT",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "decision": "Re-evaluated all three fields against current labor polls, persistent inflation, congressional scrutiny and energy escalation. Dated historical facts and still-valid conditional scenarios retained; no fresh consensus invented."
+    },
+    {
+      "id": "2026-11-12-UST 30Y",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "decision": "Re-evaluated all three fields against current labor polls, persistent inflation, congressional scrutiny and energy escalation. Dated historical facts and still-valid conditional scenarios retained; no fresh consensus invented."
+    },
+    {
+      "id": "2026-11-13-JEFFERSON PRODUCTIVITY",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "decision": "Re-evaluated all three fields against current labor polls, persistent inflation, congressional scrutiny and energy escalation. Dated historical facts and still-valid conditional scenarios retained; no fresh consensus invented."
+    },
+    {
+      "id": "2026-11-13-PPI",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "decision": "Re-evaluated all three fields against current labor polls, persistent inflation, congressional scrutiny and energy escalation. Dated historical facts and still-valid conditional scenarios retained; no fresh consensus invented."
+    },
+    {
+      "id": "2026-11-15-CHINA AI CONSULTATION",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "decision": "Re-evaluated all three fields against current labor polls, persistent inflation, congressional scrutiny and energy escalation. Dated historical facts and still-valid conditional scenarios retained; no fresh consensus invented."
+    },
+    {
+      "id": "2026-11-16-ASEAN SUMMIT",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "decision": "Re-evaluated all three fields against current labor polls, persistent inflation, congressional scrutiny and energy escalation. Dated historical facts and still-valid conditional scenarios retained; no fresh consensus invented."
+    },
+    {
+      "id": "2026-11-16-FED AI HEARING",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "decision": "Re-evaluated all three fields against current labor polls, persistent inflation, congressional scrutiny and energy escalation. Dated historical facts and still-valid conditional scenarios retained; no fresh consensus invented."
+    },
+    {
+      "id": "2026-11-17-IND PROD",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "expects"
+      ],
+      "decision": "Updated for newly verified poll, dated institutional event, or current transmission risk."
+    },
+    {
+      "id": "2026-11-17-NVDA Earnings",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "decision": "Re-evaluated all three fields against current labor polls, persistent inflation, congressional scrutiny and energy escalation. Dated historical facts and still-valid conditional scenarios retained; no fresh consensus invented."
+    },
+    {
+      "id": "2026-11-17-NVDA RECORDS RESPONSE",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "decision": "Re-evaluated all three fields against current labor polls, persistent inflation, congressional scrutiny and energy escalation. Dated historical facts and still-valid conditional scenarios retained; no fresh consensus invented."
+    },
+    {
+      "id": "2026-11-17-Retail",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "decision": "Re-evaluated all three fields against current labor polls, persistent inflation, congressional scrutiny and energy escalation. Dated historical facts and still-valid conditional scenarios retained; no fresh consensus invented."
+    },
+    {
+      "id": "2026-11-18-APEC",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "decision": "Re-evaluated all three fields against current labor polls, persistent inflation, congressional scrutiny and energy escalation. Dated historical facts and still-valid conditional scenarios retained; no fresh consensus invented."
+    },
+    {
+      "id": "2026-11-18-FOMC MINUTES",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "decision": "Re-evaluated all three fields against current labor polls, persistent inflation, congressional scrutiny and energy escalation. Dated historical facts and still-valid conditional scenarios retained; no fresh consensus invented."
+    },
+    {
+      "id": "2026-11-18-NVDA HOUSE BRIEFING",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "decision": "Updated for newly verified poll, dated institutional event, or current transmission risk."
+    },
+    {
+      "id": "2026-11-18-UST 20Y",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "decision": "Re-evaluated all three fields against current labor polls, persistent inflation, congressional scrutiny and energy escalation. Dated historical facts and still-valid conditional scenarios retained; no fresh consensus invented."
+    },
+    {
+      "id": "2026-11-19-ANT IPO",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "decision": "Re-evaluated all three fields against current labor polls, persistent inflation, congressional scrutiny and energy escalation. Dated historical facts and still-valid conditional scenarios retained; no fresh consensus invented."
+    },
+    {
+      "id": "2026-11-19-APEC TRILATERAL",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "decision": "Re-evaluated all three fields against current labor polls, persistent inflation, congressional scrutiny and energy escalation. Dated historical facts and still-valid conditional scenarios retained; no fresh consensus invented."
+    },
+    {
+      "id": "2026-11-19-APEC XI BILATERAL",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "decision": "Re-evaluated all three fields against current labor polls, persistent inflation, congressional scrutiny and energy escalation. Dated historical facts and still-valid conditional scenarios retained; no fresh consensus invented."
+    },
+    {
+      "id": "2026-11-19-BIS REMOTE ACCESS",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "decision": "Re-evaluated all three fields against current labor polls, persistent inflation, congressional scrutiny and energy escalation. Dated historical facts and still-valid conditional scenarios retained; no fresh consensus invented."
+    },
+    {
+      "id": "2026-11-19-CLAIMS",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "decision": "Re-evaluated all three fields against current labor polls, persistent inflation, congressional scrutiny and energy escalation. Dated historical facts and still-valid conditional scenarios retained; no fresh consensus invented."
+    },
+    {
+      "id": "2026-11-20-EU UK SUMMIT",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "decision": "Re-evaluated all three fields against current labor polls, persistent inflation, congressional scrutiny and energy escalation. Dated historical facts and still-valid conditional scenarios retained; no fresh consensus invented."
+    },
+    {
+      "id": "2026-11-20-IRAN OIL TRUSTEES",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "decision": "Re-evaluated all three fields against current labor polls, persistent inflation, congressional scrutiny and energy escalation. Dated historical facts and still-valid conditional scenarios retained; no fresh consensus invented."
+    },
+    {
+      "id": "2026-11-20-MICH FIN",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "decision": "Re-evaluated all three fields against current labor polls, persistent inflation, congressional scrutiny and energy escalation. Dated historical facts and still-valid conditional scenarios retained; no fresh consensus invented."
+    },
+    {
+      "id": "2026-11-20-NVDA SEC PROBE",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "decision": "Re-evaluated all three fields against current labor polls, persistent inflation, congressional scrutiny and energy escalation. Dated historical facts and still-valid conditional scenarios retained; no fresh consensus invented."
+    },
+    {
+      "id": "2026-11-20-OPEX",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "decision": "Re-evaluated all three fields against current labor polls, persistent inflation, congressional scrutiny and energy escalation. Dated historical facts and still-valid conditional scenarios retained; no fresh consensus invented."
+    },
+    {
+      "id": "2026-11-20-OVERSEAS DATA CENTERS",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "decision": "Re-evaluated all three fields against current labor polls, persistent inflation, congressional scrutiny and energy escalation. Dated historical facts and still-valid conditional scenarios retained; no fresh consensus invented."
+    },
+    {
+      "id": "2026-11-20-US CHINA CHIP REMARKS",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "decision": "Re-evaluated all three fields against current labor polls, persistent inflation, congressional scrutiny and energy escalation. Dated historical facts and still-valid conditional scenarios retained; no fresh consensus invented."
+    },
+    {
+      "id": "2026-11-21-BAHRAIN ATTACK",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "decision": "Re-evaluated all three fields against current labor polls, persistent inflation, congressional scrutiny and energy escalation. Dated historical facts and still-valid conditional scenarios retained; no fresh consensus invented."
+    },
+    {
+      "id": "2026-11-21-HORMUZ TANKER ATTACKS",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "decision": "Re-evaluated all three fields against current labor polls, persistent inflation, congressional scrutiny and energy escalation. Dated historical facts and still-valid conditional scenarios retained; no fresh consensus invented."
+    },
+    {
+      "id": "2026-11-22-CHINA FCC RESPONSE",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "decision": "Re-evaluated all three fields against current labor polls, persistent inflation, congressional scrutiny and energy escalation. Dated historical facts and still-valid conditional scenarios retained; no fresh consensus invented."
+    },
+    {
+      "id": "2026-11-22-HORMUZ 219",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "decision": "Re-evaluated all three fields against current labor polls, persistent inflation, congressional scrutiny and energy escalation. Dated historical facts and still-valid conditional scenarios retained; no fresh consensus invented."
+    },
+    {
+      "id": "2026-11-23-CRWD Earnings",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "decision": "Re-evaluated all three fields against current labor polls, persistent inflation, congressional scrutiny and energy escalation. Dated historical facts and still-valid conditional scenarios retained; no fresh consensus invented."
+    },
+    {
+      "id": "2026-11-23-CRWD ZS MERGER",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "decision": "Re-evaluated all three fields against current labor polls, persistent inflation, congressional scrutiny and energy escalation. Dated historical facts and still-valid conditional scenarios retained; no fresh consensus invented."
+    },
+    {
+      "id": "2026-11-23-FLASH PMI",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "decision": "Re-evaluated all three fields against current labor polls, persistent inflation, congressional scrutiny and energy escalation. Dated historical facts and still-valid conditional scenarios retained; no fresh consensus invented."
+    },
+    {
+      "id": "2026-11-23-IRAN SHADOW BANKING",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "decision": "Re-evaluated all three fields against current labor polls, persistent inflation, congressional scrutiny and energy escalation. Dated historical facts and still-valid conditional scenarios retained; no fresh consensus invented."
+    },
+    {
+      "id": "2026-11-23-NVDA REINSTATEMENT",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "decision": "Re-evaluated all three fields against current labor polls, persistent inflation, congressional scrutiny and energy escalation. Dated historical facts and still-valid conditional scenarios retained; no fresh consensus invented."
+    },
+    {
+      "id": "2026-11-23-WILLIAMS OUTLOOK",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "decision": "Re-evaluated all three fields against current labor polls, persistent inflation, congressional scrutiny and energy escalation. Dated historical facts and still-valid conditional scenarios retained; no fresh consensus invented."
+    },
+    {
+      "id": "2026-11-23-ZS Earnings",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "decision": "Re-evaluated all three fields against current labor polls, persistent inflation, congressional scrutiny and energy escalation. Dated historical facts and still-valid conditional scenarios retained; no fresh consensus invented."
+    },
+    {
+      "id": "2026-11-24-301 CAPACITY REPORT",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "decision": "Re-evaluated all three fields against current labor polls, persistent inflation, congressional scrutiny and energy escalation. Dated historical facts and still-valid conditional scenarios retained; no fresh consensus invented."
+    },
+    {
+      "id": "2026-11-24-ADI Earnings",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "decision": "Re-evaluated all three fields against current labor polls, persistent inflation, congressional scrutiny and energy escalation. Dated historical facts and still-valid conditional scenarios retained; no fresh consensus invented."
+    },
+    {
+      "id": "2026-11-24-CONSUMER CONFIDENCE",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "decision": "Re-evaluated all three fields against current labor polls, persistent inflation, congressional scrutiny and energy escalation. Dated historical facts and still-valid conditional scenarios retained; no fresh consensus invented."
+    },
+    {
+      "id": "2026-11-24-DELL Earnings",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "decision": "Re-evaluated all three fields against current labor polls, persistent inflation, congressional scrutiny and energy escalation. Dated historical facts and still-valid conditional scenarios retained; no fresh consensus invented."
+    },
+    {
+      "id": "2026-11-24-IND PROD REVISION",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "decision": "Re-evaluated all three fields against current labor polls, persistent inflation, congressional scrutiny and energy escalation. Dated historical facts and still-valid conditional scenarios retained; no fresh consensus invented."
+    },
+    {
+      "id": "2026-11-25-301 CAPACITY PROPOSAL",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "decision": "Re-evaluated all three fields against current labor polls, persistent inflation, congressional scrutiny and energy escalation. Dated historical facts and still-valid conditional scenarios retained; no fresh consensus invented."
+    },
+    {
+      "id": "2026-11-25-BEIGE BOOK",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "decision": "Re-evaluated all three fields against current labor polls, persistent inflation, congressional scrutiny and energy escalation. Dated historical facts and still-valid conditional scenarios retained; no fresh consensus invented."
+    },
+    {
+      "id": "2026-11-25-CLAIMS",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "decision": "Re-evaluated all three fields against current labor polls, persistent inflation, congressional scrutiny and energy escalation. Dated historical facts and still-valid conditional scenarios retained; no fresh consensus invented."
+    },
+    {
+      "id": "2026-11-25-DURABLE GOODS",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "decision": "Re-evaluated all three fields against current labor polls, persistent inflation, congressional scrutiny and energy escalation. Dated historical facts and still-valid conditional scenarios retained; no fresh consensus invented."
+    },
+    {
+      "id": "2026-11-25-GDP",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "decision": "Re-evaluated all three fields against current labor polls, persistent inflation, congressional scrutiny and energy escalation. Dated historical facts and still-valid conditional scenarios retained; no fresh consensus invented."
+    },
+    {
+      "id": "2026-11-25-PCE",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "decision": "Re-evaluated all three fields against current labor polls, persistent inflation, congressional scrutiny and energy escalation. Dated historical facts and still-valid conditional scenarios retained; no fresh consensus invented."
+    },
+    {
+      "id": "2026-11-25-RED SEA PORT THREAT",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "decision": "Re-evaluated all three fields against current labor polls, persistent inflation, congressional scrutiny and energy escalation. Dated historical facts and still-valid conditional scenarios retained; no fresh consensus invented."
+    },
+    {
+      "id": "2026-11-25-UST 7Y",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "decision": "Re-evaluated all three fields against current labor polls, persistent inflation, congressional scrutiny and energy escalation. Dated historical facts and still-valid conditional scenarios retained; no fresh consensus invented."
+    },
+    {
+      "id": "2026-11-27-EARLY CLOSE",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "decision": "Re-evaluated all three fields against current labor polls, persistent inflation, congressional scrutiny and energy escalation. Dated historical facts and still-valid conditional scenarios retained; no fresh consensus invented."
+    },
+    {
+      "id": "2026-11-29-OPEC MINISTERIAL",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "decision": "Re-evaluated all three fields against current labor polls, persistent inflation, congressional scrutiny and energy escalation. Dated historical facts and still-valid conditional scenarios retained; no fresh consensus invented."
+    },
+    {
+      "id": "2026-11-29-OPEC VOLUNTARY",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "decision": "Re-evaluated all three fields against current labor polls, persistent inflation, congressional scrutiny and energy escalation. Dated historical facts and still-valid conditional scenarios retained; no fresh consensus invented."
+    },
+    {
+      "id": "2026-11-29-VIETNAM SECTION 301",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "decision": "Re-evaluated all three fields against current labor polls, persistent inflation, congressional scrutiny and energy escalation. Dated historical facts and still-valid conditional scenarios retained; no fresh consensus invented."
+    },
+    {
+      "id": "2026-11-30-CONGO COBALT",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "decision": "Re-evaluated all three fields against current labor polls, persistent inflation, congressional scrutiny and energy escalation. Dated historical facts and still-valid conditional scenarios retained; no fresh consensus invented."
+    },
+    {
+      "id": "2026-12-01-ISM MFG",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "decision": "Updated for newly verified poll, dated institutional event, or current transmission risk."
+    },
+    {
+      "id": "2026-12-01-JOLTS",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "expects"
+      ],
+      "decision": "Updated for newly verified poll, dated institutional event, or current transmission risk."
+    },
+    {
+      "id": "2026-12-01-SP MFG FINAL",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "decision": "Re-evaluated all three fields against current labor polls, persistent inflation, congressional scrutiny and energy escalation. Dated historical facts and still-valid conditional scenarios retained; no fresh consensus invented."
+    },
+    {
+      "id": "2026-12-03-CLAIMS",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "expects"
+      ],
+      "decision": "Updated for newly verified poll, dated institutional event, or current transmission risk."
+    },
+    {
+      "id": "2026-12-03-ISM SERVICES",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "decision": "Updated for newly verified poll, dated institutional event, or current transmission risk."
+    },
+    {
+      "id": "2026-12-03-SP SERVICES FINAL",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "decision": "Re-evaluated all three fields against current labor polls, persistent inflation, congressional scrutiny and energy escalation. Dated historical facts and still-valid conditional scenarios retained; no fresh consensus invented."
+    },
+    {
+      "id": "2026-12-04-JOBS",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "decision": "Updated for newly verified poll, dated institutional event, or current transmission risk."
+    },
+    {
+      "id": "2026-12-04-MICH PRE",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "decision": "Re-evaluated all three fields against current labor polls, persistent inflation, congressional scrutiny and energy escalation. Dated historical facts and still-valid conditional scenarios retained; no fresh consensus invented."
+    },
+    {
+      "id": "2026-12-07-COINS COMMENTS",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "decision": "Re-evaluated all three fields against current labor polls, persistent inflation, congressional scrutiny and energy escalation. Dated historical facts and still-valid conditional scenarios retained; no fresh consensus invented."
+    },
+    {
+      "id": "2026-12-08-FOMC 1",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "decision": "Updated for newly verified poll, dated institutional event, or current transmission risk."
+    },
+    {
+      "id": "2026-12-08-PRODUCTIVITY",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "decision": "Re-evaluated all three fields against current labor polls, persistent inflation, congressional scrutiny and energy escalation. Dated historical facts and still-valid conditional scenarios retained; no fresh consensus invented."
+    },
+    {
+      "id": "2026-12-08-UST 10Y",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "decision": "Re-evaluated all three fields against current labor polls, persistent inflation, congressional scrutiny and energy escalation. Dated historical facts and still-valid conditional scenarios retained; no fresh consensus invented."
+    },
+    {
+      "id": "2026-12-09-FED",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "decision": "Updated for newly verified poll, dated institutional event, or current transmission risk."
+    },
+    {
+      "id": "2026-12-10-CLAIMS",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "decision": "Re-evaluated all three fields against current labor polls, persistent inflation, congressional scrutiny and energy escalation. Dated historical facts and still-valid conditional scenarios retained; no fresh consensus invented."
+    },
+    {
+      "id": "2026-12-10-CPI",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "negative"
+      ],
+      "decision": "Updated for newly verified poll, dated institutional event, or current transmission risk."
+    },
+    {
+      "id": "2026-12-10-TSMC Sales",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "negative"
+      ],
+      "decision": "Updated for newly verified poll, dated institutional event, or current transmission risk."
+    },
+    {
+      "id": "2026-12-10-UST 30Y",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "decision": "Re-evaluated all three fields against current labor polls, persistent inflation, congressional scrutiny and energy escalation. Dated historical facts and still-valid conditional scenarios retained; no fresh consensus invented."
+    },
+    {
+      "id": "2026-12-14-G20",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "decision": "Re-evaluated all three fields against current labor polls, persistent inflation, congressional scrutiny and energy escalation. Dated historical facts and still-valid conditional scenarios retained; no fresh consensus invented."
+    },
+    {
+      "id": "2026-12-14-ORCL Earnings",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "negative"
+      ],
+      "decision": "Updated for newly verified poll, dated institutional event, or current transmission risk."
+    },
+    {
+      "id": "2026-12-15-PPI",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "negative"
+      ],
+      "decision": "Updated for newly verified poll, dated institutional event, or current transmission risk."
+    },
+    {
+      "id": "2026-12-16-FLASH PMI",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "decision": "Re-evaluated all three fields against current labor polls, persistent inflation, congressional scrutiny and energy escalation. Dated historical facts and still-valid conditional scenarios retained; no fresh consensus invented."
+    },
+    {
+      "id": "2026-12-16-IND PROD",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "decision": "Re-evaluated all three fields against current labor polls, persistent inflation, congressional scrutiny and energy escalation. Dated historical facts and still-valid conditional scenarios retained; no fresh consensus invented."
+    },
+    {
+      "id": "2026-12-16-Retail",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "decision": "Re-evaluated all three fields against current labor polls, persistent inflation, congressional scrutiny and energy escalation. Dated historical facts and still-valid conditional scenarios retained; no fresh consensus invented."
+    },
+    {
+      "id": "2026-12-17-CLAIMS",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "decision": "Re-evaluated all three fields against current labor polls, persistent inflation, congressional scrutiny and energy escalation. Dated historical facts and still-valid conditional scenarios retained; no fresh consensus invented."
+    },
+    {
+      "id": "2026-12-18-MICH FIN",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "decision": "Re-evaluated all three fields against current labor polls, persistent inflation, congressional scrutiny and energy escalation. Dated historical facts and still-valid conditional scenarios retained; no fresh consensus invented."
+    },
+    {
+      "id": "2026-12-18-OPEX",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "decision": "Re-evaluated all three fields against current labor polls, persistent inflation, congressional scrutiny and energy escalation. Dated historical facts and still-valid conditional scenarios retained; no fresh consensus invented."
+    },
+    {
+      "id": "2026-12-23-DURABLE GOODS",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "decision": "Re-evaluated all three fields against current labor polls, persistent inflation, congressional scrutiny and energy escalation. Dated historical facts and still-valid conditional scenarios retained; no fresh consensus invented."
+    },
+    {
+      "id": "2026-12-23-GDP",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "decision": "Re-evaluated all three fields against current labor polls, persistent inflation, congressional scrutiny and energy escalation. Dated historical facts and still-valid conditional scenarios retained; no fresh consensus invented."
+    },
+    {
+      "id": "2026-12-23-PCE",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "negative"
+      ],
+      "decision": "Updated for newly verified poll, dated institutional event, or current transmission risk."
+    },
+    {
+      "id": "2026-12-23-UST 20Y",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "decision": "Re-evaluated all three fields against current labor polls, persistent inflation, congressional scrutiny and energy escalation. Dated historical facts and still-valid conditional scenarios retained; no fresh consensus invented."
+    },
+    {
+      "id": "2026-12-24-CLAIMS",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "decision": "Re-evaluated all three fields against current labor polls, persistent inflation, congressional scrutiny and energy escalation. Dated historical facts and still-valid conditional scenarios retained; no fresh consensus invented."
+    },
+    {
+      "id": "2026-12-24-EARLY CLOSE",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "decision": "Re-evaluated all three fields against current labor polls, persistent inflation, congressional scrutiny and energy escalation. Dated historical facts and still-valid conditional scenarios retained; no fresh consensus invented."
+    },
+    {
+      "id": "2026-12-25-CHRISTMAS CLOSE",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "decision": "Re-evaluated all three fields against current labor polls, persistent inflation, congressional scrutiny and energy escalation. Dated historical facts and still-valid conditional scenarios retained; no fresh consensus invented."
+    },
+    {
+      "id": "2026-12-27-China Green Probe",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "decision": "Re-evaluated all three fields against current labor polls, persistent inflation, congressional scrutiny and energy escalation. Dated historical facts and still-valid conditional scenarios retained; no fresh consensus invented."
+    },
+    {
+      "id": "2026-12-27-China Supply Probe",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "decision": "Re-evaluated all three fields against current labor polls, persistent inflation, congressional scrutiny and energy escalation. Dated historical facts and still-valid conditional scenarios retained; no fresh consensus invented."
+    },
+    {
+      "id": "2026-12-29-UST 7Y",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "decision": "Re-evaluated all three fields against current labor polls, persistent inflation, congressional scrutiny and energy escalation. Dated historical facts and still-valid conditional scenarios retained; no fresh consensus invented."
+    },
+    {
+      "id": "2026-12-30-FOMC MINUTES",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "decision": "Re-evaluated all three fields against current labor polls, persistent inflation, congressional scrutiny and energy escalation. Dated historical facts and still-valid conditional scenarios retained; no fresh consensus invented."
+    },
+    {
+      "id": "2026-12-31-CLAIMS",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "decision": "Re-evaluated all three fields against current labor polls, persistent inflation, congressional scrutiny and energy escalation. Dated historical facts and still-valid conditional scenarios retained; no fresh consensus invented."
+    },
+    {
+      "id": "2027-01-01-CANADA AUTO TARIFF",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "decision": "Re-evaluated all three fields against current labor polls, persistent inflation, congressional scrutiny and energy escalation. Dated historical facts and still-valid conditional scenarios retained; no fresh consensus invented."
+    },
+    {
+      "id": "2027-01-04-ISM MFG",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "negative"
+      ],
+      "decision": "Updated for newly verified poll, dated institutional event, or current transmission risk."
+    },
+    {
+      "id": "2027-01-05-301 COMMENTS",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "decision": "Re-evaluated all three fields against current labor polls, persistent inflation, congressional scrutiny and energy escalation. Dated historical facts and still-valid conditional scenarios retained; no fresh consensus invented."
+    },
+    {
+      "id": "2027-01-05-JOLTS",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "decision": "Re-evaluated all three fields against current labor polls, persistent inflation, congressional scrutiny and energy escalation. Dated historical facts and still-valid conditional scenarios retained; no fresh consensus invented."
+    },
+    {
+      "id": "2027-01-06-ISM SERVICES",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "decision": "Re-evaluated all three fields against current labor polls, persistent inflation, congressional scrutiny and energy escalation. Dated historical facts and still-valid conditional scenarios retained; no fresh consensus invented."
+    },
+    {
+      "id": "2027-01-07-CLAIMS",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "decision": "Re-evaluated all three fields against current labor polls, persistent inflation, congressional scrutiny and energy escalation. Dated historical facts and still-valid conditional scenarios retained; no fresh consensus invented."
+    },
+    {
+      "id": "2027-01-08-JOBS",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "decision": "Re-evaluated all three fields against current labor polls, persistent inflation, congressional scrutiny and energy escalation. Dated historical facts and still-valid conditional scenarios retained; no fresh consensus invented."
+    },
+    {
+      "id": "2027-01-09-301 EXCLUSIONS EXPIRY",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "decision": "Re-evaluated all three fields against current labor polls, persistent inflation, congressional scrutiny and energy escalation. Dated historical facts and still-valid conditional scenarios retained; no fresh consensus invented."
+    },
+    {
+      "id": "2026-11-10-BIS AFFILIATES",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "decision": "Re-evaluated all three fields against current labor polls, persistent inflation, congressional scrutiny and energy escalation. Dated historical facts and still-valid conditional scenarios retained; no fresh consensus invented."
+    },
+    {
+      "id": "2027-01-10-US-CHINA-TRUCE",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "decision": "Re-evaluated all three fields against current labor polls, persistent inflation, congressional scrutiny and energy escalation. Dated historical facts and still-valid conditional scenarios retained; no fresh consensus invented."
+    },
+    {
+      "id": "2027-01-13-CPI",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "negative"
+      ],
+      "decision": "Updated for newly verified poll, dated institutional event, or current transmission risk."
+    },
+    {
+      "id": "2027-01-14-CLAIMS",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "decision": "Re-evaluated all three fields against current labor polls, persistent inflation, congressional scrutiny and energy escalation. Dated historical facts and still-valid conditional scenarios retained; no fresh consensus invented."
+    },
+    {
+      "id": "2027-01-14-PPI",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "negative"
+      ],
+      "decision": "Updated for newly verified poll, dated institutional event, or current transmission risk."
+    },
+    {
+      "id": "2027-01-15-IND PROD",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "decision": "Re-evaluated all three fields against current labor polls, persistent inflation, congressional scrutiny and energy escalation. Dated historical facts and still-valid conditional scenarios retained; no fresh consensus invented."
+    },
+    {
+      "id": "2027-01-15-Retail",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "decision": "Re-evaluated all three fields against current labor polls, persistent inflation, congressional scrutiny and energy escalation. Dated historical facts and still-valid conditional scenarios retained; no fresh consensus invented."
+    },
+    {
+      "id": "2027-01-21-CLAIMS",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "decision": "Re-evaluated all three fields against current labor polls, persistent inflation, congressional scrutiny and energy escalation. Dated historical facts and still-valid conditional scenarios retained; no fresh consensus invented."
+    },
+    {
+      "id": "2027-01-25-301 HEARING",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "decision": "Re-evaluated all three fields against current labor polls, persistent inflation, congressional scrutiny and energy escalation. Dated historical facts and still-valid conditional scenarios retained; no fresh consensus invented."
+    },
+    {
+      "id": "2027-01-26-FOMC 1",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "decision": "Updated for newly verified poll, dated institutional event, or current transmission risk."
+    },
+    {
+      "id": "2026-11-27-CHINA DUAL USE",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "decision": "Re-evaluated all three fields against current labor polls, persistent inflation, congressional scrutiny and energy escalation. Dated historical facts and still-valid conditional scenarios retained; no fresh consensus invented."
+    },
+    {
+      "id": "2027-01-27-FED",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "decision": "Updated for newly verified poll, dated institutional event, or current transmission risk."
+    },
+    {
+      "id": "2027-01-28-CLAIMS",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "decision": "Re-evaluated all three fields against current labor polls, persistent inflation, congressional scrutiny and energy escalation. Dated historical facts and still-valid conditional scenarios retained; no fresh consensus invented."
+    },
+    {
+      "id": "2027-01-28-GDP",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "decision": "Re-evaluated all three fields against current labor polls, persistent inflation, congressional scrutiny and energy escalation. Dated historical facts and still-valid conditional scenarios retained; no fresh consensus invented."
+    },
+    {
+      "id": "2027-01-28-PCE",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "negative"
+      ],
+      "decision": "Updated for newly verified poll, dated institutional event, or current transmission risk."
+    },
+    {
+      "id": "2027-01-29-ECI",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "decision": "Re-evaluated all three fields against current labor polls, persistent inflation, congressional scrutiny and energy escalation. Dated historical facts and still-valid conditional scenarios retained; no fresh consensus invented."
+    },
+    {
+      "id": "2027-02-01-ISM MFG",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "negative"
+      ],
+      "decision": "Updated for newly verified poll, dated institutional event, or current transmission risk."
+    },
+    {
+      "id": "2027-02-02-JOLTS",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "decision": "Re-evaluated all three fields against current labor polls, persistent inflation, congressional scrutiny and energy escalation. Dated historical facts and still-valid conditional scenarios retained; no fresh consensus invented."
+    },
+    {
+      "id": "2027-02-03-ISM SERVICES",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "decision": "Re-evaluated all three fields against current labor polls, persistent inflation, congressional scrutiny and energy escalation. Dated historical facts and still-valid conditional scenarios retained; no fresh consensus invented."
+    },
+    {
+      "id": "2027-02-03-TREASURY REFUNDING",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "decision": "Re-evaluated all three fields against current labor polls, persistent inflation, congressional scrutiny and energy escalation. Dated historical facts and still-valid conditional scenarios retained; no fresh consensus invented."
+    },
+    {
+      "id": "2027-02-04-CLAIMS",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "decision": "Re-evaluated all three fields against current labor polls, persistent inflation, congressional scrutiny and energy escalation. Dated historical facts and still-valid conditional scenarios retained; no fresh consensus invented."
+    },
+    {
+      "id": "2027-02-04-PRODUCTIVITY",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "decision": "Re-evaluated all three fields against current labor polls, persistent inflation, congressional scrutiny and energy escalation. Dated historical facts and still-valid conditional scenarios retained; no fresh consensus invented."
+    },
+    {
+      "id": "2027-02-05-JOBS",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "decision": "Re-evaluated all three fields against current labor polls, persistent inflation, congressional scrutiny and energy escalation. Dated historical facts and still-valid conditional scenarios retained; no fresh consensus invented."
+    },
+    {
+      "id": "2027-02-11-CPI",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "negative"
+      ],
+      "decision": "Updated for newly verified poll, dated institutional event, or current transmission risk."
+    },
+    {
+      "id": "2027-02-12-PPI",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "negative"
+      ],
+      "decision": "Updated for newly verified poll, dated institutional event, or current transmission risk."
+    },
+    {
+      "id": "2026-11-30-MSCI REBALANCE",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "decision": "Updated for newly verified poll, dated institutional event, or current transmission risk."
+    },
+    {
+      "id": "2026-12-01-HUANG HOUSE",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "decision": "Updated for newly verified poll, dated institutional event, or current transmission risk."
+    },
+    {
+      "id": "2026-12-02-TETER HOUSE",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "decision": "Updated for newly verified poll, dated institutional event, or current transmission risk."
+    },
+    {
+      "id": "2026-12-03-HUANG SENATE",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "decision": "Updated for newly verified poll, dated institutional event, or current transmission risk."
+    },
+    {
+      "id": "2026-12-02-ADP",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "decision": "Updated for newly verified poll, dated institutional event, or current transmission risk."
+    },
+    {
+      "id": "2026-12-01-MRVL Earnings",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "decision": "Updated for newly verified poll, dated institutional event, or current transmission risk."
+    },
+    {
+      "id": "2026-12-02-CRM Earnings",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "decision": "Updated for newly verified poll, dated institutional event, or current transmission risk."
+    },
+    {
+      "id": "2026-12-02-SNOW Earnings",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "decision": "Updated for newly verified poll, dated institutional event, or current transmission risk."
+    },
+    {
+      "id": "2026-11-28-SAUDI ENERGY UPDATE",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "decision": "Updated for newly verified poll, dated institutional event, or current transmission risk."
+    }
+  ],
+  "notes": "Collector remains stale October 10: no proposals, October 9 SCF announcement, obsolete October 23 PMI flag. Independent institutional research verifies nine omitted event entities. Dated consensus is refreshed for December ISM, JOLTS, claims, ADP and payrolls; conflicting services medians are disclosed. December 16 Flash PMI remains present at 09:45 ET, official confirmation pending after both S&P endpoints returned 403. OPEC outcome is not presumed before its meeting; no cancellation inferred from feed absence.",
+  "verificationNotes": [
+    "House confirms accepted interviews on December 1 and 2; Senate independently confirms December 3 public hearing at 10:00 ET. Preserve requested November briefing as a historical entity.",
+    "MSCI changes occur November 30 close, effective December 1. Do not treat MSCI removal as Nasdaq index removal or invent realized fund sales.",
+    "Saudi update distinguishes actual Thursday temporary Jazan disruption from Houthi claims and Saturday interceptions. No quantified current outage or nationwide shutdown inferred.",
+    "TD November 27 services median 54.5 differs from Wells Fargo November 25 table 54.7. Poll snapshots are dated and not a formal forecast interval.",
+    "Snowflake official date and guidance verified; exact call time remains unverified.",
+    "Historical market-result datasets and application code are unchanged.",
+    "Fresh Kiplinger preview supplies Marvell and Salesforce EPS expectations; issuer guidance remains separately identified."
+  ],
+  "notAdded": [
+    {
+      "item": "Taiwan election and nuclear referendum results",
+      "reason": "Political results and rhetoric do not yet establish a new military action, semiconductor restriction or dated reactor restart."
+    },
+    {
+      "item": "Iran rial decline",
+      "reason": "No independently verified new sanction effective date or incremental physical supply event established by currency move."
+    }
+  ],
+  "noCancellationFromAbsence": true,
+  "tavilyUsed": false,
+  "paidOpenAiApiUsed": false
+}
