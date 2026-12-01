@@ -14,6 +14,7 @@ export function visibleCalendarEvents(data,date) {
   const start=new Date(Date.UTC(first.year,first.month,1)).toISOString().slice(0,10);
   const end=new Date(Date.UTC(last.year,last.month+1,0)).toISOString().slice(0,10);
   // Current entries override stored snapshots with the same stable identity.
+  // Keep expired records in the dataset/history, but do not display dates before the refresh date.
   return [...new Map([...(data.recentEvents??[]),...data.events].map(e=>[e.id,e])).values()]
-    .filter(e=>e.date>=start&&e.date<=end).sort((a,b)=>a.date.localeCompare(b.date)||a.id.localeCompare(b.id));
+    .filter(e=>e.date>=date&&e.date<=end).sort((a,b)=>a.date.localeCompare(b.date)||a.id.localeCompare(b.id));
 }

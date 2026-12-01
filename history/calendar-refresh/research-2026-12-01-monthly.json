@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "asOf": "2026-12-01",
+  "mode": "monthly",
+  "collector": {
+    "checkedAt": "2026-10-10T10:11:31.811Z",
+    "sourceHealth": {"marketwatch":"HTTP 401","bls":"HTTP 403","pmi":"HTTP 403","dol":"stale ok","bea":"stale ok","fed":"stale ok"},
+    "proposals": [],
+    "announcements": ["October 9 Survey of Consumer Finances announcement only"],
+    "nextFlashPmi": {"date":"2026-10-23","officialDateVerified":false,"requiresReview":true,"assessment":"obsolete"}
+  },
+  "published": [
+    {"id":"2026-12-09-AVGO Earnings","change":"New","verification":"Broadcom issuer announcement and guidance"},
+    {"id":"2026-12-17-MU Earnings","change":"New","verification":"Micron issuer announcement and guidance"},
+    {"id":"2027-01-15-OPEX","change":"New","verification":"OCC/OIC 2027 expiration calendar"},
+    {"id":"2027-01-12-UST 10Y","change":"New","verification":"Treasury tentative schedule and November refunding"},
+    {"id":"2027-01-13-UST 30Y","change":"New","verification":"Treasury tentative schedule and November refunding"},
+    {"id":"2027-01-20-UST 20Y","change":"New","verification":"Treasury tentative schedule and November refunding"},
+    {"id":"2027-01-28-UST 7Y","change":"New","verification":"Treasury tentative schedule and November refunding"}
+  ],
+  "withheld": [
+    {"candidate":"January 22, 2027 S&P Global U.S. Flash PMI","reason":"CME corroborates 09:45 ET, but direct S&P Global confirmation is not currently retrievable; retained as a monitored candidate rather than published as official."},
+    {"candidate":"Late-January mega-cap technology earnings","reason":"Available dates are estimates; no issuer confirmation found, so no entries were added."}
+  ],
+  "interpretationReview": {"visibleEvents":87,"fields":["expects","positive","negative"],"asOf":"2026-12-01"},
+  "expiredDisplayPolicy":"Events before the refresh date remain in the historical dataset but are no longer displayed in the current event table.",
+  "sources": [
+    "https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announce-fourth-quarter-and-fiscal-year-2026",
+    "https://investors.broadcom.com/node/64671/pdf",
+    "https://investors.micron.com/news/press-release/2026/Micron-Technology-to-Report-Fiscal-First-Quarter-Results-on-December-17-2026/default.aspx",
+    "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Fiscal-Fourth-Quarter-and-Full-Year-2026-Results/default.aspx",
+    "https://www.optionseducation.org/getmedia/210094f5-fac1-48e2-a148-74c52d8ea628/2027-Expiration-Calendar.pdf",
+    "https://home.treasury.gov/system/files/221/Tentative-Auction-Schedule.pdf",
+    "https://home.treasury.gov/news/press-releases/sb0678",
+    "https://www.cmegroup.com/education/events/econoday/712540"
+  ]
+}
