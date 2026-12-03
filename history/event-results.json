@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "lastUpdated": "2026-12-02",
+  "lastUpdated": "2026-12-03",
   "datasetPurpose": "Append-only event outcomes for historical analysis and forecast calibration. Existing records should be corrected with an audit note, never silently overwritten. QQQ 15m and 1h measure price changes at exact release windows when available.",
   "analysisFields": {
     "eventKey": "Stable recurring event family used to compare like-for-like releases",
@@ -80881,48 +80881,34 @@
         "nasdaq": {
           "priorClose": {
             "date": "2025-03-19",
-            "value": 17750.79029098091,
-            "open": 17590.11529735734
+            "value": 17750.79029098091
           },
           "dayClose": {
             "date": "2025-03-20",
-            "value": 17691.62608536857,
-            "open": 17586.06083346552
+            "value": 17691.62608536857
           },
           "at15": null,
           "at60": null,
           "intradayStatus": "not-applicable-after-close",
           "intradayReason": "Cash Nasdaq Composite and SOX do not publish regular-session levels 15/60 minutes after an after-close earnings release. T+1 captures the first cash-session reaction.",
           "sourceUrl": "https://massive.com/docs/rest/indices/aggregates/custom-bars",
-          "updatedAt": "2026-12-01",
-          "dayOpen": {
-            "date": "2025-03-20",
-            "value": 17586.06083346552
-          },
-          "beforeRelease": null
+          "updatedAt": "2026-12-03"
         },
         "sox": {
           "priorClose": {
             "date": "2025-03-19",
-            "value": 4634.53201085307,
-            "open": 4598.92187468199
+            "value": 4634.53201085307
           },
           "dayClose": {
             "date": "2025-03-20",
-            "value": 4601.3732163946,
-            "open": 4579.06435495359
+            "value": 4601.3732163946
           },
           "at15": null,
           "at60": null,
           "intradayStatus": "not-applicable-after-close",
           "intradayReason": "Cash Nasdaq Composite and SOX do not publish regular-session levels 15/60 minutes after an after-close earnings release. T+1 captures the first cash-session reaction.",
           "sourceUrl": "https://massive.com/docs/rest/indices/aggregates/custom-bars",
-          "updatedAt": "2026-12-01",
-          "dayOpen": {
-            "date": "2025-03-20",
-            "value": 4579.06435495359
-          },
-          "beforeRelease": null
+          "updatedAt": "2026-12-03"
         }
       },
       "missingFields": {},
@@ -83059,48 +83045,34 @@
         "nasdaq": {
           "priorClose": {
             "date": "2025-06-24",
-            "value": 19912.5327651522,
-            "open": 19809.61463169094
+            "value": 19912.5327651522
           },
           "dayClose": {
             "date": "2025-06-25",
-            "value": 19973.5519184797,
-            "open": 20013.9466033208
+            "value": 19973.5519184797
           },
           "at15": null,
           "at60": null,
           "intradayStatus": "not-applicable-after-close",
           "intradayReason": "Cash Nasdaq Composite and SOX do not publish regular-session levels 15/60 minutes after an after-close earnings release. T+1 captures the first cash-session reaction.",
           "sourceUrl": "https://massive.com/docs/rest/indices/aggregates/custom-bars",
-          "updatedAt": "2026-12-01",
-          "dayOpen": {
-            "date": "2025-06-25",
-            "value": 20013.9466033208
-          },
-          "beforeRelease": null
+          "updatedAt": "2026-12-03"
         },
         "sox": {
           "priorClose": {
             "date": "2025-06-24",
-            "value": 5441.86542213532,
-            "open": 5335.2727816281
+            "value": 5441.86542213532
           },
           "dayClose": {
             "date": "2025-06-25",
-            "value": 5493.29796102521,
-            "open": 5461.15239762711
+            "value": 5493.29796102521
           },
           "at15": null,
           "at60": null,
           "intradayStatus": "not-applicable-after-close",
           "intradayReason": "Cash Nasdaq Composite and SOX do not publish regular-session levels 15/60 minutes after an after-close earnings release. T+1 captures the first cash-session reaction.",
           "sourceUrl": "https://massive.com/docs/rest/indices/aggregates/custom-bars",
-          "updatedAt": "2026-12-01",
-          "dayOpen": {
-            "date": "2025-06-25",
-            "value": 5461.15239762711
-          },
-          "beforeRelease": null
+          "updatedAt": "2026-12-03"
         }
       },
       "missingFields": {},
@@ -85237,48 +85209,34 @@
         "nasdaq": {
           "priorClose": {
             "date": "2025-09-22",
-            "value": 22788.97599598129,
-            "open": 22606.59209390842
+            "value": 22788.97599598129
           },
           "dayClose": {
             "date": "2025-09-23",
-            "value": 22573.47349544744,
-            "open": 22782.71776693207
+            "value": 22573.47349544744
           },
           "at15": null,
           "at60": null,
           "intradayStatus": "not-applicable-after-close",
           "intradayReason": "Cash Nasdaq Composite and SOX do not publish regular-session levels 15/60 minutes after an after-close earnings release. T+1 captures the first cash-session reaction.",
           "sourceUrl": "https://massive.com/docs/rest/indices/aggregates/custom-bars",
-          "updatedAt": "2026-12-01",
-          "dayOpen": {
-            "date": "2025-09-23",
-            "value": 22782.71776693207
-          },
-          "beforeRelease": null
+          "updatedAt": "2026-12-03"
         },
         "sox": {
           "priorClose": {
             "date": "2025-09-22",
-            "value": 6330.1178481799,
-            "open": 6247.82480824534
+            "value": 6330.1178481799
           },
           "dayClose": {
             "date": "2025-09-23",
-            "value": 6308.20486209643,
-            "open": 6336.52797447176
+            "value": 6308.20486209643
           },
           "at15": null,
           "at60": null,
           "intradayStatus": "not-applicable-after-close",
           "intradayReason": "Cash Nasdaq Composite and SOX do not publish regular-session levels 15/60 minutes after an after-close earnings release. T+1 captures the first cash-session reaction.",
           "sourceUrl": "https://massive.com/docs/rest/indices/aggregates/custom-bars",
-          "updatedAt": "2026-12-01",
-          "dayOpen": {
-            "date": "2025-09-23",
-            "value": 6336.52797447176
-          },
-          "beforeRelease": null
+          "updatedAt": "2026-12-03"
         }
       },
       "missingFields": {},
@@ -87415,48 +87373,34 @@
         "nasdaq": {
           "priorClose": {
             "date": "2025-12-16",
-            "value": 23111.46182003316,
-            "open": 22981.81919836458
+            "value": 23111.46182003316
           },
           "dayClose": {
             "date": "2025-12-17",
-            "value": 22693.32286663517,
-            "open": 23135.60942927654
+            "value": 22693.32286663517
           },
           "at15": null,
           "at60": null,
           "intradayStatus": "not-applicable-after-close",
           "intradayReason": "Cash Nasdaq Composite and SOX do not publish regular-session levels 15/60 minutes after an after-close earnings release. T+1 captures the first cash-session reaction.",
           "sourceUrl": "https://massive.com/docs/rest/indices/aggregates/custom-bars",
-          "updatedAt": "2026-12-01",
-          "dayOpen": {
-            "date": "2025-12-17",
-            "value": 23135.60942927654
-          },
-          "beforeRelease": null
+          "updatedAt": "2026-12-03"
         },
         "sox": {
           "priorClose": {
             "date": "2025-12-16",
-            "value": 6958.43797542561,
-            "open": 6977.90349977952
+            "value": 6958.43797542561
           },
           "dayClose": {
             "date": "2025-12-17",
-            "value": 6695.30865594321,
-            "open": 6993.09968316837
+            "value": 6695.30865594321
           },
           "at15": null,
           "at60": null,
           "intradayStatus": "not-applicable-after-close",
           "intradayReason": "Cash Nasdaq Composite and SOX do not publish regular-session levels 15/60 minutes after an after-close earnings release. T+1 captures the first cash-session reaction.",
           "sourceUrl": "https://massive.com/docs/rest/indices/aggregates/custom-bars",
-          "updatedAt": "2026-12-01",
-          "dayOpen": {
-            "date": "2025-12-17",
-            "value": 6993.09968316837
-          },
-          "beforeRelease": null
+          "updatedAt": "2026-12-03"
         }
       },
       "missingFields": {},
@@ -109051,140 +108995,6 @@
         "method": "For every asset, adjusted close and prior trading-session close; close-to-close %, every T-7 to T+7 session relative to T0 %, T0-to-T+n cumulative %, and reaction-close-to-T+n %. T0 is the earnings date. Future pre-event observations have dates but no T offsets until T0 exists.",
         "sessions": [
           {
-            "date": "2026-11-19",
-            "offset": null,
-            "assets": {
-              "NVDA": {
-                "close": 145.98,
-                "previousClose": 150.96,
-                "closeToClosePct": -3.3,
-                "relativeToT0Pct": null,
-                "cumulativeFromT0Pct": null,
-                "sinceFirstReactionPct": null
-              },
-              "AMD": {
-                "close": 489.19,
-                "previousClose": 530.14,
-                "closeToClosePct": -7.72,
-                "relativeToT0Pct": null,
-                "cumulativeFromT0Pct": null,
-                "sinceFirstReactionPct": null
-              },
-              "AVGO": {
-                "close": 346.65,
-                "previousClose": 354.05,
-                "closeToClosePct": -2.09,
-                "relativeToT0Pct": null,
-                "cumulativeFromT0Pct": null,
-                "sinceFirstReactionPct": null
-              },
-              "TSM": {
-                "close": 352.09,
-                "previousClose": 362.62,
-                "closeToClosePct": -2.9,
-                "relativeToT0Pct": null,
-                "cumulativeFromT0Pct": null,
-                "sinceFirstReactionPct": null
-              },
-              "MU": {
-                "close": 690.44,
-                "previousClose": 705.27,
-                "closeToClosePct": -2.1,
-                "relativeToT0Pct": null,
-                "cumulativeFromT0Pct": null,
-                "sinceFirstReactionPct": null
-              },
-              "AAPL": {
-                "close": 349.21,
-                "previousClose": 352.45,
-                "closeToClosePct": -0.92,
-                "relativeToT0Pct": null,
-                "cumulativeFromT0Pct": null,
-                "sinceFirstReactionPct": null
-              },
-              "MSFT": {
-                "close": 498.3,
-                "previousClose": 508.29,
-                "closeToClosePct": -1.97,
-                "relativeToT0Pct": null,
-                "cumulativeFromT0Pct": null,
-                "sinceFirstReactionPct": null
-              },
-              "AMZN": {
-                "close": 257.37,
-                "previousClose": 267.74,
-                "closeToClosePct": -3.87,
-                "relativeToT0Pct": null,
-                "cumulativeFromT0Pct": null,
-                "sinceFirstReactionPct": null
-              },
-              "GOOGL": {
-                "close": 272.66,
-                "previousClose": 282.44,
-                "closeToClosePct": -3.46,
-                "relativeToT0Pct": null,
-                "cumulativeFromT0Pct": null,
-                "sinceFirstReactionPct": null
-              },
-              "META": {
-                "close": 596.22,
-                "previousClose": 616.38,
-                "closeToClosePct": -3.27,
-                "relativeToT0Pct": null,
-                "cumulativeFromT0Pct": null,
-                "sinceFirstReactionPct": null
-              },
-              "TSLA": {
-                "close": 374.41,
-                "previousClose": 383.72,
-                "closeToClosePct": -2.43,
-                "relativeToT0Pct": null,
-                "cumulativeFromT0Pct": null,
-                "sinceFirstReactionPct": null
-              },
-              "QQQ": {
-                "close": 645.04,
-                "previousClose": 659.51,
-                "closeToClosePct": -2.19,
-                "relativeToT0Pct": null,
-                "cumulativeFromT0Pct": null,
-                "sinceFirstReactionPct": null
-              },
-              "SMH": {
-                "close": 447.48,
-                "previousClose": 459.54,
-                "closeToClosePct": -2.62,
-                "relativeToT0Pct": null,
-                "cumulativeFromT0Pct": null,
-                "sinceFirstReactionPct": null
-              },
-              "SOXX": {
-                "close": 137.95,
-                "previousClose": 141.85,
-                "closeToClosePct": -2.75,
-                "relativeToT0Pct": null,
-                "cumulativeFromT0Pct": null,
-                "sinceFirstReactionPct": null
-              },
-              "I:COMP": {
-                "close": 23879.19931641055,
-                "previousClose": 24429.88474877071,
-                "closeToClosePct": -2.25,
-                "relativeToT0Pct": null,
-                "cumulativeFromT0Pct": null,
-                "sinceFirstReactionPct": null
-              },
-              "I:SOX": {
-                "close": 9419.72239497284,
-                "previousClose": 9652.79660992175,
-                "closeToClosePct": -2.41,
-                "relativeToT0Pct": null,
-                "cumulativeFromT0Pct": null,
-                "sinceFirstReactionPct": null
-              }
-            }
-          },
-          {
             "date": "2026-11-20",
             "offset": null,
             "assets": {
@@ -109987,9 +109797,143 @@
                 "sinceFirstReactionPct": null
               }
             }
+          },
+          {
+            "date": "2026-12-01",
+            "offset": null,
+            "assets": {
+              "NVDA": {
+                "close": 156.67,
+                "previousClose": 152.55,
+                "closeToClosePct": 2.7,
+                "relativeToT0Pct": null,
+                "cumulativeFromT0Pct": null,
+                "sinceFirstReactionPct": null
+              },
+              "AMD": {
+                "close": 463.7,
+                "previousClose": 427.78,
+                "closeToClosePct": 8.4,
+                "relativeToT0Pct": null,
+                "cumulativeFromT0Pct": null,
+                "sinceFirstReactionPct": null
+              },
+              "AVGO": {
+                "close": 341.86,
+                "previousClose": 324.3,
+                "closeToClosePct": 5.41,
+                "relativeToT0Pct": null,
+                "cumulativeFromT0Pct": null,
+                "sinceFirstReactionPct": null
+              },
+              "TSM": {
+                "close": 378.32,
+                "previousClose": 365.37,
+                "closeToClosePct": 3.54,
+                "relativeToT0Pct": null,
+                "cumulativeFromT0Pct": null,
+                "sinceFirstReactionPct": null
+              },
+              "MU": {
+                "close": 731.58,
+                "previousClose": 690.46,
+                "closeToClosePct": 5.96,
+                "relativeToT0Pct": null,
+                "cumulativeFromT0Pct": null,
+                "sinceFirstReactionPct": null
+              },
+              "AAPL": {
+                "close": 351.19,
+                "previousClose": 354,
+                "closeToClosePct": -0.79,
+                "relativeToT0Pct": null,
+                "cumulativeFromT0Pct": null,
+                "sinceFirstReactionPct": null
+              },
+              "MSFT": {
+                "close": 475.46,
+                "previousClose": 487.2,
+                "closeToClosePct": -2.41,
+                "relativeToT0Pct": null,
+                "cumulativeFromT0Pct": null,
+                "sinceFirstReactionPct": null
+              },
+              "AMZN": {
+                "close": 262.48,
+                "previousClose": 258.74,
+                "closeToClosePct": 1.45,
+                "relativeToT0Pct": null,
+                "cumulativeFromT0Pct": null,
+                "sinceFirstReactionPct": null
+              },
+              "GOOGL": {
+                "close": 299.975,
+                "previousClose": 295.16,
+                "closeToClosePct": 1.63,
+                "relativeToT0Pct": null,
+                "cumulativeFromT0Pct": null,
+                "sinceFirstReactionPct": null
+              },
+              "META": {
+                "close": 647.97,
+                "previousClose": 633.47,
+                "closeToClosePct": 2.29,
+                "relativeToT0Pct": null,
+                "cumulativeFromT0Pct": null,
+                "sinceFirstReactionPct": null
+              },
+              "TSLA": {
+                "close": 424.46,
+                "previousClose": 413.73,
+                "closeToClosePct": 2.59,
+                "relativeToT0Pct": null,
+                "cumulativeFromT0Pct": null,
+                "sinceFirstReactionPct": null
+              },
+              "QQQ": {
+                "close": 670.01,
+                "previousClose": 658.15,
+                "closeToClosePct": 1.8,
+                "relativeToT0Pct": null,
+                "cumulativeFromT0Pct": null,
+                "sinceFirstReactionPct": null
+              },
+              "SMH": {
+                "close": 467.13,
+                "previousClose": 449.22,
+                "closeToClosePct": 3.99,
+                "relativeToT0Pct": null,
+                "cumulativeFromT0Pct": null,
+                "sinceFirstReactionPct": null
+              },
+              "SOXX": {
+                "close": 144.86,
+                "previousClose": 137.91,
+                "closeToClosePct": 5.04,
+                "relativeToT0Pct": null,
+                "cumulativeFromT0Pct": null,
+                "sinceFirstReactionPct": null
+              },
+              "I:COMP": {
+                "close": 24800.04665782056,
+                "previousClose": 24479.20758975599,
+                "closeToClosePct": 1.31,
+                "relativeToT0Pct": null,
+                "cumulativeFromT0Pct": null,
+                "sinceFirstReactionPct": null
+              },
+              "I:SOX": {
+                "close": 9883.18527980359,
+                "previousClose": 9438.70876866954,
+                "closeToClosePct": 4.71,
+                "relativeToT0Pct": null,
+                "cumulativeFromT0Pct": null,
+                "sinceFirstReactionPct": null
+              }
+            }
           }
         ],
-        "updatedAt": "2026-12-01"
+        "updatedAt": "2026-12-03"
       }
     },
     {
@@ -144962,9 +144906,143 @@
                 "sinceFirstReactionPct": 7.57
               }
             }
+          },
+          {
+            "date": "2026-12-01",
+            "offset": 4,
+            "assets": {
+              "NVDA": {
+                "close": 156.67,
+                "previousClose": 152.55,
+                "closeToClosePct": 2.7,
+                "relativeToT0Pct": 0.83,
+                "cumulativeFromT0Pct": 0.83,
+                "sinceFirstReactionPct": 4.94
+              },
+              "AMD": {
+                "close": 463.7,
+                "previousClose": 427.78,
+                "closeToClosePct": 8.4,
+                "relativeToT0Pct": 12.2,
+                "cumulativeFromT0Pct": 12.2,
+                "sinceFirstReactionPct": 14.2
+              },
+              "AVGO": {
+                "close": 341.86,
+                "previousClose": 324.3,
+                "closeToClosePct": 5.41,
+                "relativeToT0Pct": 13.54,
+                "cumulativeFromT0Pct": 13.54,
+                "sinceFirstReactionPct": 13.63
+              },
+              "TSM": {
+                "close": 378.32,
+                "previousClose": 365.37,
+                "closeToClosePct": 3.54,
+                "relativeToT0Pct": 8.34,
+                "cumulativeFromT0Pct": 8.34,
+                "sinceFirstReactionPct": 10.51
+              },
+              "MU": {
+                "close": 731.58,
+                "previousClose": 690.46,
+                "closeToClosePct": 5.96,
+                "relativeToT0Pct": 16.16,
+                "cumulativeFromT0Pct": 16.16,
+                "sinceFirstReactionPct": 21.68
+              },
+              "AAPL": {
+                "close": 351.19,
+                "previousClose": 354,
+                "closeToClosePct": -0.79,
+                "relativeToT0Pct": -0.81,
+                "cumulativeFromT0Pct": -0.81,
+                "sinceFirstReactionPct": -1.23
+              },
+              "MSFT": {
+                "close": 475.46,
+                "previousClose": 487.2,
+                "closeToClosePct": -2.41,
+                "relativeToT0Pct": -4.17,
+                "cumulativeFromT0Pct": -4.17,
+                "sinceFirstReactionPct": -2.95
+              },
+              "AMZN": {
+                "close": 262.48,
+                "previousClose": 258.74,
+                "closeToClosePct": 1.45,
+                "relativeToT0Pct": 4.04,
+                "cumulativeFromT0Pct": 4.04,
+                "sinceFirstReactionPct": 7.38
+              },
+              "GOOGL": {
+                "close": 299.975,
+                "previousClose": 295.16,
+                "closeToClosePct": 1.63,
+                "relativeToT0Pct": 7.5,
+                "cumulativeFromT0Pct": 7.5,
+                "sinceFirstReactionPct": 9.84
+              },
+              "META": {
+                "close": 647.97,
+                "previousClose": 633.47,
+                "closeToClosePct": 2.29,
+                "relativeToT0Pct": 9.86,
+                "cumulativeFromT0Pct": 9.86,
+                "sinceFirstReactionPct": 6.24
+              },
+              "TSLA": {
+                "close": 424.46,
+                "previousClose": 413.73,
+                "closeToClosePct": 2.59,
+                "relativeToT0Pct": 10.34,
+                "cumulativeFromT0Pct": 10.34,
+                "sinceFirstReactionPct": 11.66
+              },
+              "QQQ": {
+                "close": 670.01,
+                "previousClose": 658.15,
+                "closeToClosePct": 1.8,
+                "relativeToT0Pct": 5,
+                "cumulativeFromT0Pct": 5,
+                "sinceFirstReactionPct": 5.69
+              },
+              "SMH": {
+                "close": 467.13,
+                "previousClose": 449.22,
+                "closeToClosePct": 3.99,
+                "relativeToT0Pct": 9.46,
+                "cumulativeFromT0Pct": 9.46,
+                "sinceFirstReactionPct": 10.57
+              },
+              "SOXX": {
+                "close": 144.86,
+                "previousClose": 137.91,
+                "closeToClosePct": 5.04,
+                "relativeToT0Pct": 12.63,
+                "cumulativeFromT0Pct": 12.63,
+                "sinceFirstReactionPct": 13.19
+              },
+              "I:COMP": {
+                "close": 24800.04665782056,
+                "previousClose": 24479.20758975599,
+                "closeToClosePct": 1.31,
+                "relativeToT0Pct": 4.49,
+                "cumulativeFromT0Pct": 4.49,
+                "sinceFirstReactionPct": 5.15
+              },
+              "I:SOX": {
+                "close": 9883.18527980359,
+                "previousClose": 9438.70876866954,
+                "closeToClosePct": 4.71,
+                "relativeToT0Pct": 11.9,
+                "cumulativeFromT0Pct": 11.9,
+                "sinceFirstReactionPct": 12.63
+              }
+            }
           }
         ],
-        "updatedAt": "2026-12-01"
+        "updatedAt": "2026-12-03"
       },
       "indexLevels": {
         "nasdaq": {
@@ -145072,140 +145150,6 @@
         "windowStatus": "pre-event-partial",
         "method": "For every asset, adjusted close and prior trading-session close; close-to-close %, every T-7 to T+7 session relative to T0 %, T0-to-T+n cumulative %, and reaction-close-to-T+n %. T0 is the earnings date. Future pre-event observations have dates but no T offsets until T0 exists.",
         "sessions": [
-          {
-            "date": "2026-11-19",
-            "offset": null,
-            "assets": {
-              "NVDA": {
-                "close": 145.98,
-                "previousClose": 150.96,
-                "closeToClosePct": -3.3,
-                "relativeToT0Pct": null,
-                "cumulativeFromT0Pct": null,
-                "sinceFirstReactionPct": null
-              },
-              "AMD": {
-                "close": 489.19,
-                "previousClose": 530.14,
-                "closeToClosePct": -7.72,
-                "relativeToT0Pct": null,
-                "cumulativeFromT0Pct": null,
-                "sinceFirstReactionPct": null
-              },
-              "AVGO": {
-                "close": 346.65,
-                "previousClose": 354.05,
-                "closeToClosePct": -2.09,
-                "relativeToT0Pct": null,
-                "cumulativeFromT0Pct": null,
-                "sinceFirstReactionPct": null
-              },
-              "TSM": {
-                "close": 352.09,
-                "previousClose": 362.62,
-                "closeToClosePct": -2.9,
-                "relativeToT0Pct": null,
-                "cumulativeFromT0Pct": null,
-                "sinceFirstReactionPct": null
-              },
-              "MU": {
-                "close": 690.44,
-                "previousClose": 705.27,
-                "closeToClosePct": -2.1,
-                "relativeToT0Pct": null,
-                "cumulativeFromT0Pct": null,
-                "sinceFirstReactionPct": null
-              },
-              "AAPL": {
-                "close": 349.21,
-                "previousClose": 352.45,
-                "closeToClosePct": -0.92,
-                "relativeToT0Pct": null,
-                "cumulativeFromT0Pct": null,
-                "sinceFirstReactionPct": null
-              },
-              "MSFT": {
-                "close": 498.3,
-                "previousClose": 508.29,
-                "closeToClosePct": -1.97,
-                "relativeToT0Pct": null,
-                "cumulativeFromT0Pct": null,
-                "sinceFirstReactionPct": null
-              },
-              "AMZN": {
-                "close": 257.37,
-                "previousClose": 267.74,
-                "closeToClosePct": -3.87,
-                "relativeToT0Pct": null,
-                "cumulativeFromT0Pct": null,
-                "sinceFirstReactionPct": null
-              },
-              "GOOGL": {
-                "close": 272.66,
-                "previousClose": 282.44,
-                "closeToClosePct": -3.46,
-                "relativeToT0Pct": null,
-                "cumulativeFromT0Pct": null,
-                "sinceFirstReactionPct": null
-              },
-              "META": {
-                "close": 596.22,
-                "previousClose": 616.38,
-                "closeToClosePct": -3.27,
-                "relativeToT0Pct": null,
-                "cumulativeFromT0Pct": null,
-                "sinceFirstReactionPct": null
-              },
-              "TSLA": {
-                "close": 374.41,
-                "previousClose": 383.72,
-                "closeToClosePct": -2.43,
-                "relativeToT0Pct": null,
-                "cumulativeFromT0Pct": null,
-                "sinceFirstReactionPct": null
-              },
-              "QQQ": {
-                "close": 645.04,
-                "previousClose": 659.51,
-                "closeToClosePct": -2.19,
-                "relativeToT0Pct": null,
-                "cumulativeFromT0Pct": null,
-                "sinceFirstReactionPct": null
-              },
-              "SMH": {
-                "close": 447.48,
-                "previousClose": 459.54,
-                "closeToClosePct": -2.62,
-                "relativeToT0Pct": null,
-                "cumulativeFromT0Pct": null,
-                "sinceFirstReactionPct": null
-              },
-              "SOXX": {
-                "close": 137.95,
-                "previousClose": 141.85,
-                "closeToClosePct": -2.75,
-                "relativeToT0Pct": null,
-                "cumulativeFromT0Pct": null,
-                "sinceFirstReactionPct": null
-              },
-              "I:COMP": {
-                "close": 23879.19931641055,
-                "previousClose": 24429.88474877071,
-                "closeToClosePct": -2.25,
-                "relativeToT0Pct": null,
-                "cumulativeFromT0Pct": null,
-                "sinceFirstReactionPct": null
-              },
-              "I:SOX": {
-                "close": 9419.72239497284,
-                "previousClose": 9652.79660992175,
-                "closeToClosePct": -2.41,
-                "relativeToT0Pct": null,
-                "cumulativeFromT0Pct": null,
-                "sinceFirstReactionPct": null
-              }
-            }
-          },
           {
             "date": "2026-11-20",
             "offset": null,
@@ -146009,9 +145953,143 @@
                 "sinceFirstReactionPct": null
               }
             }
+          },
+          {
+            "date": "2026-12-01",
+            "offset": null,
+            "assets": {
+              "NVDA": {
+                "close": 156.67,
+                "previousClose": 152.55,
+                "closeToClosePct": 2.7,
+                "relativeToT0Pct": null,
+                "cumulativeFromT0Pct": null,
+                "sinceFirstReactionPct": null
+              },
+              "AMD": {
+                "close": 463.7,
+                "previousClose": 427.78,
+                "closeToClosePct": 8.4,
+                "relativeToT0Pct": null,
+                "cumulativeFromT0Pct": null,
+                "sinceFirstReactionPct": null
+              },
+              "AVGO": {
+                "close": 341.86,
+                "previousClose": 324.3,
+                "closeToClosePct": 5.41,
+                "relativeToT0Pct": null,
+                "cumulativeFromT0Pct": null,
+                "sinceFirstReactionPct": null
+              },
+              "TSM": {
+                "close": 378.32,
+                "previousClose": 365.37,
+                "closeToClosePct": 3.54,
+                "relativeToT0Pct": null,
+                "cumulativeFromT0Pct": null,
+                "sinceFirstReactionPct": null
+              },
+              "MU": {
+                "close": 731.58,
+                "previousClose": 690.46,
+                "closeToClosePct": 5.96,
+                "relativeToT0Pct": null,
+                "cumulativeFromT0Pct": null,
+                "sinceFirstReactionPct": null
+              },
+              "AAPL": {
+                "close": 351.19,
+                "previousClose": 354,
+                "closeToClosePct": -0.79,
+                "relativeToT0Pct": null,
+                "cumulativeFromT0Pct": null,
+                "sinceFirstReactionPct": null
+              },
+              "MSFT": {
+                "close": 475.46,
+                "previousClose": 487.2,
+                "closeToClosePct": -2.41,
+                "relativeToT0Pct": null,
+                "cumulativeFromT0Pct": null,
+                "sinceFirstReactionPct": null
+              },
+              "AMZN": {
+                "close": 262.48,
+                "previousClose": 258.74,
+                "closeToClosePct": 1.45,
+                "relativeToT0Pct": null,
+                "cumulativeFromT0Pct": null,
+                "sinceFirstReactionPct": null
+              },
+              "GOOGL": {
+                "close": 299.975,
+                "previousClose": 295.16,
+                "closeToClosePct": 1.63,
+                "relativeToT0Pct": null,
+                "cumulativeFromT0Pct": null,
+                "sinceFirstReactionPct": null
+              },
+              "META": {
+                "close": 647.97,
+                "previousClose": 633.47,
+                "closeToClosePct": 2.29,
+                "relativeToT0Pct": null,
+                "cumulativeFromT0Pct": null,
+                "sinceFirstReactionPct": null
+              },
+              "TSLA": {
+                "close": 424.46,
+                "previousClose": 413.73,
+                "closeToClosePct": 2.59,
+                "relativeToT0Pct": null,
+                "cumulativeFromT0Pct": null,
+                "sinceFirstReactionPct": null
+              },
+              "QQQ": {
+                "close": 670.01,
+                "previousClose": 658.15,
+                "closeToClosePct": 1.8,
+                "relativeToT0Pct": null,
+                "cumulativeFromT0Pct": null,
+                "sinceFirstReactionPct": null
+              },
+              "SMH": {
+                "close": 467.13,
+                "previousClose": 449.22,
+                "closeToClosePct": 3.99,
+                "relativeToT0Pct": null,
+                "cumulativeFromT0Pct": null,
+                "sinceFirstReactionPct": null
+              },
+              "SOXX": {
+                "close": 144.86,
+                "previousClose": 137.91,
+                "closeToClosePct": 5.04,
+                "relativeToT0Pct": null,
+                "cumulativeFromT0Pct": null,
+                "sinceFirstReactionPct": null
+              },
+              "I:COMP": {
+                "close": 24800.04665782056,
+                "previousClose": 24479.20758975599,
+                "closeToClosePct": 1.31,
+                "relativeToT0Pct": null,
+                "cumulativeFromT0Pct": null,
+                "sinceFirstReactionPct": null
+              },
+              "I:SOX": {
+                "close": 9883.18527980359,
+                "previousClose": 9438.70876866954,
+                "closeToClosePct": 4.71,
+                "relativeToT0Pct": null,
+                "cumulativeFromT0Pct": null,
+                "sinceFirstReactionPct": null
+              }
+            }
           }
         ],
-        "updatedAt": "2026-12-01"
+        "updatedAt": "2026-12-03"
       }
     },
     {
@@ -150687,9 +150765,143 @@
                 "sinceFirstReactionPct": 7.57
               }
             }
+          },
+          {
+            "date": "2026-12-01",
+            "offset": 4,
+            "assets": {
+              "NVDA": {
+                "close": 156.67,
+                "previousClose": 152.55,
+                "closeToClosePct": 2.7,
+                "relativeToT0Pct": 0.83,
+                "cumulativeFromT0Pct": 0.83,
+                "sinceFirstReactionPct": 4.94
+              },
+              "AMD": {
+                "close": 463.7,
+                "previousClose": 427.78,
+                "closeToClosePct": 8.4,
+                "relativeToT0Pct": 12.2,
+                "cumulativeFromT0Pct": 12.2,
+                "sinceFirstReactionPct": 14.2
+              },
+              "AVGO": {
+                "close": 341.86,
+                "previousClose": 324.3,
+                "closeToClosePct": 5.41,
+                "relativeToT0Pct": 13.54,
+                "cumulativeFromT0Pct": 13.54,
+                "sinceFirstReactionPct": 13.63
+              },
+              "TSM": {
+                "close": 378.32,
+                "previousClose": 365.37,
+                "closeToClosePct": 3.54,
+                "relativeToT0Pct": 8.34,
+                "cumulativeFromT0Pct": 8.34,
+                "sinceFirstReactionPct": 10.51
+              },
+              "MU": {
+                "close": 731.58,
+                "previousClose": 690.46,
+                "closeToClosePct": 5.96,
+                "relativeToT0Pct": 16.16,
+                "cumulativeFromT0Pct": 16.16,
+                "sinceFirstReactionPct": 21.68
+              },
+              "AAPL": {
+                "close": 351.19,
+                "previousClose": 354,
+                "closeToClosePct": -0.79,
+                "relativeToT0Pct": -0.81,
+                "cumulativeFromT0Pct": -0.81,
+                "sinceFirstReactionPct": -1.23
+              },
+              "MSFT": {
+                "close": 475.46,
+                "previousClose": 487.2,
+                "closeToClosePct": -2.41,
+                "relativeToT0Pct": -4.17,
+                "cumulativeFromT0Pct": -4.17,
+                "sinceFirstReactionPct": -2.95
+              },
+              "AMZN": {
+                "close": 262.48,
+                "previousClose": 258.74,
+                "closeToClosePct": 1.45,
+                "relativeToT0Pct": 4.04,
+                "cumulativeFromT0Pct": 4.04,
+                "sinceFirstReactionPct": 7.38
+              },
+              "GOOGL": {
+                "close": 299.975,
+                "previousClose": 295.16,
+                "closeToClosePct": 1.63,
+                "relativeToT0Pct": 7.5,
+                "cumulativeFromT0Pct": 7.5,
+                "sinceFirstReactionPct": 9.84
+              },
+              "META": {
+                "close": 647.97,
+                "previousClose": 633.47,
+                "closeToClosePct": 2.29,
+                "relativeToT0Pct": 9.86,
+                "cumulativeFromT0Pct": 9.86,
+                "sinceFirstReactionPct": 6.24
+              },
+              "TSLA": {
+                "close": 424.46,
+                "previousClose": 413.73,
+                "closeToClosePct": 2.59,
+                "relativeToT0Pct": 10.34,
+                "cumulativeFromT0Pct": 10.34,
+                "sinceFirstReactionPct": 11.66
+              },
+              "QQQ": {
+                "close": 670.01,
+                "previousClose": 658.15,
+                "closeToClosePct": 1.8,
+                "relativeToT0Pct": 5,
+                "cumulativeFromT0Pct": 5,
+                "sinceFirstReactionPct": 5.69
+              },
+              "SMH": {
+                "close": 467.13,
+                "previousClose": 449.22,
+                "closeToClosePct": 3.99,
+                "relativeToT0Pct": 9.46,
+                "cumulativeFromT0Pct": 9.46,
+                "sinceFirstReactionPct": 10.57
+              },
+              "SOXX": {
+                "close": 144.86,
+                "previousClose": 137.91,
+                "closeToClosePct": 5.04,
+                "relativeToT0Pct": 12.63,
+                "cumulativeFromT0Pct": 12.63,
+                "sinceFirstReactionPct": 13.19
+              },
+              "I:COMP": {
+                "close": 24800.04665782056,
+                "previousClose": 24479.20758975599,
+                "closeToClosePct": 1.31,
+                "relativeToT0Pct": 4.49,
+                "cumulativeFromT0Pct": 4.49,
+                "sinceFirstReactionPct": 5.15
+              },
+              "I:SOX": {
+                "close": 9883.18527980359,
+                "previousClose": 9438.70876866954,
+                "closeToClosePct": 4.71,
+                "relativeToT0Pct": 11.9,
+                "cumulativeFromT0Pct": 11.9,
+                "sinceFirstReactionPct": 12.63
+              }
+            }
           }
         ],
-        "updatedAt": "2026-12-01"
+        "updatedAt": "2026-12-03"
       },
       "indexLevels": {
         "nasdaq": {
@@ -159124,9 +159336,143 @@
                 "sinceFirstReactionPct": 6.86
               }
             }
+          },
+          {
+            "date": "2026-12-01",
+            "offset": 5,
+            "assets": {
+              "NVDA": {
+                "close": 156.67,
+                "previousClose": 152.55,
+                "closeToClosePct": 2.7,
+                "relativeToT0Pct": -5.08,
+                "cumulativeFromT0Pct": -5.08,
+                "sinceFirstReactionPct": 0.83
+              },
+              "AMD": {
+                "close": 463.7,
+                "previousClose": 427.78,
+                "closeToClosePct": 8.4,
+                "relativeToT0Pct": 2.26,
+                "cumulativeFromT0Pct": 2.26,
+                "sinceFirstReactionPct": 12.2
+              },
+              "AVGO": {
+                "close": 341.86,
+                "previousClose": 324.3,
+                "closeToClosePct": 5.41,
+                "relativeToT0Pct": 9.03,
+                "cumulativeFromT0Pct": 9.03,
+                "sinceFirstReactionPct": 13.54
+              },
+              "TSM": {
+                "close": 378.32,
+                "previousClose": 365.37,
+                "closeToClosePct": 3.54,
+                "relativeToT0Pct": 4.05,
+                "cumulativeFromT0Pct": 4.05,
+                "sinceFirstReactionPct": 8.34
+              },
+              "MU": {
+                "close": 731.58,
+                "previousClose": 690.46,
+                "closeToClosePct": 5.96,
+                "relativeToT0Pct": 3.37,
+                "cumulativeFromT0Pct": 3.37,
+                "sinceFirstReactionPct": 16.16
+              },
+              "AAPL": {
+                "close": 351.19,
+                "previousClose": 354,
+                "closeToClosePct": -0.79,
+                "relativeToT0Pct": 0.6,
+                "cumulativeFromT0Pct": 0.6,
+                "sinceFirstReactionPct": -0.81
+              },
+              "MSFT": {
+                "close": 475.46,
+                "previousClose": 487.2,
+                "closeToClosePct": -2.41,
+                "relativeToT0Pct": -3.46,
+                "cumulativeFromT0Pct": -3.46,
+                "sinceFirstReactionPct": -4.17
+              },
+              "AMZN": {
+                "close": 262.48,
+                "previousClose": 258.74,
+                "closeToClosePct": 1.45,
+                "relativeToT0Pct": 2.78,
+                "cumulativeFromT0Pct": 2.78,
+                "sinceFirstReactionPct": 4.04
+              },
+              "GOOGL": {
+                "close": 299.975,
+                "previousClose": 295.16,
+                "closeToClosePct": 1.63,
+                "relativeToT0Pct": 6.34,
+                "cumulativeFromT0Pct": 6.34,
+                "sinceFirstReactionPct": 7.5
+              },
+              "META": {
+                "close": 647.97,
+                "previousClose": 633.47,
+                "closeToClosePct": 2.29,
+                "relativeToT0Pct": 8.43,
+                "cumulativeFromT0Pct": 8.43,
+                "sinceFirstReactionPct": 9.86
+              },
+              "TSLA": {
+                "close": 424.46,
+                "previousClose": 413.73,
+                "closeToClosePct": 2.59,
+                "relativeToT0Pct": 10.12,
+                "cumulativeFromT0Pct": 10.12,
+                "sinceFirstReactionPct": 10.34
+              },
+              "QQQ": {
+                "close": 670.01,
+                "previousClose": 658.15,
+                "closeToClosePct": 1.8,
+                "relativeToT0Pct": 2.92,
+                "cumulativeFromT0Pct": 2.92,
+                "sinceFirstReactionPct": 5
+              },
+              "SMH": {
+                "close": 467.13,
+                "previousClose": 449.22,
+                "closeToClosePct": 3.99,
+                "relativeToT0Pct": 1.51,
+                "cumulativeFromT0Pct": 1.51,
+                "sinceFirstReactionPct": 9.46
+              },
+              "SOXX": {
+                "close": 144.86,
+                "previousClose": 137.91,
+                "closeToClosePct": 5.04,
+                "relativeToT0Pct": 3.31,
+                "cumulativeFromT0Pct": 3.31,
+                "sinceFirstReactionPct": 12.63
+              },
+              "I:COMP": {
+                "close": 24800.04665782056,
+                "previousClose": 24479.20758975599,
+                "closeToClosePct": 1.31,
+                "relativeToT0Pct": 2.95,
+                "cumulativeFromT0Pct": 2.95,
+                "sinceFirstReactionPct": 4.49
+              },
+              "I:SOX": {
+                "close": 9883.18527980359,
+                "previousClose": 9438.70876866954,
+                "closeToClosePct": 4.71,
+                "relativeToT0Pct": 3.08,
+                "cumulativeFromT0Pct": 3.08,
+                "sinceFirstReactionPct": 11.9
+              }
+            }
           }
         ],
-        "updatedAt": "2026-12-01"
+        "updatedAt": "2026-12-03"
       }
     },
     {
@@ -160845,9 +161191,143 @@
                 "sinceFirstReactionPct": 6.86
               }
             }
+          },
+          {
+            "date": "2026-12-01",
+            "offset": 5,
+            "assets": {
+              "NVDA": {
+                "close": 156.67,
+                "previousClose": 152.55,
+                "closeToClosePct": 2.7,
+                "relativeToT0Pct": -5.08,
+                "cumulativeFromT0Pct": -5.08,
+                "sinceFirstReactionPct": 0.83
+              },
+              "AMD": {
+                "close": 463.7,
+                "previousClose": 427.78,
+                "closeToClosePct": 8.4,
+                "relativeToT0Pct": 2.26,
+                "cumulativeFromT0Pct": 2.26,
+                "sinceFirstReactionPct": 12.2
+              },
+              "AVGO": {
+                "close": 341.86,
+                "previousClose": 324.3,
+                "closeToClosePct": 5.41,
+                "relativeToT0Pct": 9.03,
+                "cumulativeFromT0Pct": 9.03,
+                "sinceFirstReactionPct": 13.54
+              },
+              "TSM": {
+                "close": 378.32,
+                "previousClose": 365.37,
+                "closeToClosePct": 3.54,
+                "relativeToT0Pct": 4.05,
+                "cumulativeFromT0Pct": 4.05,
+                "sinceFirstReactionPct": 8.34
+              },
+              "MU": {
+                "close": 731.58,
+                "previousClose": 690.46,
+                "closeToClosePct": 5.96,
+                "relativeToT0Pct": 3.37,
+                "cumulativeFromT0Pct": 3.37,
+                "sinceFirstReactionPct": 16.16
+              },
+              "AAPL": {
+                "close": 351.19,
+                "previousClose": 354,
+                "closeToClosePct": -0.79,
+                "relativeToT0Pct": 0.6,
+                "cumulativeFromT0Pct": 0.6,
+                "sinceFirstReactionPct": -0.81
+              },
+              "MSFT": {
+                "close": 475.46,
+                "previousClose": 487.2,
+                "closeToClosePct": -2.41,
+                "relativeToT0Pct": -3.46,
+                "cumulativeFromT0Pct": -3.46,
+                "sinceFirstReactionPct": -4.17
+              },
+              "AMZN": {
+                "close": 262.48,
+                "previousClose": 258.74,
+                "closeToClosePct": 1.45,
+                "relativeToT0Pct": 2.78,
+                "cumulativeFromT0Pct": 2.78,
+                "sinceFirstReactionPct": 4.04
+              },
+              "GOOGL": {
+                "close": 299.975,
+                "previousClose": 295.16,
+                "closeToClosePct": 1.63,
+                "relativeToT0Pct": 6.34,
+                "cumulativeFromT0Pct": 6.34,
+                "sinceFirstReactionPct": 7.5
+              },
+              "META": {
+                "close": 647.97,
+                "previousClose": 633.47,
+                "closeToClosePct": 2.29,
+                "relativeToT0Pct": 8.43,
+                "cumulativeFromT0Pct": 8.43,
+                "sinceFirstReactionPct": 9.86
+              },
+              "TSLA": {
+                "close": 424.46,
+                "previousClose": 413.73,
+                "closeToClosePct": 2.59,
+                "relativeToT0Pct": 10.12,
+                "cumulativeFromT0Pct": 10.12,
+                "sinceFirstReactionPct": 10.34
+              },
+              "QQQ": {
+                "close": 670.01,
+                "previousClose": 658.15,
+                "closeToClosePct": 1.8,
+                "relativeToT0Pct": 2.92,
+                "cumulativeFromT0Pct": 2.92,
+                "sinceFirstReactionPct": 5
+              },
+              "SMH": {
+                "close": 467.13,
+                "previousClose": 449.22,
+                "closeToClosePct": 3.99,
+                "relativeToT0Pct": 1.51,
+                "cumulativeFromT0Pct": 1.51,
+                "sinceFirstReactionPct": 9.46
+              },
+              "SOXX": {
+                "close": 144.86,
+                "previousClose": 137.91,
+                "closeToClosePct": 5.04,
+                "relativeToT0Pct": 3.31,
+                "cumulativeFromT0Pct": 3.31,
+                "sinceFirstReactionPct": 12.63
+              },
+              "I:COMP": {
+                "close": 24800.04665782056,
+                "previousClose": 24479.20758975599,
+                "closeToClosePct": 1.31,
+                "relativeToT0Pct": 2.95,
+                "cumulativeFromT0Pct": 2.95,
+                "sinceFirstReactionPct": 4.49
+              },
+              "I:SOX": {
+                "close": 9883.18527980359,
+                "previousClose": 9438.70876866954,
+                "closeToClosePct": 4.71,
+                "relativeToT0Pct": 3.08,
+                "cumulativeFromT0Pct": 3.08,
+                "sinceFirstReactionPct": 11.9
+              }
+            }
           }
         ],
-        "updatedAt": "2026-12-01"
+        "updatedAt": "2026-12-03"
       }
     },
     {
@@ -162642,9 +163122,143 @@
                 "sinceFirstReactionPct": 6.86
               }
             }
+          },
+          {
+            "date": "2026-12-01",
+            "offset": 5,
+            "assets": {
+              "NVDA": {
+                "close": 156.67,
+                "previousClose": 152.55,
+                "closeToClosePct": 2.7,
+                "relativeToT0Pct": -5.08,
+                "cumulativeFromT0Pct": -5.08,
+                "sinceFirstReactionPct": 0.83
+              },
+              "AMD": {
+                "close": 463.7,
+                "previousClose": 427.78,
+                "closeToClosePct": 8.4,
+                "relativeToT0Pct": 2.26,
+                "cumulativeFromT0Pct": 2.26,
+                "sinceFirstReactionPct": 12.2
+              },
+              "AVGO": {
+                "close": 341.86,
+                "previousClose": 324.3,
+                "closeToClosePct": 5.41,
+                "relativeToT0Pct": 9.03,
+                "cumulativeFromT0Pct": 9.03,
+                "sinceFirstReactionPct": 13.54
+              },
+              "TSM": {
+                "close": 378.32,
+                "previousClose": 365.37,
+                "closeToClosePct": 3.54,
+                "relativeToT0Pct": 4.05,
+                "cumulativeFromT0Pct": 4.05,
+                "sinceFirstReactionPct": 8.34
+              },
+              "MU": {
+                "close": 731.58,
+                "previousClose": 690.46,
+                "closeToClosePct": 5.96,
+                "relativeToT0Pct": 3.37,
+                "cumulativeFromT0Pct": 3.37,
+                "sinceFirstReactionPct": 16.16
+              },
+              "AAPL": {
+                "close": 351.19,
+                "previousClose": 354,
+                "closeToClosePct": -0.79,
+                "relativeToT0Pct": 0.6,
+                "cumulativeFromT0Pct": 0.6,
+                "sinceFirstReactionPct": -0.81
+              },
+              "MSFT": {
+                "close": 475.46,
+                "previousClose": 487.2,
+                "closeToClosePct": -2.41,
+                "relativeToT0Pct": -3.46,
+                "cumulativeFromT0Pct": -3.46,
+                "sinceFirstReactionPct": -4.17
+              },
+              "AMZN": {
+                "close": 262.48,
+                "previousClose": 258.74,
+                "closeToClosePct": 1.45,
+                "relativeToT0Pct": 2.78,
+                "cumulativeFromT0Pct": 2.78,
+                "sinceFirstReactionPct": 4.04
+              },
+              "GOOGL": {
+                "close": 299.975,
+                "previousClose": 295.16,
+                "closeToClosePct": 1.63,
+                "relativeToT0Pct": 6.34,
+                "cumulativeFromT0Pct": 6.34,
+                "sinceFirstReactionPct": 7.5
+              },
+              "META": {
+                "close": 647.97,
+                "previousClose": 633.47,
+                "closeToClosePct": 2.29,
+                "relativeToT0Pct": 8.43,
+                "cumulativeFromT0Pct": 8.43,
+                "sinceFirstReactionPct": 9.86
+              },
+              "TSLA": {
+                "close": 424.46,
+                "previousClose": 413.73,
+                "closeToClosePct": 2.59,
+                "relativeToT0Pct": 10.12,
+                "cumulativeFromT0Pct": 10.12,
+                "sinceFirstReactionPct": 10.34
+              },
+              "QQQ": {
+                "close": 670.01,
+                "previousClose": 658.15,
+                "closeToClosePct": 1.8,
+                "relativeToT0Pct": 2.92,
+                "cumulativeFromT0Pct": 2.92,
+                "sinceFirstReactionPct": 5
+              },
+              "SMH": {
+                "close": 467.13,
+                "previousClose": 449.22,
+                "closeToClosePct": 3.99,
+                "relativeToT0Pct": 1.51,
+                "cumulativeFromT0Pct": 1.51,
+                "sinceFirstReactionPct": 9.46
+              },
+              "SOXX": {
+                "close": 144.86,
+                "previousClose": 137.91,
+                "closeToClosePct": 5.04,
+                "relativeToT0Pct": 3.31,
+                "cumulativeFromT0Pct": 3.31,
+                "sinceFirstReactionPct": 12.63
+              },
+              "I:COMP": {
+                "close": 24800.04665782056,
+                "previousClose": 24479.20758975599,
+                "closeToClosePct": 1.31,
+                "relativeToT0Pct": 2.95,
+                "cumulativeFromT0Pct": 2.95,
+                "sinceFirstReactionPct": 4.49
+              },
+              "I:SOX": {
+                "close": 9883.18527980359,
+                "previousClose": 9438.70876866954,
+                "closeToClosePct": 4.71,
+                "relativeToT0Pct": 3.08,
+                "cumulativeFromT0Pct": 3.08,
+                "sinceFirstReactionPct": 11.9
+              }
+            }
           }
         ],
-        "updatedAt": "2026-12-01"
+        "updatedAt": "2026-12-03"
       }
     },
     {
@@ -164363,9 +164977,143 @@
                 "sinceFirstReactionPct": 6.86
               }
             }
+          },
+          {
+            "date": "2026-12-01",
+            "offset": 5,
+            "assets": {
+              "NVDA": {
+                "close": 156.67,
+                "previousClose": 152.55,
+                "closeToClosePct": 2.7,
+                "relativeToT0Pct": -5.08,
+                "cumulativeFromT0Pct": -5.08,
+                "sinceFirstReactionPct": 0.83
+              },
+              "AMD": {
+                "close": 463.7,
+                "previousClose": 427.78,
+                "closeToClosePct": 8.4,
+                "relativeToT0Pct": 2.26,
+                "cumulativeFromT0Pct": 2.26,
+                "sinceFirstReactionPct": 12.2
+              },
+              "AVGO": {
+                "close": 341.86,
+                "previousClose": 324.3,
+                "closeToClosePct": 5.41,
+                "relativeToT0Pct": 9.03,
+                "cumulativeFromT0Pct": 9.03,
+                "sinceFirstReactionPct": 13.54
+              },
+              "TSM": {
+                "close": 378.32,
+                "previousClose": 365.37,
+                "closeToClosePct": 3.54,
+                "relativeToT0Pct": 4.05,
+                "cumulativeFromT0Pct": 4.05,
+                "sinceFirstReactionPct": 8.34
+              },
+              "MU": {
+                "close": 731.58,
+                "previousClose": 690.46,
+                "closeToClosePct": 5.96,
+                "relativeToT0Pct": 3.37,
+                "cumulativeFromT0Pct": 3.37,
+                "sinceFirstReactionPct": 16.16
+              },
+              "AAPL": {
+                "close": 351.19,
+                "previousClose": 354,
+                "closeToClosePct": -0.79,
+                "relativeToT0Pct": 0.6,
+                "cumulativeFromT0Pct": 0.6,
+                "sinceFirstReactionPct": -0.81
+              },
+              "MSFT": {
+                "close": 475.46,
+                "previousClose": 487.2,
+                "closeToClosePct": -2.41,
+                "relativeToT0Pct": -3.46,
+                "cumulativeFromT0Pct": -3.46,
+                "sinceFirstReactionPct": -4.17
+              },
+              "AMZN": {
+                "close": 262.48,
+                "previousClose": 258.74,
+                "closeToClosePct": 1.45,
+                "relativeToT0Pct": 2.78,
+                "cumulativeFromT0Pct": 2.78,
+                "sinceFirstReactionPct": 4.04
+              },
+              "GOOGL": {
+                "close": 299.975,
+                "previousClose": 295.16,
+                "closeToClosePct": 1.63,
+                "relativeToT0Pct": 6.34,
+                "cumulativeFromT0Pct": 6.34,
+                "sinceFirstReactionPct": 7.5
+              },
+              "META": {
+                "close": 647.97,
+                "previousClose": 633.47,
+                "closeToClosePct": 2.29,
+                "relativeToT0Pct": 8.43,
+                "cumulativeFromT0Pct": 8.43,
+                "sinceFirstReactionPct": 9.86
+              },
+              "TSLA": {
+                "close": 424.46,
+                "previousClose": 413.73,
+                "closeToClosePct": 2.59,
+                "relativeToT0Pct": 10.12,
+                "cumulativeFromT0Pct": 10.12,
+                "sinceFirstReactionPct": 10.34
+              },
+              "QQQ": {
+                "close": 670.01,
+                "previousClose": 658.15,
+                "closeToClosePct": 1.8,
+                "relativeToT0Pct": 2.92,
+                "cumulativeFromT0Pct": 2.92,
+                "sinceFirstReactionPct": 5
+              },
+              "SMH": {
+                "close": 467.13,
+                "previousClose": 449.22,
+                "closeToClosePct": 3.99,
+                "relativeToT0Pct": 1.51,
+                "cumulativeFromT0Pct": 1.51,
+                "sinceFirstReactionPct": 9.46
+              },
+              "SOXX": {
+                "close": 144.86,
+                "previousClose": 137.91,
+                "closeToClosePct": 5.04,
+                "relativeToT0Pct": 3.31,
+                "cumulativeFromT0Pct": 3.31,
+                "sinceFirstReactionPct": 12.63
+              },
+              "I:COMP": {
+                "close": 24800.04665782056,
+                "previousClose": 24479.20758975599,
+                "closeToClosePct": 1.31,
+                "relativeToT0Pct": 2.95,
+                "cumulativeFromT0Pct": 2.95,
+                "sinceFirstReactionPct": 4.49
+              },
+              "I:SOX": {
+                "close": 9883.18527980359,
+                "previousClose": 9438.70876866954,
+                "closeToClosePct": 4.71,
+                "relativeToT0Pct": 3.08,
+                "cumulativeFromT0Pct": 3.08,
+                "sinceFirstReactionPct": 11.9
+              }
+            }
           }
         ],
-        "updatedAt": "2026-12-01"
+        "updatedAt": "2026-12-03"
       }
     },
     {
@@ -166566,9 +167314,143 @@
                 "sinceFirstReactionPct": null
               }
             }
+          },
+          {
+            "date": "2026-12-01",
+            "offset": 1,
+            "assets": {
+              "NVDA": {
+                "close": 156.67,
+                "previousClose": 152.55,
+                "closeToClosePct": 2.7,
+                "relativeToT0Pct": 2.7,
+                "cumulativeFromT0Pct": 2.7,
+                "sinceFirstReactionPct": 0
+              },
+              "AMD": {
+                "close": 463.7,
+                "previousClose": 427.78,
+                "closeToClosePct": 8.4,
+                "relativeToT0Pct": 8.4,
+                "cumulativeFromT0Pct": 8.4,
+                "sinceFirstReactionPct": 0
+              },
+              "AVGO": {
+                "close": 341.86,
+                "previousClose": 324.3,
+                "closeToClosePct": 5.41,
+                "relativeToT0Pct": 5.41,
+                "cumulativeFromT0Pct": 5.41,
+                "sinceFirstReactionPct": 0
+              },
+              "TSM": {
+                "close": 378.32,
+                "previousClose": 365.37,
+                "closeToClosePct": 3.54,
+                "relativeToT0Pct": 3.54,
+                "cumulativeFromT0Pct": 3.54,
+                "sinceFirstReactionPct": 0
+              },
+              "MU": {
+                "close": 731.58,
+                "previousClose": 690.46,
+                "closeToClosePct": 5.96,
+                "relativeToT0Pct": 5.96,
+                "cumulativeFromT0Pct": 5.96,
+                "sinceFirstReactionPct": 0
+              },
+              "AAPL": {
+                "close": 351.19,
+                "previousClose": 354,
+                "closeToClosePct": -0.79,
+                "relativeToT0Pct": -0.79,
+                "cumulativeFromT0Pct": -0.79,
+                "sinceFirstReactionPct": 0
+              },
+              "MSFT": {
+                "close": 475.46,
+                "previousClose": 487.2,
+                "closeToClosePct": -2.41,
+                "relativeToT0Pct": -2.41,
+                "cumulativeFromT0Pct": -2.41,
+                "sinceFirstReactionPct": 0
+              },
+              "AMZN": {
+                "close": 262.48,
+                "previousClose": 258.74,
+                "closeToClosePct": 1.45,
+                "relativeToT0Pct": 1.45,
+                "cumulativeFromT0Pct": 1.45,
+                "sinceFirstReactionPct": 0
+              },
+              "GOOGL": {
+                "close": 299.975,
+                "previousClose": 295.16,
+                "closeToClosePct": 1.63,
+                "relativeToT0Pct": 1.63,
+                "cumulativeFromT0Pct": 1.63,
+                "sinceFirstReactionPct": 0
+              },
+              "META": {
+                "close": 647.97,
+                "previousClose": 633.47,
+                "closeToClosePct": 2.29,
+                "relativeToT0Pct": 2.29,
+                "cumulativeFromT0Pct": 2.29,
+                "sinceFirstReactionPct": 0
+              },
+              "TSLA": {
+                "close": 424.46,
+                "previousClose": 413.73,
+                "closeToClosePct": 2.59,
+                "relativeToT0Pct": 2.59,
+                "cumulativeFromT0Pct": 2.59,
+                "sinceFirstReactionPct": 0
+              },
+              "QQQ": {
+                "close": 670.01,
+                "previousClose": 658.15,
+                "closeToClosePct": 1.8,
+                "relativeToT0Pct": 1.8,
+                "cumulativeFromT0Pct": 1.8,
+                "sinceFirstReactionPct": 0
+              },
+              "SMH": {
+                "close": 467.13,
+                "previousClose": 449.22,
+                "closeToClosePct": 3.99,
+                "relativeToT0Pct": 3.99,
+                "cumulativeFromT0Pct": 3.99,
+                "sinceFirstReactionPct": 0
+              },
+              "SOXX": {
+                "close": 144.86,
+                "previousClose": 137.91,
+                "closeToClosePct": 5.04,
+                "relativeToT0Pct": 5.04,
+                "cumulativeFromT0Pct": 5.04,
+                "sinceFirstReactionPct": 0
+              },
+              "I:COMP": {
+                "close": 24800.04665782056,
+                "previousClose": 24479.20758975599,
+                "closeToClosePct": 1.31,
+                "relativeToT0Pct": 1.31,
+                "cumulativeFromT0Pct": 1.31,
+                "sinceFirstReactionPct": 0
+              },
+              "I:SOX": {
+                "close": 9883.18527980359,
+                "previousClose": 9438.70876866954,
+                "closeToClosePct": 4.71,
+                "relativeToT0Pct": 4.71,
+                "cumulativeFromT0Pct": 4.71,
+                "sinceFirstReactionPct": 0
+              }
+            }
           }
         ],
-        "updatedAt": "2026-12-01"
+        "updatedAt": "2026-12-03"
       }
     },
     {
@@ -166815,18 +167697,18 @@
           ]
         },
         "releaseSession": "16:30",
-        "windowStatus": "pre-event-partial",
+        "windowStatus": "post-event-partial",
         "method": "For every asset, adjusted close and prior trading-session close; close-to-close %, every T-7 to T+7 session relative to T0 %, T0-to-T+n cumulative %, and reaction-close-to-T+n %. T0 is the earnings date. Future pre-event observations have dates but no T offsets until T0 exists.",
         "sessions": [
           {
             "date": "2026-11-19",
-            "offset": null,
+            "offset": -7,
             "assets": {
               "NVDA": {
                 "close": 145.98,
                 "previousClose": 150.96,
                 "closeToClosePct": -3.3,
-                "relativeToT0Pct": null,
+                "relativeToT0Pct": -6.82,
                 "cumulativeFromT0Pct": null,
                 "sinceFirstReactionPct": null
               },
@@ -166834,7 +167716,7 @@
                 "close": 489.19,
                 "previousClose": 530.14,
                 "closeToClosePct": -7.72,
-                "relativeToT0Pct": null,
+                "relativeToT0Pct": 5.5,
                 "cumulativeFromT0Pct": null,
                 "sinceFirstReactionPct": null
               },
@@ -166842,7 +167724,7 @@
                 "close": 346.65,
                 "previousClose": 354.05,
                 "closeToClosePct": -2.09,
-                "relativeToT0Pct": null,
+                "relativeToT0Pct": 1.4,
                 "cumulativeFromT0Pct": null,
                 "sinceFirstReactionPct": null
               },
@@ -166850,7 +167732,7 @@
                 "close": 352.09,
                 "previousClose": 362.62,
                 "closeToClosePct": -2.9,
-                "relativeToT0Pct": null,
+                "relativeToT0Pct": -6.93,
                 "cumulativeFromT0Pct": null,
                 "sinceFirstReactionPct": null
               },
@@ -166858,7 +167740,7 @@
                 "close": 690.44,
                 "previousClose": 705.27,
                 "closeToClosePct": -2.1,
-                "relativeToT0Pct": null,
+                "relativeToT0Pct": -5.62,
                 "cumulativeFromT0Pct": null,
                 "sinceFirstReactionPct": null
               },
@@ -166866,7 +167748,7 @@
                 "close": 349.21,
                 "previousClose": 352.45,
                 "closeToClosePct": -0.92,
-                "relativeToT0Pct": null,
+                "relativeToT0Pct": -0.56,
                 "cumulativeFromT0Pct": null,
                 "sinceFirstReactionPct": null
               },
@@ -166874,7 +167756,7 @@
                 "close": 498.3,
                 "previousClose": 508.29,
                 "closeToClosePct": -1.97,
-                "relativeToT0Pct": null,
+                "relativeToT0Pct": 4.8,
                 "cumulativeFromT0Pct": null,
                 "sinceFirstReactionPct": null
               },
@@ -166882,7 +167764,7 @@
                 "close": 257.37,
                 "previousClose": 267.74,
                 "closeToClosePct": -3.87,
-                "relativeToT0Pct": null,
+                "relativeToT0Pct": -1.95,
                 "cumulativeFromT0Pct": null,
                 "sinceFirstReactionPct": null
               },
@@ -166890,7 +167772,7 @@
                 "close": 272.66,
                 "previousClose": 282.44,
                 "closeToClosePct": -3.46,
-                "relativeToT0Pct": null,
+                "relativeToT0Pct": -9.11,
                 "cumulativeFromT0Pct": null,
                 "sinceFirstReactionPct": null
               },
@@ -166898,7 +167780,7 @@
                 "close": 596.22,
                 "previousClose": 616.38,
                 "closeToClosePct": -3.27,
-                "relativeToT0Pct": null,
+                "relativeToT0Pct": -7.99,
                 "cumulativeFromT0Pct": null,
                 "sinceFirstReactionPct": null
               },
@@ -166906,7 +167788,7 @@
                 "close": 374.41,
                 "previousClose": 383.72,
                 "closeToClosePct": -2.43,
-                "relativeToT0Pct": null,
+                "relativeToT0Pct": -11.79,
                 "cumulativeFromT0Pct": null,
                 "sinceFirstReactionPct": null
               },
@@ -166914,7 +167796,7 @@
                 "close": 645.04,
                 "previousClose": 659.51,
                 "closeToClosePct": -2.19,
-                "relativeToT0Pct": null,
+                "relativeToT0Pct": -3.73,
                 "cumulativeFromT0Pct": null,
                 "sinceFirstReactionPct": null
               },
@@ -166922,7 +167804,7 @@
                 "close": 447.48,
                 "previousClose": 459.54,
                 "closeToClosePct": -2.62,
-                "relativeToT0Pct": null,
+                "relativeToT0Pct": -4.21,
                 "cumulativeFromT0Pct": null,
                 "sinceFirstReactionPct": null
               },
@@ -166930,7 +167812,7 @@
                 "close": 137.95,
                 "previousClose": 141.85,
                 "closeToClosePct": -2.75,
-                "relativeToT0Pct": null,
+                "relativeToT0Pct": -4.77,
                 "cumulativeFromT0Pct": null,
                 "sinceFirstReactionPct": null
               },
@@ -166938,7 +167820,7 @@
                 "close": 23879.19931641055,
                 "previousClose": 24429.88474877071,
                 "closeToClosePct": -2.25,
-                "relativeToT0Pct": null,
+                "relativeToT0Pct": -3.71,
                 "cumulativeFromT0Pct": null,
                 "sinceFirstReactionPct": null
               },
@@ -166946,7 +167828,7 @@
                 "close": 9419.72239497284,
                 "previousClose": 9652.79660992175,
                 "closeToClosePct": -2.41,
-                "relativeToT0Pct": null,
+                "relativeToT0Pct": -4.69,
                 "cumulativeFromT0Pct": null,
                 "sinceFirstReactionPct": null
               }
@@ -166954,13 +167836,13 @@
           },
           {
             "date": "2026-11-20",
-            "offset": null,
+            "offset": -6,
             "assets": {
               "NVDA": {
                 "close": 125.53,
                 "previousClose": 145.98,
                 "closeToClosePct": -14.01,
-                "relativeToT0Pct": null,
+                "relativeToT0Pct": -19.88,
                 "cumulativeFromT0Pct": null,
                 "sinceFirstReactionPct": null
               },
@@ -166968,7 +167850,7 @@
                 "close": 424.39,
                 "previousClose": 489.19,
                 "closeToClosePct": -13.25,
-                "relativeToT0Pct": null,
+                "relativeToT0Pct": -8.48,
                 "cumulativeFromT0Pct": null,
                 "sinceFirstReactionPct": null
               },
@@ -166976,7 +167858,7 @@
                 "close": 304.41,
                 "previousClose": 346.65,
                 "closeToClosePct": -12.19,
-                "relativeToT0Pct": null,
+                "relativeToT0Pct": -10.95,
                 "cumulativeFromT0Pct": null,
                 "sinceFirstReactionPct": null
               },
@@ -166984,7 +167866,7 @@
                 "close": 318.71,
                 "previousClose": 352.09,
                 "closeToClosePct": -9.48,
-                "relativeToT0Pct": null,
+                "relativeToT0Pct": -15.76,
                 "cumulativeFromT0Pct": null,
                 "sinceFirstReactionPct": null
               },
@@ -166992,7 +167874,7 @@
                 "close": 594.51,
                 "previousClose": 690.44,
                 "closeToClosePct": -13.89,
-                "relativeToT0Pct": null,
+                "relativeToT0Pct": -18.74,
                 "cumulativeFromT0Pct": null,
                 "sinceFirstReactionPct": null
               },
@@ -167000,7 +167882,7 @@
                 "close": 342.56,
                 "previousClose": 349.21,
                 "closeToClosePct": -1.9,
-                "relativeToT0Pct": null,
+                "relativeToT0Pct": -2.46,
                 "cumulativeFromT0Pct": null,
                 "sinceFirstReactionPct": null
               },
@@ -167008,7 +167890,7 @@
                 "close": 484.52,
                 "previousClose": 498.3,
                 "closeToClosePct": -2.77,
-                "relativeToT0Pct": null,
+                "relativeToT0Pct": 1.91,
                 "cumulativeFromT0Pct": null,
                 "sinceFirstReactionPct": null
               },
@@ -167016,7 +167898,7 @@
                 "close": 246.82,
                 "previousClose": 257.37,
                 "closeToClosePct": -4.1,
-                "relativeToT0Pct": null,
+                "relativeToT0Pct": -5.97,
                 "cumulativeFromT0Pct": null,
                 "sinceFirstReactionPct": null
               },
@@ -167024,7 +167906,7 @@
                 "close": 265.29,
                 "previousClose": 272.66,
                 "closeToClosePct": -2.7,
-                "relativeToT0Pct": null,
+                "relativeToT0Pct": -11.56,
                 "cumulativeFromT0Pct": null,
                 "sinceFirstReactionPct": null
               },
@@ -167032,7 +167914,7 @@
                 "close": 560.84,
                 "previousClose": 596.22,
                 "closeToClosePct": -5.93,
-                "relativeToT0Pct": null,
+                "relativeToT0Pct": -13.45,
                 "cumulativeFromT0Pct": null,
                 "sinceFirstReactionPct": null
               },
@@ -167040,7 +167922,7 @@
                 "close": 345.82,
                 "previousClose": 374.41,
                 "closeToClosePct": -7.64,
-                "relativeToT0Pct": null,
+                "relativeToT0Pct": -18.53,
                 "cumulativeFromT0Pct": null,
                 "sinceFirstReactionPct": null
               },
@@ -167048,7 +167930,7 @@
                 "close": 608.45,
                 "previousClose": 645.04,
                 "closeToClosePct": -5.67,
-                "relativeToT0Pct": null,
+                "relativeToT0Pct": -9.19,
                 "cumulativeFromT0Pct": null,
                 "sinceFirstReactionPct": null
               },
@@ -167056,7 +167938,7 @@
                 "close": 400.06,
                 "previousClose": 447.48,
                 "closeToClosePct": -10.6,
-                "relativeToT0Pct": null,
+                "relativeToT0Pct": -14.36,
                 "cumulativeFromT0Pct": null,
                 "sinceFirstReactionPct": null
               },
@@ -167064,7 +167946,7 @@
                 "close": 123.4,
                 "previousClose": 137.95,
                 "closeToClosePct": -10.55,
-                "relativeToT0Pct": null,
+                "relativeToT0Pct": -14.81,
                 "cumulativeFromT0Pct": null,
                 "sinceFirstReactionPct": null
               },
@@ -167072,7 +167954,7 @@
                 "close": 22617.73296169506,
                 "previousClose": 23879.19931641055,
                 "closeToClosePct": -5.28,
-                "relativeToT0Pct": null,
+                "relativeToT0Pct": -8.8,
                 "cumulativeFromT0Pct": null,
                 "sinceFirstReactionPct": null
               },
@@ -167080,7 +167962,7 @@
                 "close": 8408.59042933662,
                 "previousClose": 9419.72239497284,
                 "closeToClosePct": -10.73,
-                "relativeToT0Pct": null,
+                "relativeToT0Pct": -14.92,
                 "cumulativeFromT0Pct": null,
                 "sinceFirstReactionPct": null
               }
@@ -167088,13 +167970,13 @@
           },
           {
             "date": "2026-11-23",
-            "offset": null,
+            "offset": -5,
             "assets": {
               "NVDA": {
                 "close": 165.05,
                 "previousClose": 125.53,
                 "closeToClosePct": 31.48,
-                "relativeToT0Pct": null,
+                "relativeToT0Pct": 5.35,
                 "cumulativeFromT0Pct": null,
                 "sinceFirstReactionPct": null
               },
@@ -167102,7 +167984,7 @@
                 "close": 453.46,
                 "previousClose": 424.39,
                 "closeToClosePct": 6.85,
-                "relativeToT0Pct": null,
+                "relativeToT0Pct": -2.21,
                 "cumulativeFromT0Pct": null,
                 "sinceFirstReactionPct": null
               },
@@ -167110,7 +167992,7 @@
                 "close": 313.55,
                 "previousClose": 304.41,
                 "closeToClosePct": 3,
-                "relativeToT0Pct": null,
+                "relativeToT0Pct": -8.28,
                 "cumulativeFromT0Pct": null,
                 "sinceFirstReactionPct": null
               },
@@ -167118,7 +168000,7 @@
                 "close": 363.6,
                 "previousClose": 318.71,
                 "closeToClosePct": 14.08,
-                "relativeToT0Pct": null,
+                "relativeToT0Pct": -3.89,
                 "cumulativeFromT0Pct": null,
                 "sinceFirstReactionPct": null
               },
@@ -167126,7 +168008,7 @@
                 "close": 707.7,
                 "previousClose": 594.51,
                 "closeToClosePct": 19.04,
-                "relativeToT0Pct": null,
+                "relativeToT0Pct": -3.26,
                 "cumulativeFromT0Pct": null,
                 "sinceFirstReactionPct": null
               },
@@ -167134,7 +168016,7 @@
                 "close": 349.08,
                 "previousClose": 342.56,
                 "closeToClosePct": 1.9,
-                "relativeToT0Pct": null,
+                "relativeToT0Pct": -0.6,
                 "cumulativeFromT0Pct": null,
                 "sinceFirstReactionPct": null
               },
@@ -167142,7 +168024,7 @@
                 "close": 492.5,
                 "previousClose": 484.52,
                 "closeToClosePct": 1.65,
-                "relativeToT0Pct": null,
+                "relativeToT0Pct": 3.58,
                 "cumulativeFromT0Pct": null,
                 "sinceFirstReactionPct": null
               },
@@ -167150,7 +168032,7 @@
                 "close": 255.39,
                 "previousClose": 246.82,
                 "closeToClosePct": 3.47,
-                "relativeToT0Pct": null,
+                "relativeToT0Pct": -2.7,
                 "cumulativeFromT0Pct": null,
                 "sinceFirstReactionPct": null
               },
@@ -167158,7 +168040,7 @@
                 "close": 282.1,
                 "previousClose": 265.29,
                 "closeToClosePct": 6.34,
-                "relativeToT0Pct": null,
+                "relativeToT0Pct": -5.96,
                 "cumulativeFromT0Pct": null,
                 "sinceFirstReactionPct": null
               },
@@ -167166,7 +168048,7 @@
                 "close": 597.6,
                 "previousClose": 560.84,
                 "closeToClosePct": 6.55,
-                "relativeToT0Pct": null,
+                "relativeToT0Pct": -7.77,
                 "cumulativeFromT0Pct": null,
                 "sinceFirstReactionPct": null
               },
@@ -167174,7 +168056,7 @@
                 "close": 385.46,
                 "previousClose": 345.82,
                 "closeToClosePct": 11.46,
-                "relativeToT0Pct": null,
+                "relativeToT0Pct": -9.19,
                 "cumulativeFromT0Pct": null,
                 "sinceFirstReactionPct": null
               },
@@ -167182,7 +168064,7 @@
                 "close": 651.03,
                 "previousClose": 608.45,
                 "closeToClosePct": 7,
-                "relativeToT0Pct": null,
+                "relativeToT0Pct": -2.83,
                 "cumulativeFromT0Pct": null,
                 "sinceFirstReactionPct": null
               },
@@ -167190,7 +168072,7 @@
                 "close": 460.18,
                 "previousClose": 400.06,
                 "closeToClosePct": 15.03,
-                "relativeToT0Pct": null,
+                "relativeToT0Pct": -1.49,
                 "cumulativeFromT0Pct": null,
                 "sinceFirstReactionPct": null
               },
@@ -167198,7 +168080,7 @@
                 "close": 140.22,
                 "previousClose": 123.4,
                 "closeToClosePct": 13.63,
-                "relativeToT0Pct": null,
+                "relativeToT0Pct": -3.2,
                 "cumulativeFromT0Pct": null,
                 "sinceFirstReactionPct": null
               },
@@ -167206,7 +168088,7 @@
                 "close": 24089.55767175866,
                 "previousClose": 22617.73296169506,
                 "closeToClosePct": 6.51,
-                "relativeToT0Pct": null,
+                "relativeToT0Pct": -2.86,
                 "cumulativeFromT0Pct": null,
                 "sinceFirstReactionPct": null
               },
@@ -167214,7 +168096,7 @@
                 "close": 9588.04975980834,
                 "previousClose": 8408.59042933662,
                 "closeToClosePct": 14.03,
-                "relativeToT0Pct": null,
+                "relativeToT0Pct": -2.99,
                 "cumulativeFromT0Pct": null,
                 "sinceFirstReactionPct": null
               }
@@ -167222,13 +168104,13 @@
           },
           {
             "date": "2026-11-24",
-            "offset": null,
+            "offset": -4,
             "assets": {
               "NVDA": {
                 "close": 155.38,
                 "previousClose": 165.05,
                 "closeToClosePct": -5.86,
-                "relativeToT0Pct": null,
+                "relativeToT0Pct": -0.82,
                 "cumulativeFromT0Pct": null,
                 "sinceFirstReactionPct": null
               },
@@ -167236,7 +168118,7 @@
                 "close": 413.27,
                 "previousClose": 453.46,
                 "closeToClosePct": -8.86,
-                "relativeToT0Pct": null,
+                "relativeToT0Pct": -10.88,
                 "cumulativeFromT0Pct": null,
                 "sinceFirstReactionPct": null
               },
@@ -167244,7 +168126,7 @@
                 "close": 301.08,
                 "previousClose": 313.55,
                 "closeToClosePct": -3.98,
-                "relativeToT0Pct": null,
+                "relativeToT0Pct": -11.93,
                 "cumulativeFromT0Pct": null,
                 "sinceFirstReactionPct": null
               },
@@ -167252,7 +168134,7 @@
                 "close": 349.2,
                 "previousClose": 363.6,
                 "closeToClosePct": -3.96,
-                "relativeToT0Pct": null,
+                "relativeToT0Pct": -7.7,
                 "cumulativeFromT0Pct": null,
                 "sinceFirstReactionPct": null
               },
@@ -167260,7 +168142,7 @@
                 "close": 629.79,
                 "previousClose": 707.7,
                 "closeToClosePct": -11.01,
-                "relativeToT0Pct": null,
+                "relativeToT0Pct": -13.91,
                 "cumulativeFromT0Pct": null,
                 "sinceFirstReactionPct": null
               },
@@ -167268,7 +168150,7 @@
                 "close": 354.07,
                 "previousClose": 349.08,
                 "closeToClosePct": 1.43,
-                "relativeToT0Pct": null,
+                "relativeToT0Pct": 0.82,
                 "cumulativeFromT0Pct": null,
                 "sinceFirstReactionPct": null
               },
@@ -167276,7 +168158,7 @@
                 "close": 496.13,
                 "previousClose": 492.5,
                 "closeToClosePct": 0.74,
-                "relativeToT0Pct": null,
+                "relativeToT0Pct": 4.35,
                 "cumulativeFromT0Pct": null,
                 "sinceFirstReactionPct": null
               },
@@ -167284,7 +168166,7 @@
                 "close": 252.29,
                 "previousClose": 255.39,
                 "closeToClosePct": -1.21,
-                "relativeToT0Pct": null,
+                "relativeToT0Pct": -3.88,
                 "cumulativeFromT0Pct": null,
                 "sinceFirstReactionPct": null
               },
@@ -167292,7 +168174,7 @@
                 "close": 279.05,
                 "previousClose": 282.1,
                 "closeToClosePct": -1.08,
-                "relativeToT0Pct": null,
+                "relativeToT0Pct": -6.98,
                 "cumulativeFromT0Pct": null,
                 "sinceFirstReactionPct": null
               },
@@ -167300,7 +168182,7 @@
                 "close": 589.82,
                 "previousClose": 597.6,
                 "closeToClosePct": -1.3,
-                "relativeToT0Pct": null,
+                "relativeToT0Pct": -8.97,
                 "cumulativeFromT0Pct": null,
                 "sinceFirstReactionPct": null
               },
@@ -167308,7 +168190,7 @@
                 "close": 384.68,
                 "previousClose": 385.46,
                 "closeToClosePct": -0.2,
-                "relativeToT0Pct": null,
+                "relativeToT0Pct": -9.37,
                 "cumulativeFromT0Pct": null,
                 "sinceFirstReactionPct": null
               },
@@ -167316,7 +168198,7 @@
                 "close": 638.1,
                 "previousClose": 651.03,
                 "closeToClosePct": -1.99,
-                "relativeToT0Pct": null,
+                "relativeToT0Pct": -4.76,
                 "cumulativeFromT0Pct": null,
                 "sinceFirstReactionPct": null
               },
@@ -167324,7 +168206,7 @@
                 "close": 426.75,
                 "previousClose": 460.18,
                 "closeToClosePct": -7.26,
-                "relativeToT0Pct": null,
+                "relativeToT0Pct": -8.64,
                 "cumulativeFromT0Pct": null,
                 "sinceFirstReactionPct": null
               },
@@ -167332,7 +168214,7 @@
                 "close": 128.62,
                 "previousClose": 140.22,
                 "closeToClosePct": -8.27,
-                "relativeToT0Pct": null,
+                "relativeToT0Pct": -11.21,
                 "cumulativeFromT0Pct": null,
                 "sinceFirstReactionPct": null
               },
@@ -167340,7 +168222,7 @@
                 "close": 23733.53533637607,
                 "previousClose": 24089.55767175866,
                 "closeToClosePct": -1.48,
-                "relativeToT0Pct": null,
+                "relativeToT0Pct": -4.3,
                 "cumulativeFromT0Pct": null,
                 "sinceFirstReactionPct": null
               },
@@ -167348,7 +168230,7 @@
                 "close": 8832.50082266461,
                 "previousClose": 9588.04975980834,
                 "closeToClosePct": -7.88,
-                "relativeToT0Pct": null,
+                "relativeToT0Pct": -10.63,
                 "cumulativeFromT0Pct": null,
                 "sinceFirstReactionPct": null
               }
@@ -167356,13 +168238,13 @@
           },
           {
             "date": "2026-11-25",
-            "offset": null,
+            "offset": -3,
             "assets": {
               "NVDA": {
                 "close": 149.3,
                 "previousClose": 155.38,
                 "closeToClosePct": -3.91,
-                "relativeToT0Pct": null,
+                "relativeToT0Pct": -4.7,
                 "cumulativeFromT0Pct": null,
                 "sinceFirstReactionPct": null
               },
@@ -167370,7 +168252,7 @@
                 "close": 406.03,
                 "previousClose": 413.27,
                 "closeToClosePct": -1.75,
-                "relativeToT0Pct": null,
+                "relativeToT0Pct": -12.44,
                 "cumulativeFromT0Pct": null,
                 "sinceFirstReactionPct": null
               },
@@ -167378,7 +168260,7 @@
                 "close": 300.86,
                 "previousClose": 301.08,
                 "closeToClosePct": -0.07,
-                "relativeToT0Pct": null,
+                "relativeToT0Pct": -11.99,
                 "cumulativeFromT0Pct": null,
                 "sinceFirstReactionPct": null
               },
@@ -167386,7 +168268,7 @@
                 "close": 342.34,
                 "previousClose": 349.2,
                 "closeToClosePct": -1.96,
-                "relativeToT0Pct": null,
+                "relativeToT0Pct": -9.51,
                 "cumulativeFromT0Pct": null,
                 "sinceFirstReactionPct": null
               },
@@ -167394,7 +168276,7 @@
                 "close": 601.25,
                 "previousClose": 629.79,
                 "closeToClosePct": -4.53,
-                "relativeToT0Pct": null,
+                "relativeToT0Pct": -17.81,
                 "cumulativeFromT0Pct": null,
                 "sinceFirstReactionPct": null
               },
@@ -167402,7 +168284,7 @@
                 "close": 355.58,
                 "previousClose": 354.07,
                 "closeToClosePct": 0.43,
-                "relativeToT0Pct": null,
+                "relativeToT0Pct": 1.25,
                 "cumulativeFromT0Pct": null,
                 "sinceFirstReactionPct": null
               },
@@ -167410,7 +168292,7 @@
                 "close": 489.93,
                 "previousClose": 496.13,
                 "closeToClosePct": -1.25,
-                "relativeToT0Pct": null,
+                "relativeToT0Pct": 3.04,
                 "cumulativeFromT0Pct": null,
                 "sinceFirstReactionPct": null
               },
@@ -167418,7 +168300,7 @@
                 "close": 244.43,
                 "previousClose": 252.29,
                 "closeToClosePct": -3.12,
-                "relativeToT0Pct": null,
+                "relativeToT0Pct": -6.88,
                 "cumulativeFromT0Pct": null,
                 "sinceFirstReactionPct": null
               },
@@ -167426,7 +168308,7 @@
                 "close": 273.1,
                 "previousClose": 279.05,
                 "closeToClosePct": -2.13,
-                "relativeToT0Pct": null,
+                "relativeToT0Pct": -8.96,
                 "cumulativeFromT0Pct": null,
                 "sinceFirstReactionPct": null
               },
@@ -167434,7 +168316,7 @@
                 "close": 609.89,
                 "previousClose": 589.82,
                 "closeToClosePct": 3.4,
-                "relativeToT0Pct": null,
+                "relativeToT0Pct": -5.88,
                 "cumulativeFromT0Pct": null,
                 "sinceFirstReactionPct": null
               },
@@ -167442,7 +168324,7 @@
                 "close": 380.14,
                 "previousClose": 384.68,
                 "closeToClosePct": -1.18,
-                "relativeToT0Pct": null,
+                "relativeToT0Pct": -10.44,
                 "cumulativeFromT0Pct": null,
                 "sinceFirstReactionPct": null
               },
@@ -167450,7 +168332,7 @@
                 "close": 633.93,
                 "previousClose": 638.1,
                 "closeToClosePct": -0.65,
-                "relativeToT0Pct": null,
+                "relativeToT0Pct": -5.38,
                 "cumulativeFromT0Pct": null,
                 "sinceFirstReactionPct": null
               },
@@ -167458,7 +168340,7 @@
                 "close": 422.46,
                 "previousClose": 426.75,
                 "closeToClosePct": -1.01,
-                "relativeToT0Pct": null,
+                "relativeToT0Pct": -9.56,
                 "cumulativeFromT0Pct": null,
                 "sinceFirstReactionPct": null
               },
@@ -167466,7 +168348,7 @@
                 "close": 127.98,
                 "previousClose": 128.62,
                 "closeToClosePct": -0.5,
-                "relativeToT0Pct": null,
+                "relativeToT0Pct": -11.65,
                 "cumulativeFromT0Pct": null,
                 "sinceFirstReactionPct": null
               },
@@ -167474,7 +168356,7 @@
                 "close": 23585.80232274185,
                 "previousClose": 23733.53533637607,
                 "closeToClosePct": -0.62,
-                "relativeToT0Pct": null,
+                "relativeToT0Pct": -4.9,
                 "cumulativeFromT0Pct": null,
                 "sinceFirstReactionPct": null
               },
@@ -167482,7 +168364,7 @@
                 "close": 8774.8618628384,
                 "previousClose": 8832.50082266461,
                 "closeToClosePct": -0.65,
-                "relativeToT0Pct": null,
+                "relativeToT0Pct": -11.21,
                 "cumulativeFromT0Pct": null,
                 "sinceFirstReactionPct": null
               }
@@ -167490,13 +168372,13 @@
           },
           {
             "date": "2026-11-27",
-            "offset": null,
+            "offset": -2,
             "assets": {
               "NVDA": {
                 "close": 150.49,
                 "previousClose": 149.3,
                 "closeToClosePct": 0.8,
-                "relativeToT0Pct": null,
+                "relativeToT0Pct": -3.94,
                 "cumulativeFromT0Pct": null,
                 "sinceFirstReactionPct": null
               },
@@ -167504,7 +168386,7 @@
                 "close": 424.54,
                 "previousClose": 406.03,
                 "closeToClosePct": 4.56,
-                "relativeToT0Pct": null,
+                "relativeToT0Pct": -8.45,
                 "cumulativeFromT0Pct": null,
                 "sinceFirstReactionPct": null
               },
@@ -167512,7 +168394,7 @@
                 "close": 312.34,
                 "previousClose": 300.86,
                 "closeToClosePct": 3.82,
-                "relativeToT0Pct": null,
+                "relativeToT0Pct": -8.64,
                 "cumulativeFromT0Pct": null,
                 "sinceFirstReactionPct": null
               },
@@ -167520,7 +168402,7 @@
                 "close": 353.34,
                 "previousClose": 342.34,
                 "closeToClosePct": 3.21,
-                "relativeToT0Pct": null,
+                "relativeToT0Pct": -6.6,
                 "cumulativeFromT0Pct": null,
                 "sinceFirstReactionPct": null
               },
@@ -167528,7 +168410,7 @@
                 "close": 646.95,
                 "previousClose": 601.25,
                 "closeToClosePct": 7.6,
-                "relativeToT0Pct": null,
+                "relativeToT0Pct": -11.57,
                 "cumulativeFromT0Pct": null,
                 "sinceFirstReactionPct": null
               },
@@ -167536,7 +168418,7 @@
                 "close": 358.54,
                 "previousClose": 355.58,
                 "closeToClosePct": 0.83,
-                "relativeToT0Pct": null,
+                "relativeToT0Pct": 2.09,
                 "cumulativeFromT0Pct": null,
                 "sinceFirstReactionPct": null
               },
@@ -167544,7 +168426,7 @@
                 "close": 492.85,
                 "previousClose": 489.93,
                 "closeToClosePct": 0.6,
-                "relativeToT0Pct": null,
+                "relativeToT0Pct": 3.66,
                 "cumulativeFromT0Pct": null,
                 "sinceFirstReactionPct": null
               },
@@ -167552,7 +168434,7 @@
                 "close": 254.12,
                 "previousClose": 244.43,
                 "closeToClosePct": 3.96,
-                "relativeToT0Pct": null,
+                "relativeToT0Pct": -3.19,
                 "cumulativeFromT0Pct": null,
                 "sinceFirstReactionPct": null
               },
@@ -167560,7 +168442,7 @@
                 "close": 274.96,
                 "previousClose": 273.1,
                 "closeToClosePct": 0.68,
-                "relativeToT0Pct": null,
+                "relativeToT0Pct": -8.34,
                 "cumulativeFromT0Pct": null,
                 "sinceFirstReactionPct": null
               },
@@ -167568,7 +168450,7 @@
                 "close": 628.96,
                 "previousClose": 609.89,
                 "closeToClosePct": 3.13,
-                "relativeToT0Pct": null,
+                "relativeToT0Pct": -2.93,
                 "cumulativeFromT0Pct": null,
                 "sinceFirstReactionPct": null
               },
@@ -167576,7 +168458,7 @@
                 "close": 400,
                 "previousClose": 380.14,
                 "closeToClosePct": 5.22,
-                "relativeToT0Pct": null,
+                "relativeToT0Pct": -5.76,
                 "cumulativeFromT0Pct": null,
                 "sinceFirstReactionPct": null
               },
@@ -167584,7 +168466,7 @@
                 "close": 650.99,
                 "previousClose": 633.93,
                 "closeToClosePct": 2.69,
-                "relativeToT0Pct": null,
+                "relativeToT0Pct": -2.84,
                 "cumulativeFromT0Pct": null,
                 "sinceFirstReactionPct": null
               },
@@ -167592,7 +168474,7 @@
                 "close": 440.06,
                 "previousClose": 422.46,
                 "closeToClosePct": 4.17,
-                "relativeToT0Pct": null,
+                "relativeToT0Pct": -5.79,
                 "cumulativeFromT0Pct": null,
                 "sinceFirstReactionPct": null
               },
@@ -167600,7 +168482,7 @@
                 "close": 134.07,
                 "previousClose": 127.98,
                 "closeToClosePct": 4.76,
-                "relativeToT0Pct": null,
+                "relativeToT0Pct": -7.45,
                 "cumulativeFromT0Pct": null,
                 "sinceFirstReactionPct": null
               },
@@ -167608,7 +168490,7 @@
                 "close": 24129.50047040475,
                 "previousClose": 23585.80232274185,
                 "closeToClosePct": 2.31,
-                "relativeToT0Pct": null,
+                "relativeToT0Pct": -2.7,
                 "cumulativeFromT0Pct": null,
                 "sinceFirstReactionPct": null
               },
@@ -167616,7 +168498,7 @@
                 "close": 9186.70589758349,
                 "previousClose": 8774.8618628384,
                 "closeToClosePct": 4.69,
-                "relativeToT0Pct": null,
+                "relativeToT0Pct": -7.05,
                 "cumulativeFromT0Pct": null,
                 "sinceFirstReactionPct": null
               }
@@ -167624,13 +168506,13 @@
           },
           {
             "date": "2026-11-30",
-            "offset": null,
+            "offset": -1,
             "assets": {
               "NVDA": {
                 "close": 152.55,
                 "previousClose": 150.49,
                 "closeToClosePct": 1.37,
-                "relativeToT0Pct": null,
+                "relativeToT0Pct": -2.63,
                 "cumulativeFromT0Pct": null,
                 "sinceFirstReactionPct": null
               },
@@ -167638,7 +168520,7 @@
                 "close": 427.78,
                 "previousClose": 424.54,
                 "closeToClosePct": 0.76,
-                "relativeToT0Pct": null,
+                "relativeToT0Pct": -7.75,
                 "cumulativeFromT0Pct": null,
                 "sinceFirstReactionPct": null
               },
@@ -167646,7 +168528,7 @@
                 "close": 324.3,
                 "previousClose": 312.34,
                 "closeToClosePct": 3.83,
-                "relativeToT0Pct": null,
+                "relativeToT0Pct": -5.14,
                 "cumulativeFromT0Pct": null,
                 "sinceFirstReactionPct": null
               },
@@ -167654,7 +168536,7 @@
                 "close": 365.37,
                 "previousClose": 353.34,
                 "closeToClosePct": 3.4,
-                "relativeToT0Pct": null,
+                "relativeToT0Pct": -3.42,
                 "cumulativeFromT0Pct": null,
                 "sinceFirstReactionPct": null
               },
@@ -167662,7 +168544,7 @@
                 "close": 690.46,
                 "previousClose": 646.95,
                 "closeToClosePct": 6.73,
-                "relativeToT0Pct": null,
+                "relativeToT0Pct": -5.62,
                 "cumulativeFromT0Pct": null,
                 "sinceFirstReactionPct": null
               },
@@ -167670,7 +168552,7 @@
                 "close": 354,
                 "previousClose": 358.54,
                 "closeToClosePct": -1.27,
-                "relativeToT0Pct": null,
+                "relativeToT0Pct": 0.8,
                 "cumulativeFromT0Pct": null,
                 "sinceFirstReactionPct": null
               },
@@ -167678,7 +168560,7 @@
                 "close": 487.2,
                 "previousClose": 492.85,
                 "closeToClosePct": -1.15,
-                "relativeToT0Pct": null,
+                "relativeToT0Pct": 2.47,
                 "cumulativeFromT0Pct": null,
                 "sinceFirstReactionPct": null
               },
@@ -167686,7 +168568,7 @@
                 "close": 258.74,
                 "previousClose": 254.12,
                 "closeToClosePct": 1.82,
-                "relativeToT0Pct": null,
+                "relativeToT0Pct": -1.42,
                 "cumulativeFromT0Pct": null,
                 "sinceFirstReactionPct": null
               },
@@ -167694,7 +168576,7 @@
                 "close": 295.16,
                 "previousClose": 274.96,
                 "closeToClosePct": 7.35,
-                "relativeToT0Pct": null,
+                "relativeToT0Pct": -1.61,
                 "cumulativeFromT0Pct": null,
                 "sinceFirstReactionPct": null
               },
@@ -167702,7 +168584,7 @@
                 "close": 633.47,
                 "previousClose": 628.96,
                 "closeToClosePct": 0.72,
-                "relativeToT0Pct": null,
+                "relativeToT0Pct": -2.24,
                 "cumulativeFromT0Pct": null,
                 "sinceFirstReactionPct": null
               },
@@ -167710,7 +168592,7 @@
                 "close": 413.73,
                 "previousClose": 400,
                 "closeToClosePct": 3.43,
-                "relativeToT0Pct": null,
+                "relativeToT0Pct": -2.53,
                 "cumulativeFromT0Pct": null,
                 "sinceFirstReactionPct": null
               },
@@ -167718,7 +168600,7 @@
                 "close": 658.15,
                 "previousClose": 650.99,
                 "closeToClosePct": 1.1,
-                "relativeToT0Pct": null,
+                "relativeToT0Pct": -1.77,
                 "cumulativeFromT0Pct": null,
                 "sinceFirstReactionPct": null
               },
@@ -167726,7 +168608,7 @@
                 "close": 449.22,
                 "previousClose": 440.06,
                 "closeToClosePct": 2.08,
-                "relativeToT0Pct": null,
+                "relativeToT0Pct": -3.83,
                 "cumulativeFromT0Pct": null,
                 "sinceFirstReactionPct": null
               },
@@ -167734,7 +168616,7 @@
                 "close": 137.91,
                 "previousClose": 134.07,
                 "closeToClosePct": 2.86,
-                "relativeToT0Pct": null,
+                "relativeToT0Pct": -4.8,
                 "cumulativeFromT0Pct": null,
                 "sinceFirstReactionPct": null
               },
@@ -167742,7 +168624,7 @@
                 "close": 24479.20758975599,
                 "previousClose": 24129.50047040475,
                 "closeToClosePct": 1.45,
-                "relativeToT0Pct": null,
+                "relativeToT0Pct": -1.29,
                 "cumulativeFromT0Pct": null,
                 "sinceFirstReactionPct": null
               },
@@ -167750,14 +168632,148 @@
                 "close": 9438.70876866954,
                 "previousClose": 9186.70589758349,
                 "closeToClosePct": 2.74,
-                "relativeToT0Pct": null,
+                "relativeToT0Pct": -4.5,
+                "cumulativeFromT0Pct": null,
+                "sinceFirstReactionPct": null
+              }
+            }
+          },
+          {
+            "date": "2026-12-01",
+            "offset": 0,
+            "assets": {
+              "NVDA": {
+                "close": 156.67,
+                "previousClose": 152.55,
+                "closeToClosePct": 2.7,
+                "relativeToT0Pct": 0,
+                "cumulativeFromT0Pct": null,
+                "sinceFirstReactionPct": null
+              },
+              "AMD": {
+                "close": 463.7,
+                "previousClose": 427.78,
+                "closeToClosePct": 8.4,
+                "relativeToT0Pct": 0,
+                "cumulativeFromT0Pct": null,
+                "sinceFirstReactionPct": null
+              },
+              "AVGO": {
+                "close": 341.86,
+                "previousClose": 324.3,
+                "closeToClosePct": 5.41,
+                "relativeToT0Pct": 0,
+                "cumulativeFromT0Pct": null,
+                "sinceFirstReactionPct": null
+              },
+              "TSM": {
+                "close": 378.32,
+                "previousClose": 365.37,
+                "closeToClosePct": 3.54,
+                "relativeToT0Pct": 0,
+                "cumulativeFromT0Pct": null,
+                "sinceFirstReactionPct": null
+              },
+              "MU": {
+                "close": 731.58,
+                "previousClose": 690.46,
+                "closeToClosePct": 5.96,
+                "relativeToT0Pct": 0,
+                "cumulativeFromT0Pct": null,
+                "sinceFirstReactionPct": null
+              },
+              "AAPL": {
+                "close": 351.19,
+                "previousClose": 354,
+                "closeToClosePct": -0.79,
+                "relativeToT0Pct": 0,
+                "cumulativeFromT0Pct": null,
+                "sinceFirstReactionPct": null
+              },
+              "MSFT": {
+                "close": 475.46,
+                "previousClose": 487.2,
+                "closeToClosePct": -2.41,
+                "relativeToT0Pct": 0,
+                "cumulativeFromT0Pct": null,
+                "sinceFirstReactionPct": null
+              },
+              "AMZN": {
+                "close": 262.48,
+                "previousClose": 258.74,
+                "closeToClosePct": 1.45,
+                "relativeToT0Pct": 0,
+                "cumulativeFromT0Pct": null,
+                "sinceFirstReactionPct": null
+              },
+              "GOOGL": {
+                "close": 299.975,
+                "previousClose": 295.16,
+                "closeToClosePct": 1.63,
+                "relativeToT0Pct": 0,
+                "cumulativeFromT0Pct": null,
+                "sinceFirstReactionPct": null
+              },
+              "META": {
+                "close": 647.97,
+                "previousClose": 633.47,
+                "closeToClosePct": 2.29,
+                "relativeToT0Pct": 0,
+                "cumulativeFromT0Pct": null,
+                "sinceFirstReactionPct": null
+              },
+              "TSLA": {
+                "close": 424.46,
+                "previousClose": 413.73,
+                "closeToClosePct": 2.59,
+                "relativeToT0Pct": 0,
+                "cumulativeFromT0Pct": null,
+                "sinceFirstReactionPct": null
+              },
+              "QQQ": {
+                "close": 670.01,
+                "previousClose": 658.15,
+                "closeToClosePct": 1.8,
+                "relativeToT0Pct": 0,
+                "cumulativeFromT0Pct": null,
+                "sinceFirstReactionPct": null
+              },
+              "SMH": {
+                "close": 467.13,
+                "previousClose": 449.22,
+                "closeToClosePct": 3.99,
+                "relativeToT0Pct": 0,
+                "cumulativeFromT0Pct": null,
+                "sinceFirstReactionPct": null
+              },
+              "SOXX": {
+                "close": 144.86,
+                "previousClose": 137.91,
+                "closeToClosePct": 5.04,
+                "relativeToT0Pct": 0,
+                "cumulativeFromT0Pct": null,
+                "sinceFirstReactionPct": null
+              },
+              "I:COMP": {
+                "close": 24800.04665782056,
+                "previousClose": 24479.20758975599,
+                "closeToClosePct": 1.31,
+                "relativeToT0Pct": 0,
+                "cumulativeFromT0Pct": null,
+                "sinceFirstReactionPct": null
+              },
+              "I:SOX": {
+                "close": 9883.18527980359,
+                "previousClose": 9438.70876866954,
+                "closeToClosePct": 4.71,
+                "relativeToT0Pct": 0,
                 "cumulativeFromT0Pct": null,
                 "sinceFirstReactionPct": null
               }
             }
           }
         ],
-        "updatedAt": "2026-12-01"
+        "updatedAt": "2026-12-03"
       },
       "captureAttemptAt": "2026-12-02T09:58:29.339Z",
       "outcomeStatus": "awaiting-verification",
@@ -167896,140 +168912,6 @@
         "method": "For every asset, adjusted close and prior trading-session close; close-to-close %, every T-7 to T+7 session relative to T0 %, T0-to-T+n cumulative %, and reaction-close-to-T+n %. T0 is the earnings date. Future pre-event observations have dates but no T offsets until T0 exists.",
         "sessions": [
           {
-            "date": "2026-11-19",
-            "offset": null,
-            "assets": {
-              "NVDA": {
-                "close": 145.98,
-                "previousClose": 150.96,
-                "closeToClosePct": -3.3,
-                "relativeToT0Pct": null,
-                "cumulativeFromT0Pct": null,
-                "sinceFirstReactionPct": null
-              },
-              "AMD": {
-                "close": 489.19,
-                "previousClose": 530.14,
-                "closeToClosePct": -7.72,
-                "relativeToT0Pct": null,
-                "cumulativeFromT0Pct": null,
-                "sinceFirstReactionPct": null
-              },
-              "AVGO": {
-                "close": 346.65,
-                "previousClose": 354.05,
-                "closeToClosePct": -2.09,
-                "relativeToT0Pct": null,
-                "cumulativeFromT0Pct": null,
-                "sinceFirstReactionPct": null
-              },
-              "TSM": {
-                "close": 352.09,
-                "previousClose": 362.62,
-                "closeToClosePct": -2.9,
-                "relativeToT0Pct": null,
-                "cumulativeFromT0Pct": null,
-                "sinceFirstReactionPct": null
-              },
-              "MU": {
-                "close": 690.44,
-                "previousClose": 705.27,
-                "closeToClosePct": -2.1,
-                "relativeToT0Pct": null,
-                "cumulativeFromT0Pct": null,
-                "sinceFirstReactionPct": null
-              },
-              "AAPL": {
-                "close": 349.21,
-                "previousClose": 352.45,
-                "closeToClosePct": -0.92,
-                "relativeToT0Pct": null,
-                "cumulativeFromT0Pct": null,
-                "sinceFirstReactionPct": null
-              },
-              "MSFT": {
-                "close": 498.3,
-                "previousClose": 508.29,
-                "closeToClosePct": -1.97,
-                "relativeToT0Pct": null,
-                "cumulativeFromT0Pct": null,
-                "sinceFirstReactionPct": null
-              },
-              "AMZN": {
-                "close": 257.37,
-                "previousClose": 267.74,
-                "closeToClosePct": -3.87,
-                "relativeToT0Pct": null,
-                "cumulativeFromT0Pct": null,
-                "sinceFirstReactionPct": null
-              },
-              "GOOGL": {
-                "close": 272.66,
-                "previousClose": 282.44,
-                "closeToClosePct": -3.46,
-                "relativeToT0Pct": null,
-                "cumulativeFromT0Pct": null,
-                "sinceFirstReactionPct": null
-              },
-              "META": {
-                "close": 596.22,
-                "previousClose": 616.38,
-                "closeToClosePct": -3.27,
-                "relativeToT0Pct": null,
-                "cumulativeFromT0Pct": null,
-                "sinceFirstReactionPct": null
-              },
-              "TSLA": {
-                "close": 374.41,
-                "previousClose": 383.72,
-                "closeToClosePct": -2.43,
-                "relativeToT0Pct": null,
-                "cumulativeFromT0Pct": null,
-                "sinceFirstReactionPct": null
-              },
-              "QQQ": {
-                "close": 645.04,
-                "previousClose": 659.51,
-                "closeToClosePct": -2.19,
-                "relativeToT0Pct": null,
-                "cumulativeFromT0Pct": null,
-                "sinceFirstReactionPct": null
-              },
-              "SMH": {
-                "close": 447.48,
-                "previousClose": 459.54,
-                "closeToClosePct": -2.62,
-                "relativeToT0Pct": null,
-                "cumulativeFromT0Pct": null,
-                "sinceFirstReactionPct": null
-              },
-              "SOXX": {
-                "close": 137.95,
-                "previousClose": 141.85,
-                "closeToClosePct": -2.75,
-                "relativeToT0Pct": null,
-                "cumulativeFromT0Pct": null,
-                "sinceFirstReactionPct": null
-              },
-              "I:COMP": {
-                "close": 23879.19931641055,
-                "previousClose": 24429.88474877071,
-                "closeToClosePct": -2.25,
-                "relativeToT0Pct": null,
-                "cumulativeFromT0Pct": null,
-                "sinceFirstReactionPct": null
-              },
-              "I:SOX": {
-                "close": 9419.72239497284,
-                "previousClose": 9652.79660992175,
-                "closeToClosePct": -2.41,
-                "relativeToT0Pct": null,
-                "cumulativeFromT0Pct": null,
-                "sinceFirstReactionPct": null
-              }
-            }
-          },
-          {
             "date": "2026-11-20",
             "offset": null,
             "assets": {
@@ -168832,9 +169714,143 @@
                 "sinceFirstReactionPct": null
               }
             }
+          },
+          {
+            "date": "2026-12-01",
+            "offset": null,
+            "assets": {
+              "NVDA": {
+                "close": 156.67,
+                "previousClose": 152.55,
+                "closeToClosePct": 2.7,
+                "relativeToT0Pct": null,
+                "cumulativeFromT0Pct": null,
+                "sinceFirstReactionPct": null
+              },
+              "AMD": {
+                "close": 463.7,
+                "previousClose": 427.78,
+                "closeToClosePct": 8.4,
+                "relativeToT0Pct": null,
+                "cumulativeFromT0Pct": null,
+                "sinceFirstReactionPct": null
+              },
+              "AVGO": {
+                "close": 341.86,
+                "previousClose": 324.3,
+                "closeToClosePct": 5.41,
+                "relativeToT0Pct": null,
+                "cumulativeFromT0Pct": null,
+                "sinceFirstReactionPct": null
+              },
+              "TSM": {
+                "close": 378.32,
+                "previousClose": 365.37,
+                "closeToClosePct": 3.54,
+                "relativeToT0Pct": null,
+                "cumulativeFromT0Pct": null,
+                "sinceFirstReactionPct": null
+              },
+              "MU": {
+                "close": 731.58,
+                "previousClose": 690.46,
+                "closeToClosePct": 5.96,
+                "relativeToT0Pct": null,
+                "cumulativeFromT0Pct": null,
+                "sinceFirstReactionPct": null
+              },
+              "AAPL": {
+                "close": 351.19,
+                "previousClose": 354,
+                "closeToClosePct": -0.79,
+                "relativeToT0Pct": null,
+                "cumulativeFromT0Pct": null,
+                "sinceFirstReactionPct": null
+              },
+              "MSFT": {
+                "close": 475.46,
+                "previousClose": 487.2,
+                "closeToClosePct": -2.41,
+                "relativeToT0Pct": null,
+                "cumulativeFromT0Pct": null,
+                "sinceFirstReactionPct": null
+              },
+              "AMZN": {
+                "close": 262.48,
+                "previousClose": 258.74,
+                "closeToClosePct": 1.45,
+                "relativeToT0Pct": null,
+                "cumulativeFromT0Pct": null,
+                "sinceFirstReactionPct": null
+              },
+              "GOOGL": {
+                "close": 299.975,
+                "previousClose": 295.16,
+                "closeToClosePct": 1.63,
+                "relativeToT0Pct": null,
+                "cumulativeFromT0Pct": null,
+                "sinceFirstReactionPct": null
+              },
+              "META": {
+                "close": 647.97,
+                "previousClose": 633.47,
+                "closeToClosePct": 2.29,
+                "relativeToT0Pct": null,
+                "cumulativeFromT0Pct": null,
+                "sinceFirstReactionPct": null
+              },
+              "TSLA": {
+                "close": 424.46,
+                "previousClose": 413.73,
+                "closeToClosePct": 2.59,
+                "relativeToT0Pct": null,
+                "cumulativeFromT0Pct": null,
+                "sinceFirstReactionPct": null
+              },
+              "QQQ": {
+                "close": 670.01,
+                "previousClose": 658.15,
+                "closeToClosePct": 1.8,
+                "relativeToT0Pct": null,
+                "cumulativeFromT0Pct": null,
+                "sinceFirstReactionPct": null
+              },
+              "SMH": {
+                "close": 467.13,
+                "previousClose": 449.22,
+                "closeToClosePct": 3.99,
+                "relativeToT0Pct": null,
+                "cumulativeFromT0Pct": null,
+                "sinceFirstReactionPct": null
+              },
+              "SOXX": {
+                "close": 144.86,
+                "previousClose": 137.91,
+                "closeToClosePct": 5.04,
+                "relativeToT0Pct": null,
+                "cumulativeFromT0Pct": null,
+                "sinceFirstReactionPct": null
+              },
+              "I:COMP": {
+                "close": 24800.04665782056,
+                "previousClose": 24479.20758975599,
+                "closeToClosePct": 1.31,
+                "relativeToT0Pct": null,
+                "cumulativeFromT0Pct": null,
+                "sinceFirstReactionPct": null
+              },
+              "I:SOX": {
+                "close": 9883.18527980359,
+                "previousClose": 9438.70876866954,
+                "closeToClosePct": 4.71,
+                "relativeToT0Pct": null,
+                "cumulativeFromT0Pct": null,
+                "sinceFirstReactionPct": null
+              }
+            }
           }
         ],
-        "updatedAt": "2026-12-01"
+        "updatedAt": "2026-12-03"
       },
       "indexLevels": {
         "nasdaq": {
@@ -168946,140 +169962,6 @@
         "method": "For every asset, adjusted close and prior trading-session close; close-to-close %, every T-7 to T+7 session relative to T0 %, T0-to-T+n cumulative %, and reaction-close-to-T+n %. T0 is the earnings date. Future pre-event observations have dates but no T offsets until T0 exists.",
         "sessions": [
           {
-            "date": "2026-11-19",
-            "offset": null,
-            "assets": {
-              "NVDA": {
-                "close": 145.98,
-                "previousClose": 150.96,
-                "closeToClosePct": -3.3,
-                "relativeToT0Pct": null,
-                "cumulativeFromT0Pct": null,
-                "sinceFirstReactionPct": null
-              },
-              "AMD": {
-                "close": 489.19,
-                "previousClose": 530.14,
-                "closeToClosePct": -7.72,
-                "relativeToT0Pct": null,
-                "cumulativeFromT0Pct": null,
-                "sinceFirstReactionPct": null
-              },
-              "AVGO": {
-                "close": 346.65,
-                "previousClose": 354.05,
-                "closeToClosePct": -2.09,
-                "relativeToT0Pct": null,
-                "cumulativeFromT0Pct": null,
-                "sinceFirstReactionPct": null
-              },
-              "TSM": {
-                "close": 352.09,
-                "previousClose": 362.62,
-                "closeToClosePct": -2.9,
-                "relativeToT0Pct": null,
-                "cumulativeFromT0Pct": null,
-                "sinceFirstReactionPct": null
-              },
-              "MU": {
-                "close": 690.44,
-                "previousClose": 705.27,
-                "closeToClosePct": -2.1,
-                "relativeToT0Pct": null,
-                "cumulativeFromT0Pct": null,
-                "sinceFirstReactionPct": null
-              },
-              "AAPL": {
-                "close": 349.21,
-                "previousClose": 352.45,
-                "closeToClosePct": -0.92,
-                "relativeToT0Pct": null,
-                "cumulativeFromT0Pct": null,
-                "sinceFirstReactionPct": null
-              },
-              "MSFT": {
-                "close": 498.3,
-                "previousClose": 508.29,
-                "closeToClosePct": -1.97,
-                "relativeToT0Pct": null,
-                "cumulativeFromT0Pct": null,
-                "sinceFirstReactionPct": null
-              },
-              "AMZN": {
-                "close": 257.37,
-                "previousClose": 267.74,
-                "closeToClosePct": -3.87,
-                "relativeToT0Pct": null,
-                "cumulativeFromT0Pct": null,
-                "sinceFirstReactionPct": null
-              },
-              "GOOGL": {
-                "close": 272.66,
-                "previousClose": 282.44,
-                "closeToClosePct": -3.46,
-                "relativeToT0Pct": null,
-                "cumulativeFromT0Pct": null,
-                "sinceFirstReactionPct": null
-              },
-              "META": {
-                "close": 596.22,
-                "previousClose": 616.38,
-                "closeToClosePct": -3.27,
-                "relativeToT0Pct": null,
-                "cumulativeFromT0Pct": null,
-                "sinceFirstReactionPct": null
-              },
-              "TSLA": {
-                "close": 374.41,
-                "previousClose": 383.72,
-                "closeToClosePct": -2.43,
-                "relativeToT0Pct": null,
-                "cumulativeFromT0Pct": null,
-                "sinceFirstReactionPct": null
-              },
-              "QQQ": {
-                "close": 645.04,
-                "previousClose": 659.51,
-                "closeToClosePct": -2.19,
-                "relativeToT0Pct": null,
-                "cumulativeFromT0Pct": null,
-                "sinceFirstReactionPct": null
-              },
-              "SMH": {
-                "close": 447.48,
-                "previousClose": 459.54,
-                "closeToClosePct": -2.62,
-                "relativeToT0Pct": null,
-                "cumulativeFromT0Pct": null,
-                "sinceFirstReactionPct": null
-              },
-              "SOXX": {
-                "close": 137.95,
-                "previousClose": 141.85,
-                "closeToClosePct": -2.75,
-                "relativeToT0Pct": null,
-                "cumulativeFromT0Pct": null,
-                "sinceFirstReactionPct": null
-              },
-              "I:COMP": {
-                "close": 23879.19931641055,
-                "previousClose": 24429.88474877071,
-                "closeToClosePct": -2.25,
-                "relativeToT0Pct": null,
-                "cumulativeFromT0Pct": null,
-                "sinceFirstReactionPct": null
-              },
-              "I:SOX": {
-                "close": 9419.72239497284,
-                "previousClose": 9652.79660992175,
-                "closeToClosePct": -2.41,
-                "relativeToT0Pct": null,
-                "cumulativeFromT0Pct": null,
-                "sinceFirstReactionPct": null
-              }
-            }
-          },
-          {
             "date": "2026-11-20",
             "offset": null,
             "assets": {
@@ -169882,9 +170764,143 @@
                 "sinceFirstReactionPct": null
               }
             }
+          },
+          {
+            "date": "2026-12-01",
+            "offset": null,
+            "assets": {
+              "NVDA": {
+                "close": 156.67,
+                "previousClose": 152.55,
+                "closeToClosePct": 2.7,
+                "relativeToT0Pct": null,
+                "cumulativeFromT0Pct": null,
+                "sinceFirstReactionPct": null
+              },
+              "AMD": {
+                "close": 463.7,
+                "previousClose": 427.78,
+                "closeToClosePct": 8.4,
+                "relativeToT0Pct": null,
+                "cumulativeFromT0Pct": null,
+                "sinceFirstReactionPct": null
+              },
+              "AVGO": {
+                "close": 341.86,
+                "previousClose": 324.3,
+                "closeToClosePct": 5.41,
+                "relativeToT0Pct": null,
+                "cumulativeFromT0Pct": null,
+                "sinceFirstReactionPct": null
+              },
+              "TSM": {
+                "close": 378.32,
+                "previousClose": 365.37,
+                "closeToClosePct": 3.54,
+                "relativeToT0Pct": null,
+                "cumulativeFromT0Pct": null,
+                "sinceFirstReactionPct": null
+              },
+              "MU": {
+                "close": 731.58,
+                "previousClose": 690.46,
+                "closeToClosePct": 5.96,
+                "relativeToT0Pct": null,
+                "cumulativeFromT0Pct": null,
+                "sinceFirstReactionPct": null
+              },
+              "AAPL": {
+                "close": 351.19,
+                "previousClose": 354,
+                "closeToClosePct": -0.79,
+                "relativeToT0Pct": null,
+                "cumulativeFromT0Pct": null,
+                "sinceFirstReactionPct": null
+              },
+              "MSFT": {
+                "close": 475.46,
+                "previousClose": 487.2,
+                "closeToClosePct": -2.41,
+                "relativeToT0Pct": null,
+                "cumulativeFromT0Pct": null,
+                "sinceFirstReactionPct": null
+              },
+              "AMZN": {
+                "close": 262.48,
+                "previousClose": 258.74,
+                "closeToClosePct": 1.45,
+                "relativeToT0Pct": null,
+                "cumulativeFromT0Pct": null,
+                "sinceFirstReactionPct": null
+              },
+              "GOOGL": {
+                "close": 299.975,
+                "previousClose": 295.16,
+                "closeToClosePct": 1.63,
+                "relativeToT0Pct": null,
+                "cumulativeFromT0Pct": null,
+                "sinceFirstReactionPct": null
+              },
+              "META": {
+                "close": 647.97,
+                "previousClose": 633.47,
+                "closeToClosePct": 2.29,
+                "relativeToT0Pct": null,
+                "cumulativeFromT0Pct": null,
+                "sinceFirstReactionPct": null
+              },
+              "TSLA": {
+                "close": 424.46,
+                "previousClose": 413.73,
+                "closeToClosePct": 2.59,
+                "relativeToT0Pct": null,
+                "cumulativeFromT0Pct": null,
+                "sinceFirstReactionPct": null
+              },
+              "QQQ": {
+                "close": 670.01,
+                "previousClose": 658.15,
+                "closeToClosePct": 1.8,
+                "relativeToT0Pct": null,
+                "cumulativeFromT0Pct": null,
+                "sinceFirstReactionPct": null
+              },
+              "SMH": {
+                "close": 467.13,
+                "previousClose": 449.22,
+                "closeToClosePct": 3.99,
+                "relativeToT0Pct": null,
+                "cumulativeFromT0Pct": null,
+                "sinceFirstReactionPct": null
+              },
+              "SOXX": {
+                "close": 144.86,
+                "previousClose": 137.91,
+                "closeToClosePct": 5.04,
+                "relativeToT0Pct": null,
+                "cumulativeFromT0Pct": null,
+                "sinceFirstReactionPct": null
+              },
+              "I:COMP": {
+                "close": 24800.04665782056,
+                "previousClose": 24479.20758975599,
+                "closeToClosePct": 1.31,
+                "relativeToT0Pct": null,
+                "cumulativeFromT0Pct": null,
+                "sinceFirstReactionPct": null
+              },
+              "I:SOX": {
+                "close": 9883.18527980359,
+                "previousClose": 9438.70876866954,
+                "closeToClosePct": 4.71,
+                "relativeToT0Pct": null,
+                "cumulativeFromT0Pct": null,
+                "sinceFirstReactionPct": null
+              }
+            }
           }
         ],
-        "updatedAt": "2026-12-01"
+        "updatedAt": "2026-12-03"
       },
       "indexLevels": {
         "nasdaq": {
@@ -170235,140 +171251,6 @@
         "method": "For every asset, adjusted close and prior trading-session close; close-to-close %, every T-7 to T+7 session relative to T0 %, T0-to-T+n cumulative %, and reaction-close-to-T+n %. T0 is the earnings date. Future pre-event observations have dates but no T offsets until T0 exists.",
         "sessions": [
           {
-            "date": "2026-11-19",
-            "offset": null,
-            "assets": {
-              "NVDA": {
-                "close": 145.98,
-                "previousClose": 150.96,
-                "closeToClosePct": -3.3,
-                "relativeToT0Pct": null,
-                "cumulativeFromT0Pct": null,
-                "sinceFirstReactionPct": null
-              },
-              "AMD": {
-                "close": 489.19,
-                "previousClose": 530.14,
-                "closeToClosePct": -7.72,
-                "relativeToT0Pct": null,
-                "cumulativeFromT0Pct": null,
-                "sinceFirstReactionPct": null
-              },
-              "AVGO": {
-                "close": 346.65,
-                "previousClose": 354.05,
-                "closeToClosePct": -2.09,
-                "relativeToT0Pct": null,
-                "cumulativeFromT0Pct": null,
-                "sinceFirstReactionPct": null
-              },
-              "TSM": {
-                "close": 352.09,
-                "previousClose": 362.62,
-                "closeToClosePct": -2.9,
-                "relativeToT0Pct": null,
-                "cumulativeFromT0Pct": null,
-                "sinceFirstReactionPct": null
-              },
-              "MU": {
-                "close": 690.44,
-                "previousClose": 705.27,
-                "closeToClosePct": -2.1,
-                "relativeToT0Pct": null,
-                "cumulativeFromT0Pct": null,
-                "sinceFirstReactionPct": null
-              },
-              "AAPL": {
-                "close": 349.21,
-                "previousClose": 352.45,
-                "closeToClosePct": -0.92,
-                "relativeToT0Pct": null,
-                "cumulativeFromT0Pct": null,
-                "sinceFirstReactionPct": null
-              },
-              "MSFT": {
-                "close": 498.3,
-                "previousClose": 508.29,
-                "closeToClosePct": -1.97,
-                "relativeToT0Pct": null,
-                "cumulativeFromT0Pct": null,
-                "sinceFirstReactionPct": null
-              },
-              "AMZN": {
-                "close": 257.37,
-                "previousClose": 267.74,
-                "closeToClosePct": -3.87,
-                "relativeToT0Pct": null,
-                "cumulativeFromT0Pct": null,
-                "sinceFirstReactionPct": null
-              },
-              "GOOGL": {
-                "close": 272.66,
-                "previousClose": 282.44,
-                "closeToClosePct": -3.46,
-                "relativeToT0Pct": null,
-                "cumulativeFromT0Pct": null,
-                "sinceFirstReactionPct": null
-              },
-              "META": {
-                "close": 596.22,
-                "previousClose": 616.38,
-                "closeToClosePct": -3.27,
-                "relativeToT0Pct": null,
-                "cumulativeFromT0Pct": null,
-                "sinceFirstReactionPct": null
-              },
-              "TSLA": {
-                "close": 374.41,
-                "previousClose": 383.72,
-                "closeToClosePct": -2.43,
-                "relativeToT0Pct": null,
-                "cumulativeFromT0Pct": null,
-                "sinceFirstReactionPct": null
-              },
-              "QQQ": {
-                "close": 645.04,
-                "previousClose": 659.51,
-                "closeToClosePct": -2.19,
-                "relativeToT0Pct": null,
-                "cumulativeFromT0Pct": null,
-                "sinceFirstReactionPct": null
-              },
-              "SMH": {
-                "close": 447.48,
-                "previousClose": 459.54,
-                "closeToClosePct": -2.62,
-                "relativeToT0Pct": null,
-                "cumulativeFromT0Pct": null,
-                "sinceFirstReactionPct": null
-              },
-              "SOXX": {
-                "close": 137.95,
-                "previousClose": 141.85,
-                "closeToClosePct": -2.75,
-                "relativeToT0Pct": null,
-                "cumulativeFromT0Pct": null,
-                "sinceFirstReactionPct": null
-              },
-              "I:COMP": {
-                "close": 23879.19931641055,
-                "previousClose": 24429.88474877071,
-                "closeToClosePct": -2.25,
-                "relativeToT0Pct": null,
-                "cumulativeFromT0Pct": null,
-                "sinceFirstReactionPct": null
-              },
-              "I:SOX": {
-                "close": 9419.72239497284,
-                "previousClose": 9652.79660992175,
-                "closeToClosePct": -2.41,
-                "relativeToT0Pct": null,
-                "cumulativeFromT0Pct": null,
-                "sinceFirstReactionPct": null
-              }
-            }
-          },
-          {
             "date": "2026-11-20",
             "offset": null,
             "assets": {
@@ -171171,9 +172053,143 @@
                 "sinceFirstReactionPct": null
               }
             }
+          },
+          {
+            "date": "2026-12-01",
+            "offset": null,
+            "assets": {
+              "NVDA": {
+                "close": 156.67,
+                "previousClose": 152.55,
+                "closeToClosePct": 2.7,
+                "relativeToT0Pct": null,
+                "cumulativeFromT0Pct": null,
+                "sinceFirstReactionPct": null
+              },
+              "AMD": {
+                "close": 463.7,
+                "previousClose": 427.78,
+                "closeToClosePct": 8.4,
+                "relativeToT0Pct": null,
+                "cumulativeFromT0Pct": null,
+                "sinceFirstReactionPct": null
+              },
+              "AVGO": {
+                "close": 341.86,
+                "previousClose": 324.3,
+                "closeToClosePct": 5.41,
+                "relativeToT0Pct": null,
+                "cumulativeFromT0Pct": null,
+                "sinceFirstReactionPct": null
+              },
+              "TSM": {
+                "close": 378.32,
+                "previousClose": 365.37,
+                "closeToClosePct": 3.54,
+                "relativeToT0Pct": null,
+                "cumulativeFromT0Pct": null,
+                "sinceFirstReactionPct": null
+              },
+              "MU": {
+                "close": 731.58,
+                "previousClose": 690.46,
+                "closeToClosePct": 5.96,
+                "relativeToT0Pct": null,
+                "cumulativeFromT0Pct": null,
+                "sinceFirstReactionPct": null
+              },
+              "AAPL": {
+                "close": 351.19,
+                "previousClose": 354,
+                "closeToClosePct": -0.79,
+                "relativeToT0Pct": null,
+                "cumulativeFromT0Pct": null,
+                "sinceFirstReactionPct": null
+              },
+              "MSFT": {
+                "close": 475.46,
+                "previousClose": 487.2,
+                "closeToClosePct": -2.41,
+                "relativeToT0Pct": null,
+                "cumulativeFromT0Pct": null,
+                "sinceFirstReactionPct": null
+              },
+              "AMZN": {
+                "close": 262.48,
+                "previousClose": 258.74,
+                "closeToClosePct": 1.45,
+                "relativeToT0Pct": null,
+                "cumulativeFromT0Pct": null,
+                "sinceFirstReactionPct": null
+              },
+              "GOOGL": {
+                "close": 299.975,
+                "previousClose": 295.16,
+                "closeToClosePct": 1.63,
+                "relativeToT0Pct": null,
+                "cumulativeFromT0Pct": null,
+                "sinceFirstReactionPct": null
+              },
+              "META": {
+                "close": 647.97,
+                "previousClose": 633.47,
+                "closeToClosePct": 2.29,
+                "relativeToT0Pct": null,
+                "cumulativeFromT0Pct": null,
+                "sinceFirstReactionPct": null
+              },
+              "TSLA": {
+                "close": 424.46,
+                "previousClose": 413.73,
+                "closeToClosePct": 2.59,
+                "relativeToT0Pct": null,
+                "cumulativeFromT0Pct": null,
+                "sinceFirstReactionPct": null
+              },
+              "QQQ": {
+                "close": 670.01,
+                "previousClose": 658.15,
+                "closeToClosePct": 1.8,
+                "relativeToT0Pct": null,
+                "cumulativeFromT0Pct": null,
+                "sinceFirstReactionPct": null
+              },
+              "SMH": {
+                "close": 467.13,
+                "previousClose": 449.22,
+                "closeToClosePct": 3.99,
+                "relativeToT0Pct": null,
+                "cumulativeFromT0Pct": null,
+                "sinceFirstReactionPct": null
+              },
+              "SOXX": {
+                "close": 144.86,
+                "previousClose": 137.91,
+                "closeToClosePct": 5.04,
+                "relativeToT0Pct": null,
+                "cumulativeFromT0Pct": null,
+                "sinceFirstReactionPct": null
+              },
+              "I:COMP": {
+                "close": 24800.04665782056,
+                "previousClose": 24479.20758975599,
+                "closeToClosePct": 1.31,
+                "relativeToT0Pct": null,
+                "cumulativeFromT0Pct": null,
+                "sinceFirstReactionPct": null
+              },
+              "I:SOX": {
+                "close": 9883.18527980359,
+                "previousClose": 9438.70876866954,
+                "closeToClosePct": 4.71,
+                "relativeToT0Pct": null,
+                "cumulativeFromT0Pct": null,
+                "sinceFirstReactionPct": null
+              }
+            }
           }
         ],
-        "updatedAt": "2026-12-01"
+        "updatedAt": "2026-12-03"
       }
     },
     {
@@ -171230,140 +172246,6 @@
         "method": "For every asset, adjusted close and prior trading-session close; close-to-close %, every T-7 to T+7 session relative to T0 %, T0-to-T+n cumulative %, and reaction-close-to-T+n %. T0 is the earnings date. Future pre-event observations have dates but no T offsets until T0 exists.",
         "sessions": [
           {
-            "date": "2026-11-19",
-            "offset": null,
-            "assets": {
-              "NVDA": {
-                "close": 145.98,
-                "previousClose": 150.96,
-                "closeToClosePct": -3.3,
-                "relativeToT0Pct": null,
-                "cumulativeFromT0Pct": null,
-                "sinceFirstReactionPct": null
-              },
-              "AMD": {
-                "close": 489.19,
-                "previousClose": 530.14,
-                "closeToClosePct": -7.72,
-                "relativeToT0Pct": null,
-                "cumulativeFromT0Pct": null,
-                "sinceFirstReactionPct": null
-              },
-              "AVGO": {
-                "close": 346.65,
-                "previousClose": 354.05,
-                "closeToClosePct": -2.09,
-                "relativeToT0Pct": null,
-                "cumulativeFromT0Pct": null,
-                "sinceFirstReactionPct": null
-              },
-              "TSM": {
-                "close": 352.09,
-                "previousClose": 362.62,
-                "closeToClosePct": -2.9,
-                "relativeToT0Pct": null,
-                "cumulativeFromT0Pct": null,
-                "sinceFirstReactionPct": null
-              },
-              "MU": {
-                "close": 690.44,
-                "previousClose": 705.27,
-                "closeToClosePct": -2.1,
-                "relativeToT0Pct": null,
-                "cumulativeFromT0Pct": null,
-                "sinceFirstReactionPct": null
-              },
-              "AAPL": {
-                "close": 349.21,
-                "previousClose": 352.45,
-                "closeToClosePct": -0.92,
-                "relativeToT0Pct": null,
-                "cumulativeFromT0Pct": null,
-                "sinceFirstReactionPct": null
-              },
-              "MSFT": {
-                "close": 498.3,
-                "previousClose": 508.29,
-                "closeToClosePct": -1.97,
-                "relativeToT0Pct": null,
-                "cumulativeFromT0Pct": null,
-                "sinceFirstReactionPct": null
-              },
-              "AMZN": {
-                "close": 257.37,
-                "previousClose": 267.74,
-                "closeToClosePct": -3.87,
-                "relativeToT0Pct": null,
-                "cumulativeFromT0Pct": null,
-                "sinceFirstReactionPct": null
-              },
-              "GOOGL": {
-                "close": 272.66,
-                "previousClose": 282.44,
-                "closeToClosePct": -3.46,
-                "relativeToT0Pct": null,
-                "cumulativeFromT0Pct": null,
-                "sinceFirstReactionPct": null
-              },
-              "META": {
-                "close": 596.22,
-                "previousClose": 616.38,
-                "closeToClosePct": -3.27,
-                "relativeToT0Pct": null,
-                "cumulativeFromT0Pct": null,
-                "sinceFirstReactionPct": null
-              },
-              "TSLA": {
-                "close": 374.41,
-                "previousClose": 383.72,
-                "closeToClosePct": -2.43,
-                "relativeToT0Pct": null,
-                "cumulativeFromT0Pct": null,
-                "sinceFirstReactionPct": null
-              },
-              "QQQ": {
-                "close": 645.04,
-                "previousClose": 659.51,
-                "closeToClosePct": -2.19,
-                "relativeToT0Pct": null,
-                "cumulativeFromT0Pct": null,
-                "sinceFirstReactionPct": null
-              },
-              "SMH": {
-                "close": 447.48,
-                "previousClose": 459.54,
-                "closeToClosePct": -2.62,
-                "relativeToT0Pct": null,
-                "cumulativeFromT0Pct": null,
-                "sinceFirstReactionPct": null
-              },
-              "SOXX": {
-                "close": 137.95,
-                "previousClose": 141.85,
-                "closeToClosePct": -2.75,
-                "relativeToT0Pct": null,
-                "cumulativeFromT0Pct": null,
-                "sinceFirstReactionPct": null
-              },
-              "I:COMP": {
-                "close": 23879.19931641055,
-                "previousClose": 24429.88474877071,
-                "closeToClosePct": -2.25,
-                "relativeToT0Pct": null,
-                "cumulativeFromT0Pct": null,
-                "sinceFirstReactionPct": null
-              },
-              "I:SOX": {
-                "close": 9419.72239497284,
-                "previousClose": 9652.79660992175,
-                "closeToClosePct": -2.41,
-                "relativeToT0Pct": null,
-                "cumulativeFromT0Pct": null,
-                "sinceFirstReactionPct": null
-              }
-            }
-          },
-          {
             "date": "2026-11-20",
             "offset": null,
             "assets": {
@@ -172166,9 +173048,143 @@
                 "sinceFirstReactionPct": null
               }
             }
+          },
+          {
+            "date": "2026-12-01",
+            "offset": null,
+            "assets": {
+              "NVDA": {
+                "close": 156.67,
+                "previousClose": 152.55,
+                "closeToClosePct": 2.7,
+                "relativeToT0Pct": null,
+                "cumulativeFromT0Pct": null,
+                "sinceFirstReactionPct": null
+              },
+              "AMD": {
+                "close": 463.7,
+                "previousClose": 427.78,
+                "closeToClosePct": 8.4,
+                "relativeToT0Pct": null,
+                "cumulativeFromT0Pct": null,
+                "sinceFirstReactionPct": null
+              },
+              "AVGO": {
+                "close": 341.86,
+                "previousClose": 324.3,
+                "closeToClosePct": 5.41,
+                "relativeToT0Pct": null,
+                "cumulativeFromT0Pct": null,
+                "sinceFirstReactionPct": null
+              },
+              "TSM": {
+                "close": 378.32,
+                "previousClose": 365.37,
+                "closeToClosePct": 3.54,
+                "relativeToT0Pct": null,
+                "cumulativeFromT0Pct": null,
+                "sinceFirstReactionPct": null
+              },
+              "MU": {
+                "close": 731.58,
+                "previousClose": 690.46,
+                "closeToClosePct": 5.96,
+                "relativeToT0Pct": null,
+                "cumulativeFromT0Pct": null,
+                "sinceFirstReactionPct": null
+              },
+              "AAPL": {
+                "close": 351.19,
+                "previousClose": 354,
+                "closeToClosePct": -0.79,
+                "relativeToT0Pct": null,
+                "cumulativeFromT0Pct": null,
+                "sinceFirstReactionPct": null
+              },
+              "MSFT": {
+                "close": 475.46,
+                "previousClose": 487.2,
+                "closeToClosePct": -2.41,
+                "relativeToT0Pct": null,
+                "cumulativeFromT0Pct": null,
+                "sinceFirstReactionPct": null
+              },
+              "AMZN": {
+                "close": 262.48,
+                "previousClose": 258.74,
+                "closeToClosePct": 1.45,
+                "relativeToT0Pct": null,
+                "cumulativeFromT0Pct": null,
+                "sinceFirstReactionPct": null
+              },
+              "GOOGL": {
+                "close": 299.975,
+                "previousClose": 295.16,
+                "closeToClosePct": 1.63,
+                "relativeToT0Pct": null,
+                "cumulativeFromT0Pct": null,
+                "sinceFirstReactionPct": null
+              },
+              "META": {
+                "close": 647.97,
+                "previousClose": 633.47,
+                "closeToClosePct": 2.29,
+                "relativeToT0Pct": null,
+                "cumulativeFromT0Pct": null,
+                "sinceFirstReactionPct": null
+              },
+              "TSLA": {
+                "close": 424.46,
+                "previousClose": 413.73,
+                "closeToClosePct": 2.59,
+                "relativeToT0Pct": null,
+                "cumulativeFromT0Pct": null,
+                "sinceFirstReactionPct": null
+              },
+              "QQQ": {
+                "close": 670.01,
+                "previousClose": 658.15,
+                "closeToClosePct": 1.8,
+                "relativeToT0Pct": null,
+                "cumulativeFromT0Pct": null,
+                "sinceFirstReactionPct": null
+              },
+              "SMH": {
+                "close": 467.13,
+                "previousClose": 449.22,
+                "closeToClosePct": 3.99,
+                "relativeToT0Pct": null,
+                "cumulativeFromT0Pct": null,
+                "sinceFirstReactionPct": null
+              },
+              "SOXX": {
+                "close": 144.86,
+                "previousClose": 137.91,
+                "closeToClosePct": 5.04,
+                "relativeToT0Pct": null,
+                "cumulativeFromT0Pct": null,
+                "sinceFirstReactionPct": null
+              },
+              "I:COMP": {
+                "close": 24800.04665782056,
+                "previousClose": 24479.20758975599,
+                "closeToClosePct": 1.31,
+                "relativeToT0Pct": null,
+                "cumulativeFromT0Pct": null,
+                "sinceFirstReactionPct": null
+              },
+              "I:SOX": {
+                "close": 9883.18527980359,
+                "previousClose": 9438.70876866954,
+                "closeToClosePct": 4.71,
+                "relativeToT0Pct": null,
+                "cumulativeFromT0Pct": null,
+                "sinceFirstReactionPct": null
+              }
+            }
           }
         ],
-        "updatedAt": "2026-12-01"
+        "updatedAt": "2026-12-03"
       }
     },
     {
@@ -172429,7 +173445,7 @@
     }
   ],
   "earnings": {
-    "asOf": "2026-12-01",
+    "asOf": "2026-12-03",
     "source": "NasBoard earnings archive, adjusted-close summary; raw T−7…T+7 observations are stored under earningsCrossAssets when captured",
     "benchmark": {
       "NVDA": "SOX",
