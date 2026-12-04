@@ -1,31 +1,46 @@
 {
-  "checkedAt": "2026-12-04T08:39:49.449Z",
+  "checkedAt": "2026-12-04T20:12:57.318Z",
   "issues": [
     {
-      "id": "2026-11-06-JOBS",
+      "id": "2026-12-04-JOBS",
       "field": "outcome",
       "reason": "Official source HTTP 403; MarketWatch HTTP 401"
     },
     {
-      "id": "2026-11-06-MICH PRE",
+      "id": "2026-12-04-MICH PRE",
       "field": "outcome",
       "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
     },
     {
-      "id": "2026-11-02-AAPL Earnings",
+      "id": "2026-12-04-MICH PRE",
+      "asset": "nasdaq",
+      "reason": "HTTP 403"
+    },
+    {
+      "id": "2026-12-04-MICH PRE",
+      "asset": "sox",
+      "reason": "HTTP 403"
+    },
+    {
+      "id": "2026-11-20-MICH FIN",
       "field": "outcome",
       "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
     },
     {
-      "id": "2026-11-02-PLTR Earnings",
+      "id": "2026-11-12-NVDA CEO TRANSITION",
       "field": "outcome",
       "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
     },
     {
-      "id": "2026-11-02-SLOOS",
+      "id": "2026-10-29-STM Earnings",
+      "field": "outcome",
+      "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
+    },
+    {
+      "id": "2026-10-29-AMZN Earnings",
       "field": "outcome",
       "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
     }
   ],
-  "requests": 2
+  "requests": 8
 }
