@@ -1,0 +1,1531 @@
+{
+  "asOf": "2026-12-05",
+  "checkedAt": "2026-12-05T04:20:14.588Z",
+  "collectorTimestamp": "2026-10-10T10:11:31.811Z",
+  "collectorSourceHealth": {
+    "marketwatch": 401,
+    "bls": 403,
+    "pmi": 403,
+    "otherOkFlags": "Stale October 10 checks; not current verification"
+  },
+  "collectorProposals": [],
+  "collectorAnnouncements": "October 9 SCF only",
+  "nextFlashPmi": {
+    "date": "2026-12-16",
+    "timeET": "09:45",
+    "present": true,
+    "officialDateVerified": false,
+    "requiresReview": true,
+    "secondarySource": "https://traderinput.com/terminal/macro/calendar/",
+    "currentInterpretationSource": "https://www.spglobal.com/market-intelligence/en/news-insights/research/2026/12/us-pmi-signals-weaker-growth-as-only-the-tech-sector-bucks-demand-slowdown"
+  },
+  "rescheduled": [
+    {
+      "id": "2026-12-09-HUANG HPSCI REQUEST",
+      "oldDate": "2026-12-09",
+      "date": "2026-12-10",
+      "time": "Not announced in superseding notice",
+      "source": "https://intelligence.house.gov/2026/12/04/nvidias-jensen-huang-set-to-appear-for-classified-hearing-before-house-intel-committee-on-december-10/"
+    }
+  ],
+  "added": [
+    {
+      "id": "2026-12-09-NVDA 10Q EXTENSION",
+      "date": "2026-12-09",
+      "kind": "Calculated extension endpoint; not promised release time",
+      "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm"
+    }
+  ],
+  "released": [
+    "2026-12-04-JOBS",
+    "2026-12-04-MICH PRE"
+  ],
+  "marketSnapshot": {
+    "asOf": "December 4 U.S. close",
+    "twoYearYield": 4.802,
+    "tenYearYield": 5.014,
+    "december50bpOdds": 0.06,
+    "januaryAdditionalHikeOdds": 0.63,
+    "source": "https://au.investing.com/news/economy-news/asian-shares-rise-on-tech-rally-bitcoin-extends-fall-on-encryption-fear-4812243"
+  },
+  "interpretationReview": [
+    {
+      "id": "2026-12-07-COINS COMMENTS",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://www.federalregister.gov/d/2026-21786"
+      ],
+      "decision": "Reviewed release-specific baseline or legal schedule separately from the two conditional market scenarios. Retained dated official baselines only where no superseding release was verified; no unverified forecast or cancellation inferred."
+    },
+    {
+      "id": "2026-12-08-FOMC 1",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
+        "https://au.investing.com/news/economy-news/asian-shares-rise-on-tech-rally-bitcoin-extends-fall-on-encryption-fear-4812243",
+        "https://www.bls.gov/news.release/archives/empsit_12042026.htm"
+      ],
+      "decision": "Reviewed release-specific baseline or legal schedule separately from the two conditional market scenarios. Retained dated official baselines only where no superseding release was verified; no unverified forecast or cancellation inferred."
+    },
+    {
+      "id": "2026-12-08-PRODUCTIVITY",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://www.bls.gov/news.release/prod2.nr0.htm"
+      ],
+      "decision": "Reviewed release-specific baseline or legal schedule separately from the two conditional market scenarios. Retained dated official baselines only where no superseding release was verified; no unverified forecast or cancellation inferred."
+    },
+    {
+      "id": "2026-12-08-UST 10Y",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://home.treasury.gov/news/press-releases/sb0678/",
+        "https://au.investing.com/news/economy-news/asian-shares-rise-on-tech-rally-bitcoin-extends-fall-on-encryption-fear-4812243"
+      ],
+      "decision": "Reviewed release-specific baseline or legal schedule separately from the two conditional market scenarios. Retained dated official baselines only where no superseding release was verified; no unverified forecast or cancellation inferred."
+    },
+    {
+      "id": "2026-12-09-AVGO Earnings",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
+        "https://investors.broadcom.com/node/64671/pdf",
+        "https://www.marketbeat.com/earnings/reports/2026-12-09-broadcom-inc-stock/"
+      ],
+      "decision": "Reviewed release-specific baseline or legal schedule separately from the two conditional market scenarios. Retained dated official baselines only where no superseding release was verified; no unverified forecast or cancellation inferred."
+    },
+    {
+      "id": "2026-12-09-FED",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
+        "https://au.investing.com/news/economy-news/asian-shares-rise-on-tech-rally-bitcoin-extends-fall-on-encryption-fear-4812243",
+        "https://www.bls.gov/news.release/archives/empsit_12042026.htm"
+      ],
+      "decision": "Reviewed release-specific baseline or legal schedule separately from the two conditional market scenarios. Retained dated official baselines only where no superseding release was verified; no unverified forecast or cancellation inferred."
+    },
+    {
+      "id": "2026-12-09-NVDA 10Q EXTENSION",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/"
+      ],
+      "decision": "Reviewed release-specific baseline or legal schedule separately from the two conditional market scenarios. Retained dated official baselines only where no superseding release was verified; no unverified forecast or cancellation inferred."
+    },
+    {
+      "id": "2026-12-09-HUANG HPSCI REQUEST",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://intelligence.house.gov/2026/12/04/nvidias-jensen-huang-set-to-appear-for-classified-hearing-before-house-intel-committee-on-december-10/",
+        "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/"
+      ],
+      "decision": "Reviewed release-specific baseline or legal schedule separately from the two conditional market scenarios. Retained dated official baselines only where no superseding release was verified; no unverified forecast or cancellation inferred."
+    },
+    {
+      "id": "2026-12-10-CLAIMS",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://www.dol.gov/sites/dolgov/files/OPA/newsreleases/ui-claims/20261749.pdf",
+        "https://www.bls.gov/news.release/archives/empsit_12042026.htm"
+      ],
+      "decision": "Reviewed release-specific baseline or legal schedule separately from the two conditional market scenarios. Retained dated official baselines only where no superseding release was verified; no unverified forecast or cancellation inferred."
+    },
+    {
+      "id": "2026-12-10-CPI",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://www.bls.gov/news.release/cpi.nr0.htm",
+        "https://www.bls.gov/news.release/archives/empsit_12042026.htm",
+        "https://kalshi.com/economics/cpi-predictions"
+      ],
+      "decision": "Reviewed release-specific baseline or legal schedule separately from the two conditional market scenarios. Retained dated official baselines only where no superseding release was verified; no unverified forecast or cancellation inferred."
+    },
+    {
+      "id": "2026-12-10-TSMC Sales",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm"
+      ],
+      "decision": "Reviewed release-specific baseline or legal schedule separately from the two conditional market scenarios. Retained dated official baselines only where no superseding release was verified; no unverified forecast or cancellation inferred."
+    },
+    {
+      "id": "2026-12-10-UST 30Y",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://home.treasury.gov/news/press-releases/sb0678/",
+        "https://au.investing.com/news/economy-news/asian-shares-rise-on-tech-rally-bitcoin-extends-fall-on-encryption-fear-4812243"
+      ],
+      "decision": "Reviewed release-specific baseline or legal schedule separately from the two conditional market scenarios. Retained dated official baselines only where no superseding release was verified; no unverified forecast or cancellation inferred."
+    },
+    {
+      "id": "2026-12-14-G20",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://home.treasury.gov/news/press-releases/sb0398",
+        "https://www.reuters.com/world/us-is-not-inviting-imf-world-bank-heads-g20-summit-bloomberg-news-reports-2026-12-03/"
+      ],
+      "decision": "Reviewed release-specific baseline or legal schedule separately from the two conditional market scenarios. Retained dated official baselines only where no superseding release was verified; no unverified forecast or cancellation inferred."
+    },
+    {
+      "id": "2026-12-14-ORCL Earnings",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
+        "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Announces-Q1-Results-Driven-by-Triple-Digit-Growth-in-Cloud-Infrastructure-Revenues/default.aspx"
+      ],
+      "decision": "Reviewed release-specific baseline or legal schedule separately from the two conditional market scenarios. Retained dated official baselines only where no superseding release was verified; no unverified forecast or cancellation inferred."
+    },
+    {
+      "id": "2026-12-15-PPI",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://www.bls.gov/news.release/ppi.nr0.htm",
+        "https://www.bls.gov/news.release/archives/empsit_12042026.htm"
+      ],
+      "decision": "Reviewed release-specific baseline or legal schedule separately from the two conditional market scenarios. Retained dated official baselines only where no superseding release was verified; no unverified forecast or cancellation inferred."
+    },
+    {
+      "id": "2026-12-16-FLASH PMI",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://www.spglobal.com/market-intelligence/en/news-insights/research/2026/12/us-pmi-signals-weaker-growth-as-only-the-tech-sector-bucks-demand-slowdown",
+        "https://traderinput.com/terminal/macro/calendar/"
+      ],
+      "decision": "Reviewed release-specific baseline or legal schedule separately from the two conditional market scenarios. Retained dated official baselines only where no superseding release was verified; no unverified forecast or cancellation inferred."
+    },
+    {
+      "id": "2026-12-16-IND PROD",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://www.federalreserve.gov/releases/g17/Current/"
+      ],
+      "decision": "Reviewed release-specific baseline or legal schedule separately from the two conditional market scenarios. Retained dated official baselines only where no superseding release was verified; no unverified forecast or cancellation inferred."
+    },
+    {
+      "id": "2026-12-16-ISM FORECAST",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar"
+      ],
+      "decision": "Reviewed release-specific baseline or legal schedule separately from the two conditional market scenarios. Retained dated official baselines only where no superseding release was verified; no unverified forecast or cancellation inferred."
+    },
+    {
+      "id": "2026-12-16-Retail",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://www.census.gov/retail/marts/www/marts_current.pdf",
+        "https://www.bls.gov/news.release/archives/empsit_12042026.htm"
+      ],
+      "decision": "Reviewed release-specific baseline or legal schedule separately from the two conditional market scenarios. Retained dated official baselines only where no superseding release was verified; no unverified forecast or cancellation inferred."
+    },
+    {
+      "id": "2026-12-17-CLAIMS",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://www.dol.gov/sites/dolgov/files/OPA/newsreleases/ui-claims/20261749.pdf",
+        "https://www.bls.gov/news.release/archives/empsit_12042026.htm"
+      ],
+      "decision": "Reviewed release-specific baseline or legal schedule separately from the two conditional market scenarios. Retained dated official baselines only where no superseding release was verified; no unverified forecast or cancellation inferred."
+    },
+    {
+      "id": "2026-12-17-MU Earnings",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
+        "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Fiscal-Fourth-Quarter-and-Full-Year-2026-Results/default.aspx"
+      ],
+      "decision": "Reviewed release-specific baseline or legal schedule separately from the two conditional market scenarios. Retained dated official baselines only where no superseding release was verified; no unverified forecast or cancellation inferred."
+    },
+    {
+      "id": "2026-12-18-BOJ",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://www.boj.or.jp/en/about/calendar/"
+      ],
+      "decision": "Reviewed release-specific baseline or legal schedule separately from the two conditional market scenarios. Retained dated official baselines only where no superseding release was verified; no unverified forecast or cancellation inferred."
+    },
+    {
+      "id": "2026-12-18-MICH FIN",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://www.sca.isr.umich.edu/"
+      ],
+      "decision": "Reviewed release-specific baseline or legal schedule separately from the two conditional market scenarios. Retained dated official baselines only where no superseding release was verified; no unverified forecast or cancellation inferred."
+    },
+    {
+      "id": "2026-12-18-OPEX",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/"
+      ],
+      "decision": "Reviewed release-specific baseline or legal schedule separately from the two conditional market scenarios. Retained dated official baselines only where no superseding release was verified; no unverified forecast or cancellation inferred."
+    },
+    {
+      "id": "2026-12-21-BIS SHIPMENT SAVINGS",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://media.bis.gov/media/documents/faq-12.1.2026.pdf"
+      ],
+      "decision": "Reviewed release-specific baseline or legal schedule separately from the two conditional market scenarios. Retained dated official baselines only where no superseding release was verified; no unverified forecast or cancellation inferred."
+    },
+    {
+      "id": "2026-12-23-DURABLE GOODS",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://www.census.gov/manufacturing/m3/adv/pdf/durgd.pdf?ts=20261027"
+      ],
+      "decision": "Reviewed release-specific baseline or legal schedule separately from the two conditional market scenarios. Retained dated official baselines only where no superseding release was verified; no unverified forecast or cancellation inferred."
+    },
+    {
+      "id": "2026-12-23-GDP",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://www.bea.gov/news/2026/gdp-second-estimate-and-corporate-profits-3rd-quarter-2026"
+      ],
+      "decision": "Reviewed release-specific baseline or legal schedule separately from the two conditional market scenarios. Retained dated official baselines only where no superseding release was verified; no unverified forecast or cancellation inferred."
+    },
+    {
+      "id": "2026-12-23-PCE",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://www.bea.gov/news/2026/personal-income-and-outlays-october-2026",
+        "https://www.bls.gov/news.release/archives/empsit_12042026.htm"
+      ],
+      "decision": "Reviewed release-specific baseline or legal schedule separately from the two conditional market scenarios. Retained dated official baselines only where no superseding release was verified; no unverified forecast or cancellation inferred."
+    },
+    {
+      "id": "2026-12-23-UST 20Y",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://home.treasury.gov/news/press-releases/sb0678/",
+        "https://au.investing.com/news/economy-news/asian-shares-rise-on-tech-rally-bitcoin-extends-fall-on-encryption-fear-4812243"
+      ],
+      "decision": "Reviewed release-specific baseline or legal schedule separately from the two conditional market scenarios. Retained dated official baselines only where no superseding release was verified; no unverified forecast or cancellation inferred."
+    },
+    {
+      "id": "2026-12-24-CLAIMS",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://www.dol.gov/sites/dolgov/files/OPA/newsreleases/ui-claims/20261749.pdf",
+        "https://www.bls.gov/news.release/archives/empsit_12042026.htm"
+      ],
+      "decision": "Reviewed release-specific baseline or legal schedule separately from the two conditional market scenarios. Retained dated official baselines only where no superseding release was verified; no unverified forecast or cancellation inferred."
+    },
+    {
+      "id": "2026-12-24-EARLY CLOSE",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/"
+      ],
+      "decision": "Reviewed release-specific baseline or legal schedule separately from the two conditional market scenarios. Retained dated official baselines only where no superseding release was verified; no unverified forecast or cancellation inferred."
+    },
+    {
+      "id": "2026-12-25-CHRISTMAS CLOSE",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/"
+      ],
+      "decision": "Reviewed release-specific baseline or legal schedule separately from the two conditional market scenarios. Retained dated official baselines only where no superseding release was verified; no unverified forecast or cancellation inferred."
+    },
+    {
+      "id": "2026-12-27-China Green Probe",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://cacs.mofcom.gov.cn/cacscms/article/jkdc?articleId=189382&type=11"
+      ],
+      "decision": "Reviewed release-specific baseline or legal schedule separately from the two conditional market scenarios. Retained dated official baselines only where no superseding release was verified; no unverified forecast or cancellation inferred."
+    },
+    {
+      "id": "2026-12-27-China Supply Probe",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://trb.mofcom.gov.cn/mybldc/art/2026/art_a9e8355f3cf148eca2a0e32c0e3af70a.html"
+      ],
+      "decision": "Reviewed release-specific baseline or legal schedule separately from the two conditional market scenarios. Retained dated official baselines only where no superseding release was verified; no unverified forecast or cancellation inferred."
+    },
+    {
+      "id": "2026-12-29-UST 7Y",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://home.treasury.gov/news/press-releases/sb0678/",
+        "https://au.investing.com/news/economy-news/asian-shares-rise-on-tech-rally-bitcoin-extends-fall-on-encryption-fear-4812243"
+      ],
+      "decision": "Reviewed release-specific baseline or legal schedule separately from the two conditional market scenarios. Retained dated official baselines only where no superseding release was verified; no unverified forecast or cancellation inferred."
+    },
+    {
+      "id": "2026-12-30-FOMC MINUTES",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
+        "https://au.investing.com/news/economy-news/asian-shares-rise-on-tech-rally-bitcoin-extends-fall-on-encryption-fear-4812243",
+        "https://www.bls.gov/news.release/archives/empsit_12042026.htm"
+      ],
+      "decision": "Reviewed release-specific baseline or legal schedule separately from the two conditional market scenarios. Retained dated official baselines only where no superseding release was verified; no unverified forecast or cancellation inferred."
+    },
+    {
+      "id": "2026-12-31-CLAIMS",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://www.dol.gov/sites/dolgov/files/OPA/newsreleases/ui-claims/20261749.pdf",
+        "https://www.bls.gov/news.release/archives/empsit_12042026.htm"
+      ],
+      "decision": "Reviewed release-specific baseline or legal schedule separately from the two conditional market scenarios. Retained dated official baselines only where no superseding release was verified; no unverified forecast or cancellation inferred."
+    },
+    {
+      "id": "2027-01-01-CANADA AUTO TARIFF",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://www.reuters.com/business/autos-transportation/trump-says-he-will-raise-tariffs-all-cars-trucks-50-amid-canada-trade-spat-2026-08-24/"
+      ],
+      "decision": "Reviewed release-specific baseline or legal schedule separately from the two conditional market scenarios. Retained dated official baselines only where no superseding release was verified; no unverified forecast or cancellation inferred."
+    },
+    {
+      "id": "2027-01-04-ISM MFG",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/pmi/november/"
+      ],
+      "decision": "Reviewed release-specific baseline or legal schedule separately from the two conditional market scenarios. Retained dated official baselines only where no superseding release was verified; no unverified forecast or cancellation inferred."
+    },
+    {
+      "id": "2027-01-05-301 COMMENTS",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://www.ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-makes-determinations-and-proposes-actions-14-section-301-investigations-relating-structural"
+      ],
+      "decision": "Reviewed release-specific baseline or legal schedule separately from the two conditional market scenarios. Retained dated official baselines only where no superseding release was verified; no unverified forecast or cancellation inferred."
+    },
+    {
+      "id": "2027-01-05-JOLTS",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://www.bls.gov/news.release/jolts.nr0.htm",
+        "https://www.bls.gov/news.release/archives/empsit_12042026.htm"
+      ],
+      "decision": "Reviewed release-specific baseline or legal schedule separately from the two conditional market scenarios. Retained dated official baselines only where no superseding release was verified; no unverified forecast or cancellation inferred."
+    },
+    {
+      "id": "2027-01-06-ADP",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://adpemploymentreport.com/Default.aspx",
+        "https://www.bls.gov/news.release/archives/empsit_12042026.htm"
+      ],
+      "decision": "Reviewed release-specific baseline or legal schedule separately from the two conditional market scenarios. Retained dated official baselines only where no superseding release was verified; no unverified forecast or cancellation inferred."
+    },
+    {
+      "id": "2027-01-06-ISM SERVICES",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/services/november/"
+      ],
+      "decision": "Reviewed release-specific baseline or legal schedule separately from the two conditional market scenarios. Retained dated official baselines only where no superseding release was verified; no unverified forecast or cancellation inferred."
+    },
+    {
+      "id": "2027-01-07-CLAIMS",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://www.dol.gov/sites/dolgov/files/OPA/newsreleases/ui-claims/20261749.pdf",
+        "https://www.bls.gov/news.release/archives/empsit_12042026.htm"
+      ],
+      "decision": "Reviewed release-specific baseline or legal schedule separately from the two conditional market scenarios. Retained dated official baselines only where no superseding release was verified; no unverified forecast or cancellation inferred."
+    },
+    {
+      "id": "2027-01-08-JOBS",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://www.bls.gov/news.release/archives/empsit_12042026.htm"
+      ],
+      "decision": "Reviewed release-specific baseline or legal schedule separately from the two conditional market scenarios. Retained dated official baselines only where no superseding release was verified; no unverified forecast or cancellation inferred."
+    },
+    {
+      "id": "2027-01-09-301 EXCLUSIONS EXPIRY",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://ustr.gov/sites/default/files/files/Issue_Areas/Enforcement/Section%20301/USTR%20FRN%20Extending%20Section%20301%20China%20FTT%20Exclusions%20to%20Jan%202027.pdf"
+      ],
+      "decision": "Reviewed release-specific baseline or legal schedule separately from the two conditional market scenarios. Retained dated official baselines only where no superseding release was verified; no unverified forecast or cancellation inferred."
+    },
+    {
+      "id": "2026-11-10-BIS AFFILIATES",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://www.federalregister.gov/d/2026-22793"
+      ],
+      "decision": "Reviewed release-specific baseline or legal schedule separately from the two conditional market scenarios. Retained dated official baselines only where no superseding release was verified; no unverified forecast or cancellation inferred."
+    },
+    {
+      "id": "2027-01-10-US-CHINA-TRUCE",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://english.www.gov.cn/news/202609/28/content_WS6aba53c5c6d00ca5f9a0d803.html"
+      ],
+      "decision": "Reviewed release-specific baseline or legal schedule separately from the two conditional market scenarios. Retained dated official baselines only where no superseding release was verified; no unverified forecast or cancellation inferred."
+    },
+    {
+      "id": "2027-01-12-UST 10Y",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://home.treasury.gov/news/press-releases/sb0678/",
+        "https://au.investing.com/news/economy-news/asian-shares-rise-on-tech-rally-bitcoin-extends-fall-on-encryption-fear-4812243"
+      ],
+      "decision": "Reviewed release-specific baseline or legal schedule separately from the two conditional market scenarios. Retained dated official baselines only where no superseding release was verified; no unverified forecast or cancellation inferred."
+    },
+    {
+      "id": "2027-01-13-CPI",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://www.bls.gov/news.release/cpi.nr0.htm",
+        "https://www.bls.gov/news.release/archives/empsit_12042026.htm",
+        "https://kalshi.com/economics/cpi-predictions"
+      ],
+      "decision": "Reviewed release-specific baseline or legal schedule separately from the two conditional market scenarios. Retained dated official baselines only where no superseding release was verified; no unverified forecast or cancellation inferred."
+    },
+    {
+      "id": "2027-01-13-UST 30Y",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://home.treasury.gov/news/press-releases/sb0678/",
+        "https://au.investing.com/news/economy-news/asian-shares-rise-on-tech-rally-bitcoin-extends-fall-on-encryption-fear-4812243"
+      ],
+      "decision": "Reviewed release-specific baseline or legal schedule separately from the two conditional market scenarios. Retained dated official baselines only where no superseding release was verified; no unverified forecast or cancellation inferred."
+    },
+    {
+      "id": "2027-01-14-CLAIMS",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://www.dol.gov/sites/dolgov/files/OPA/newsreleases/ui-claims/20261749.pdf",
+        "https://www.bls.gov/news.release/archives/empsit_12042026.htm"
+      ],
+      "decision": "Reviewed release-specific baseline or legal schedule separately from the two conditional market scenarios. Retained dated official baselines only where no superseding release was verified; no unverified forecast or cancellation inferred."
+    },
+    {
+      "id": "2027-01-14-PPI",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://www.bls.gov/news.release/ppi.nr0.htm",
+        "https://www.bls.gov/news.release/archives/empsit_12042026.htm"
+      ],
+      "decision": "Reviewed release-specific baseline or legal schedule separately from the two conditional market scenarios. Retained dated official baselines only where no superseding release was verified; no unverified forecast or cancellation inferred."
+    },
+    {
+      "id": "2027-01-15-IND PROD",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://www.federalreserve.gov/releases/g17/Current/"
+      ],
+      "decision": "Reviewed release-specific baseline or legal schedule separately from the two conditional market scenarios. Retained dated official baselines only where no superseding release was verified; no unverified forecast or cancellation inferred."
+    },
+    {
+      "id": "2027-01-15-OPEX",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/"
+      ],
+      "decision": "Reviewed release-specific baseline or legal schedule separately from the two conditional market scenarios. Retained dated official baselines only where no superseding release was verified; no unverified forecast or cancellation inferred."
+    },
+    {
+      "id": "2027-01-15-Retail",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://www.census.gov/retail/marts/www/marts_current.pdf",
+        "https://www.bls.gov/news.release/archives/empsit_12042026.htm"
+      ],
+      "decision": "Reviewed release-specific baseline or legal schedule separately from the two conditional market scenarios. Retained dated official baselines only where no superseding release was verified; no unverified forecast or cancellation inferred."
+    },
+    {
+      "id": "2027-01-20-UST 20Y",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://home.treasury.gov/news/press-releases/sb0678/",
+        "https://au.investing.com/news/economy-news/asian-shares-rise-on-tech-rally-bitcoin-extends-fall-on-encryption-fear-4812243"
+      ],
+      "decision": "Reviewed release-specific baseline or legal schedule separately from the two conditional market scenarios. Retained dated official baselines only where no superseding release was verified; no unverified forecast or cancellation inferred."
+    },
+    {
+      "id": "2027-01-21-CLAIMS",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://www.dol.gov/sites/dolgov/files/OPA/newsreleases/ui-claims/20261749.pdf",
+        "https://www.bls.gov/news.release/archives/empsit_12042026.htm"
+      ],
+      "decision": "Reviewed release-specific baseline or legal schedule separately from the two conditional market scenarios. Retained dated official baselines only where no superseding release was verified; no unverified forecast or cancellation inferred."
+    },
+    {
+      "id": "2027-01-25-301 HEARING",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://www.ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-makes-determinations-and-proposes-actions-14-section-301-investigations-relating-structural"
+      ],
+      "decision": "Reviewed release-specific baseline or legal schedule separately from the two conditional market scenarios. Retained dated official baselines only where no superseding release was verified; no unverified forecast or cancellation inferred."
+    },
+    {
+      "id": "2027-01-26-FOMC 1",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
+        "https://au.investing.com/news/economy-news/asian-shares-rise-on-tech-rally-bitcoin-extends-fall-on-encryption-fear-4812243",
+        "https://www.bls.gov/news.release/archives/empsit_12042026.htm"
+      ],
+      "decision": "Reviewed release-specific baseline or legal schedule separately from the two conditional market scenarios. Retained dated official baselines only where no superseding release was verified; no unverified forecast or cancellation inferred."
+    },
+    {
+      "id": "2026-11-27-CHINA DUAL USE",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://www.mofcom.gov.cn/zcfb/dwmygl/art/2026/art_1bb17d2be5de433283d33f213f0824ef.html"
+      ],
+      "decision": "Reviewed release-specific baseline or legal schedule separately from the two conditional market scenarios. Retained dated official baselines only where no superseding release was verified; no unverified forecast or cancellation inferred."
+    },
+    {
+      "id": "2027-01-27-FED",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
+        "https://au.investing.com/news/economy-news/asian-shares-rise-on-tech-rally-bitcoin-extends-fall-on-encryption-fear-4812243",
+        "https://www.bls.gov/news.release/archives/empsit_12042026.htm"
+      ],
+      "decision": "Reviewed release-specific baseline or legal schedule separately from the two conditional market scenarios. Retained dated official baselines only where no superseding release was verified; no unverified forecast or cancellation inferred."
+    },
+    {
+      "id": "2027-01-28-CLAIMS",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://www.dol.gov/sites/dolgov/files/OPA/newsreleases/ui-claims/20261749.pdf",
+        "https://www.bls.gov/news.release/archives/empsit_12042026.htm"
+      ],
+      "decision": "Reviewed release-specific baseline or legal schedule separately from the two conditional market scenarios. Retained dated official baselines only where no superseding release was verified; no unverified forecast or cancellation inferred."
+    },
+    {
+      "id": "2027-01-28-GDP",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://www.bea.gov/news/2026/gdp-second-estimate-and-corporate-profits-3rd-quarter-2026"
+      ],
+      "decision": "Reviewed release-specific baseline or legal schedule separately from the two conditional market scenarios. Retained dated official baselines only where no superseding release was verified; no unverified forecast or cancellation inferred."
+    },
+    {
+      "id": "2027-01-28-PCE",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://www.bea.gov/news/2026/personal-income-and-outlays-october-2026",
+        "https://www.bls.gov/news.release/archives/empsit_12042026.htm"
+      ],
+      "decision": "Reviewed release-specific baseline or legal schedule separately from the two conditional market scenarios. Retained dated official baselines only where no superseding release was verified; no unverified forecast or cancellation inferred."
+    },
+    {
+      "id": "2027-01-28-UST 7Y",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://home.treasury.gov/news/press-releases/sb0678/",
+        "https://au.investing.com/news/economy-news/asian-shares-rise-on-tech-rally-bitcoin-extends-fall-on-encryption-fear-4812243"
+      ],
+      "decision": "Reviewed release-specific baseline or legal schedule separately from the two conditional market scenarios. Retained dated official baselines only where no superseding release was verified; no unverified forecast or cancellation inferred."
+    },
+    {
+      "id": "2027-01-29-ECI",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://www.bls.gov/news.release/eci.nr0.htm",
+        "https://www.bls.gov/news.release/archives/empsit_12042026.htm"
+      ],
+      "decision": "Reviewed release-specific baseline or legal schedule separately from the two conditional market scenarios. Retained dated official baselines only where no superseding release was verified; no unverified forecast or cancellation inferred."
+    },
+    {
+      "id": "2027-02-01-ISM MFG",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/pmi/november/"
+      ],
+      "decision": "Reviewed release-specific baseline or legal schedule separately from the two conditional market scenarios. Retained dated official baselines only where no superseding release was verified; no unverified forecast or cancellation inferred."
+    },
+    {
+      "id": "2027-02-02-JOLTS",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://www.bls.gov/news.release/jolts.nr0.htm",
+        "https://www.bls.gov/news.release/archives/empsit_12042026.htm"
+      ],
+      "decision": "Reviewed release-specific baseline or legal schedule separately from the two conditional market scenarios. Retained dated official baselines only where no superseding release was verified; no unverified forecast or cancellation inferred."
+    },
+    {
+      "id": "2027-02-03-ADP",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://adpemploymentreport.com/Default.aspx",
+        "https://www.bls.gov/news.release/archives/empsit_12042026.htm"
+      ],
+      "decision": "Reviewed release-specific baseline or legal schedule separately from the two conditional market scenarios. Retained dated official baselines only where no superseding release was verified; no unverified forecast or cancellation inferred."
+    },
+    {
+      "id": "2027-02-03-ISM SERVICES",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/services/november/"
+      ],
+      "decision": "Reviewed release-specific baseline or legal schedule separately from the two conditional market scenarios. Retained dated official baselines only where no superseding release was verified; no unverified forecast or cancellation inferred."
+    },
+    {
+      "id": "2027-02-03-TREASURY REFUNDING",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://home.treasury.gov/news/press-releases/sb0678/",
+        "https://au.investing.com/news/economy-news/asian-shares-rise-on-tech-rally-bitcoin-extends-fall-on-encryption-fear-4812243"
+      ],
+      "decision": "Reviewed release-specific baseline or legal schedule separately from the two conditional market scenarios. Retained dated official baselines only where no superseding release was verified; no unverified forecast or cancellation inferred."
+    },
+    {
+      "id": "2027-02-04-CLAIMS",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://www.dol.gov/sites/dolgov/files/OPA/newsreleases/ui-claims/20261749.pdf",
+        "https://www.bls.gov/news.release/archives/empsit_12042026.htm"
+      ],
+      "decision": "Reviewed release-specific baseline or legal schedule separately from the two conditional market scenarios. Retained dated official baselines only where no superseding release was verified; no unverified forecast or cancellation inferred."
+    },
+    {
+      "id": "2027-02-04-PRODUCTIVITY",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://www.bls.gov/news.release/prod2.nr0.htm"
+      ],
+      "decision": "Reviewed release-specific baseline or legal schedule separately from the two conditional market scenarios. Retained dated official baselines only where no superseding release was verified; no unverified forecast or cancellation inferred."
+    },
+    {
+      "id": "2027-02-05-JOBS",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://www.bls.gov/news.release/archives/empsit_12042026.htm"
+      ],
+      "decision": "Reviewed release-specific baseline or legal schedule separately from the two conditional market scenarios. Retained dated official baselines only where no superseding release was verified; no unverified forecast or cancellation inferred."
+    },
+    {
+      "id": "2027-02-11-CPI",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://www.bls.gov/news.release/cpi.nr0.htm",
+        "https://www.bls.gov/news.release/archives/empsit_12042026.htm"
+      ],
+      "decision": "Reviewed release-specific baseline or legal schedule separately from the two conditional market scenarios. Retained dated official baselines only where no superseding release was verified; no unverified forecast or cancellation inferred."
+    },
+    {
+      "id": "2027-02-12-PPI",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://www.bls.gov/news.release/ppi.nr0.htm",
+        "https://www.bls.gov/news.release/archives/empsit_12042026.htm"
+      ],
+      "decision": "Reviewed release-specific baseline or legal schedule separately from the two conditional market scenarios. Retained dated official baselines only where no superseding release was verified; no unverified forecast or cancellation inferred."
+    },
+    {
+      "id": "2027-02-17-BIS REMOTE AUTH",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://media.bis.gov/media/documents/faq-12.1.2026.pdf"
+      ],
+      "decision": "Reviewed release-specific baseline or legal schedule separately from the two conditional market scenarios. Retained dated official baselines only where no superseding release was verified; no unverified forecast or cancellation inferred."
+    },
+    {
+      "id": "2027-02-25-GDP",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://www.bea.gov/news/2026/gdp-second-estimate-and-corporate-profits-3rd-quarter-2026"
+      ],
+      "decision": "Reviewed release-specific baseline or legal schedule separately from the two conditional market scenarios. Retained dated official baselines only where no superseding release was verified; no unverified forecast or cancellation inferred."
+    },
+    {
+      "id": "2027-02-25-PCE",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://www.bea.gov/news/2026/personal-income-and-outlays-october-2026",
+        "https://www.bls.gov/news.release/archives/empsit_12042026.htm"
+      ],
+      "decision": "Reviewed release-specific baseline or legal schedule separately from the two conditional market scenarios. Retained dated official baselines only where no superseding release was verified; no unverified forecast or cancellation inferred."
+    }
+  ],
+  "sources": {
+    "jobs": "https://www.bls.gov/news.release/archives/empsit_12042026.htm",
+    "rates": "https://au.investing.com/news/economy-news/asian-shares-rise-on-tech-rally-bitcoin-extends-fall-on-encryption-fear-4812243",
+    "markets": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+    "fed": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
+    "nvidia": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
+    "hearing": "https://intelligence.house.gov/2026/12/04/nvidias-jensen-huang-set-to-appear-for-classified-hearing-before-house-intel-committee-on-december-10/",
+    "mich": "https://www.sca.isr.umich.edu/",
+    "pmi": "https://www.spglobal.com/market-intelligence/en/news-insights/research/2026/12/us-pmi-signals-weaker-growth-as-only-the-tech-sector-bucks-demand-slowdown",
+    "pmiCalendar": "https://traderinput.com/terminal/macro/calendar/",
+    "kalshi": "https://kalshi.com/economics/cpi-predictions",
+    "cpi": "https://www.bls.gov/news.release/cpi.nr0.htm",
+    "ppi": "https://www.bls.gov/news.release/ppi.nr0.htm",
+    "pce": "https://www.bea.gov/news/2026/personal-income-and-outlays-october-2026",
+    "gdp": "https://www.bea.gov/news/2026/gdp-second-estimate-and-corporate-profits-3rd-quarter-2026",
+    "prod": "https://www.bls.gov/news.release/prod2.nr0.htm",
+    "jolts": "https://www.bls.gov/news.release/jolts.nr0.htm",
+    "eci": "https://www.bls.gov/news.release/eci.nr0.htm",
+    "avgo": "https://investors.broadcom.com/node/64671/pdf",
+    "avgoConsensus": "https://www.marketbeat.com/earnings/reports/2026-12-09-broadcom-inc-stock/",
+    "mu": "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Fiscal-Fourth-Quarter-and-Full-Year-2026-Results/default.aspx",
+    "orcl": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Announces-Q1-Results-Driven-by-Triple-Digit-Growth-in-Cloud-Infrastructure-Revenues/default.aspx",
+    "ismMfg": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/pmi/november/",
+    "ismServices": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/services/november/",
+    "claims": "https://www.dol.gov/sites/dolgov/files/OPA/newsreleases/ui-claims/20261749.pdf",
+    "refunding": "https://home.treasury.gov/news/press-releases/sb0678/",
+    "g20": "https://www.reuters.com/world/us-is-not-inviting-imf-world-bank-heads-g20-summit-bloomberg-news-reports-2026-12-03/"
+  },
+  "independentScan": [
+    "White House tariff actions and December 4 polysilicon implementation; no new future start invented",
+    "Treasury/BIS/Fed official news and legal schedules",
+    "G20, sanctions and geopolitics via Reuters; Russia fuel-sanction discussions are proposals, with no adopted package or start date verified",
+    "NVIDIA official SEC filings and committee announcements",
+    "Blocked S&P calendar endpoints independently retried; secondary release calendar and fresh official economic analysis checked"
+  ],
+  "withheld": [
+    {
+      "item": "Hearing start time",
+      "reason": "New December 10 announcement does not confirm the old December 9 time."
+    },
+    {
+      "item": "Guaranteed December 9 NVIDIA release",
+      "reason": "Only intention to file within the statutory extension is official; date is a calculation."
+    },
+    {
+      "item": "New sanctions implementation deadline",
+      "reason": "Reported discussions do not establish adopted measures or a dated implementation."
+    },
+    {
+      "item": "Future major technology earnings dates without issuer confirmation",
+      "reason": "No guessed dates added."
+    }
+  ],
+  "noCancellationFromAbsence": true,
+  "tavilyUsed": false,
+  "paidOpenAiApiUsed": false
+}
