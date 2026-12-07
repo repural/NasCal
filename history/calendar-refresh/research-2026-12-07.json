@@ -1,0 +1,1639 @@
+{
+  "asOf": "2026-12-07",
+  "checkedAt": "2026-12-07T03:54:43.708Z",
+  "collector": {
+    "checkedAt": "2026-10-10T10:11:31.811Z",
+    "sourceHealth": "Stale MarketWatch 401, BLS/PMI 403; October ok flags not current",
+    "proposals": [],
+    "announcements": "October 9 SCF only",
+    "nextFlashPmi": "Obsolete October entry requiring review"
+  },
+  "nextFlashPmi": {
+    "id": "2026-12-16-FLASH PMI",
+    "date": "2026-12-16",
+    "timeET": "09:45",
+    "present": true,
+    "officialDateVerified": true,
+    "requiresReview": false,
+    "verification": "December 6 official calendar visual check retained; December bulletin retrieved again December 7 confirms date. No cancellation inferred from direct endpoint failure."
+  },
+  "added": [
+    {
+      "id": "2026-12-07-NASDAQ 23H FIRST TRADE DATE",
+      "date": "2026-12-07",
+      "verification": {
+        "asOf": "2026-12-07",
+        "dateConfirmed": true,
+        "timeConfirmed": true,
+        "officialDateVerified": true,
+        "standard": "Nasdaq confirms Sunday 21:00 ET commencement; calendar entry uses the following trade date."
+      },
+      "sources": [
+        {
+          "url": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ETA2026-77",
+          "title": "Official Nasdaq Equity Trader Alert 2026-77"
+        },
+        {
+          "url": "https://www.nasdaq.com/newsroom/nasdaq-explains-what-is-23-5-trading",
+          "title": "Nasdaq confirms launch occurred and describes expected liquidity"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14-NVDA SENATE RESPONSE",
+      "date": "2026-12-14",
+      "verification": {
+        "asOf": "2026-12-07",
+        "dateConfirmed": true,
+        "timeConfirmed": false,
+        "officialDateVerified": true,
+        "standard": "Official letter explicitly requests answers no later than December 14."
+      },
+      "sources": [
+        {
+          "url": "https://www.finance.senate.gov/wp-content/uploads/2026/12/12.02.2026-Wyden-and-Warren-Letter-to-Nvidia-on-Accounting-Tax-Reporting-Practices.pdf",
+          "title": "Official December 2 senators’ letter, page 3 response deadline"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-17-LUTNICK SENATE",
+      "date": "2026-12-17",
+      "verification": {
+        "asOf": "2026-12-07",
+        "dateConfirmed": true,
+        "timeConfirmed": false,
+        "officialDateVerified": true,
+        "standard": "Official Senate statement plus committee spokesperson confirmation; public format and final agenda remain qualified."
+      },
+      "sources": [
+        {
+          "url": "https://www.reed.senate.gov/news/releases/reed-lutnick-should-publicly-testify-or-resign",
+          "title": "Official Senate statement confirms December 17 rescheduling"
+        },
+        {
+          "url": "https://www.reuters.com/world/us/lutnick-testify-before-senate-banking-committee-december-17-2026-12-02/",
+          "title": "Reuters reports committee spokesperson confirmation"
+        },
+        {
+          "url": "https://www.commerce.senate.gov/press/dem/release/cantwell-requests-senate-banking-commerce-committees-jointly-convene-public-hearing-with-commerce-secretary-lutnick-on-december-17/",
+          "title": "Official request for joint public format; request distinguished from final agenda"
+        }
+      ]
+    },
+    {
+      "id": "2027-03-01-ISM MFG",
+      "date": "2027-03-01",
+      "verification": {
+        "asOf": "2026-12-07",
+        "dateConfirmed": true,
+        "timeConfirmed": true,
+        "officialDateVerified": true,
+        "standard": "Explicit official March 2027 release schedule; inside the next 90 days."
+      },
+      "sources": [
+        {
+          "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/",
+          "title": "Official March schedule"
+        }
+      ]
+    },
+    {
+      "id": "2027-03-03-ISM SERVICES",
+      "date": "2027-03-03",
+      "verification": {
+        "asOf": "2026-12-07",
+        "dateConfirmed": true,
+        "timeConfirmed": true,
+        "officialDateVerified": true,
+        "standard": "Explicit official March 2027 release schedule; inside the next 90 days."
+      },
+      "sources": [
+        {
+          "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/",
+          "title": "Official March schedule"
+        }
+      ]
+    },
+    {
+      "id": "2027-03-04-PRODUCTIVITY",
+      "date": "2027-03-04",
+      "verification": {
+        "asOf": "2026-12-07",
+        "dateConfirmed": true,
+        "timeConfirmed": true,
+        "officialDateVerified": true,
+        "standard": "Explicit official March 2027 release schedule; inside the next 90 days."
+      },
+      "sources": [
+        {
+          "url": "https://www.bls.gov/schedule/2027/03_sched_list.htm",
+          "title": "Official March schedule"
+        }
+      ]
+    },
+    {
+      "id": "2027-03-05-JOBS",
+      "date": "2027-03-05",
+      "verification": {
+        "asOf": "2026-12-07",
+        "dateConfirmed": true,
+        "timeConfirmed": true,
+        "officialDateVerified": true,
+        "standard": "Explicit official March 2027 release schedule; inside the next 90 days."
+      },
+      "sources": [
+        {
+          "url": "https://www.bls.gov/schedule/2027/03_sched_list.htm",
+          "title": "Official March schedule"
+        }
+      ]
+    }
+  ],
+  "comparison": {
+    "mainBlobBefore": "a4c463259cdd9ebece08502397eb980c06ebab49",
+    "siteVersionBefore": 92,
+    "libraryVersionBefore": 82,
+    "libraryExportBytesMatched": true
+  },
+  "interpretationReview": [
+    {
+      "id": "2026-12-07-COINS COMMENTS",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://www.federalregister.gov/d/2026-21786",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-02/",
+        "https://www.reuters.com/business/wall-st-futures-fall-investors-await-huangs-senate-hearing-2026-12-03/",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/"
+      ],
+      "decision": "Re-evaluated official or dated baseline separately from supportive and adverse scenarios. Current available agency, issuer and legal sources checked; qualified dates/prices retained where no superseding evidence was verified. Incorporated overnight liquidity and AI funding/licensing risks where relevant."
+    },
+    {
+      "id": "2026-12-07-NASDAQ 23H FIRST TRADE DATE",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.nasdaqtrader.com/TraderNews.aspx?id=ETA2026-77"
+      ],
+      "decision": "Re-evaluated official or dated baseline separately from supportive and adverse scenarios. Current available agency, issuer and legal sources checked; qualified dates/prices retained where no superseding evidence was verified. Incorporated overnight liquidity and AI funding/licensing risks where relevant."
+    },
+    {
+      "id": "2026-12-08-FOMC 1",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
+        "https://au.investing.com/news/economy-news/asian-shares-rise-on-tech-rally-bitcoin-extends-fall-on-encryption-fear-4812243",
+        "https://www.bls.gov/news.release/archives/empsit_12042026.htm"
+      ],
+      "decision": "Re-evaluated official or dated baseline separately from supportive and adverse scenarios. Current available agency, issuer and legal sources checked; qualified dates/prices retained where no superseding evidence was verified. Incorporated overnight liquidity and AI funding/licensing risks where relevant."
+    },
+    {
+      "id": "2026-12-08-PRODUCTIVITY",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://www.bls.gov/schedule/2026/12_sched.htm",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-02/",
+        "https://www.reuters.com/business/wall-st-futures-fall-investors-await-huangs-senate-hearing-2026-12-03/",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/"
+      ],
+      "decision": "Re-evaluated official or dated baseline separately from supportive and adverse scenarios. Current available agency, issuer and legal sources checked; qualified dates/prices retained where no superseding evidence was verified. Incorporated overnight liquidity and AI funding/licensing risks where relevant."
+    },
+    {
+      "id": "2026-12-08-UST 10Y",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://home.treasury.gov/system/files/221/TentativeAuctionScheduleQ32026.pdf",
+        "https://www.reuters.com/business/wall-st-futures-fall-investors-await-huangs-senate-hearing-2026-12-03/",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://au.investing.com/news/economy-news/asian-shares-rise-on-tech-rally-bitcoin-extends-fall-on-encryption-fear-4812243"
+      ],
+      "decision": "Re-evaluated official or dated baseline separately from supportive and adverse scenarios. Current available agency, issuer and legal sources checked; qualified dates/prices retained where no superseding evidence was verified. Incorporated overnight liquidity and AI funding/licensing risks where relevant."
+    },
+    {
+      "id": "2026-12-09-AVGO Earnings",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announce-fourth-quarter-and-fiscal-year-2026",
+        "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
+        "https://www.marketbeat.com/earnings/reports/2026-12-09-broadcom-inc-stock/",
+        "https://www.channelnewsasia.com/business/asia-shares-edge-down-wary-eye-nvidia-6608511"
+      ],
+      "decision": "Re-evaluated official or dated baseline separately from supportive and adverse scenarios. Current available agency, issuer and legal sources checked; qualified dates/prices retained where no superseding evidence was verified. Incorporated overnight liquidity and AI funding/licensing risks where relevant."
+    },
+    {
+      "id": "2026-12-09-FED",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "expects"
+      ],
+      "evidence": [
+        "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+        "https://au.investing.com/news/economy-news/asian-shares-rise-on-tech-rally-bitcoin-extends-fall-on-encryption-fear-4812243",
+        "https://www.bls.gov/news.release/archives/empsit_12042026.htm",
+        "https://www.channelnewsasia.com/business/asia-shares-edge-down-wary-eye-nvidia-6608511"
+      ],
+      "decision": "Re-evaluated official or dated baseline separately from supportive and adverse scenarios. Current available agency, issuer and legal sources checked; qualified dates/prices retained where no superseding evidence was verified. Incorporated overnight liquidity and AI funding/licensing risks where relevant."
+    },
+    {
+      "id": "2026-12-09-NVDA 10Q EXTENSION",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "expects",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
+        "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://www.channelnewsasia.com/business/asia-shares-edge-down-wary-eye-nvidia-6608511"
+      ],
+      "decision": "Re-evaluated official or dated baseline separately from supportive and adverse scenarios. Current available agency, issuer and legal sources checked; qualified dates/prices retained where no superseding evidence was verified. Incorporated overnight liquidity and AI funding/licensing risks where relevant."
+    },
+    {
+      "id": "2026-12-09-HUANG HPSCI REQUEST",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://intelligence.house.gov/2026/12/04/nvidias-jensen-huang-set-to-appear-for-classified-hearing-before-house-intel-committee-on-december-10/",
+        "https://intelligence.house.gov/2026/12/04/nvidias-jensen-huang-set-to-appear-for-classified-hearing-before-house-intel-committee-on-december-10/",
+        "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/"
+      ],
+      "decision": "Re-evaluated official or dated baseline separately from supportive and adverse scenarios. Current available agency, issuer and legal sources checked; qualified dates/prices retained where no superseding evidence was verified. Incorporated overnight liquidity and AI funding/licensing risks where relevant."
+    },
+    {
+      "id": "2026-12-10-CLAIMS",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://oui.doleta.gov/unemploy/claims_arch.asp",
+        "https://www.reuters.com/business/wall-st-futures-fall-investors-await-huangs-senate-hearing-2026-12-03/",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://www.bls.gov/news.release/archives/empsit_12042026.htm"
+      ],
+      "decision": "Re-evaluated official or dated baseline separately from supportive and adverse scenarios. Current available agency, issuer and legal sources checked; qualified dates/prices retained where no superseding evidence was verified. Incorporated overnight liquidity and AI funding/licensing risks where relevant."
+    },
+    {
+      "id": "2026-12-10-CPI",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://www.bls.gov/schedule/2026/12_sched_list.htm",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://www.bls.gov/news.release/archives/empsit_12042026.htm",
+        "https://kalshi.com/economics/cpi-predictions"
+      ],
+      "decision": "Re-evaluated official or dated baseline separately from supportive and adverse scenarios. Current available agency, issuer and legal sources checked; qualified dates/prices retained where no superseding evidence was verified. Incorporated overnight liquidity and AI funding/licensing risks where relevant."
+    },
+    {
+      "id": "2026-12-10-TSMC Sales",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://investor.cld.tsmc.com/english/financial-calendar",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
+        "https://www.channelnewsasia.com/business/asia-shares-edge-down-wary-eye-nvidia-6608511"
+      ],
+      "decision": "Re-evaluated official or dated baseline separately from supportive and adverse scenarios. Current available agency, issuer and legal sources checked; qualified dates/prices retained where no superseding evidence was verified. Incorporated overnight liquidity and AI funding/licensing risks where relevant."
+    },
+    {
+      "id": "2026-12-10-UST 30Y",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://home.treasury.gov/system/files/221/TentativeAuctionScheduleQ32026.pdf",
+        "https://www.reuters.com/business/wall-st-futures-fall-investors-await-huangs-senate-hearing-2026-12-03/",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://au.investing.com/news/economy-news/asian-shares-rise-on-tech-rally-bitcoin-extends-fall-on-encryption-fear-4812243"
+      ],
+      "decision": "Re-evaluated official or dated baseline separately from supportive and adverse scenarios. Current available agency, issuer and legal sources checked; qualified dates/prices retained where no superseding evidence was verified. Incorporated overnight liquidity and AI funding/licensing risks where relevant."
+    },
+    {
+      "id": "2026-12-14-G20",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://home.treasury.gov/news/press-releases/sb0398",
+        "https://www.reuters.com/business/wall-st-futures-fall-investors-await-huangs-senate-hearing-2026-12-03/",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://www.reuters.com/world/us-is-not-inviting-imf-world-bank-heads-g20-summit-bloomberg-news-reports-2026-12-03/"
+      ],
+      "decision": "Re-evaluated official or dated baseline separately from supportive and adverse scenarios. Current available agency, issuer and legal sources checked; qualified dates/prices retained where no superseding evidence was verified. Incorporated overnight liquidity and AI funding/licensing risks where relevant."
+    },
+    {
+      "id": "2026-12-14-NVDA SENATE RESPONSE",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.finance.senate.gov/wp-content/uploads/2026/12/12.02.2026-Wyden-and-Warren-Letter-to-Nvidia-on-Accounting-Tax-Reporting-Practices.pdf"
+      ],
+      "decision": "Re-evaluated official or dated baseline separately from supportive and adverse scenarios. Current available agency, issuer and legal sources checked; qualified dates/prices retained where no superseding evidence was verified. Incorporated overnight liquidity and AI funding/licensing risks where relevant."
+    },
+    {
+      "id": "2026-12-14-ORCL Earnings",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://investor.oracle.com/faq/default.aspx?LanguageId=1",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
+        "https://www.channelnewsasia.com/business/asia-shares-edge-down-wary-eye-nvidia-6608511"
+      ],
+      "decision": "Re-evaluated official or dated baseline separately from supportive and adverse scenarios. Current available agency, issuer and legal sources checked; qualified dates/prices retained where no superseding evidence was verified. Incorporated overnight liquidity and AI funding/licensing risks where relevant."
+    },
+    {
+      "id": "2026-12-15-PPI",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://www.bls.gov/schedule/2026/12_sched_list.htm",
+        "https://www.reuters.com/business/wall-st-futures-fall-investors-await-huangs-senate-hearing-2026-12-03/",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://www.bls.gov/news.release/archives/empsit_12042026.htm"
+      ],
+      "decision": "Re-evaluated official or dated baseline separately from supportive and adverse scenarios. Current available agency, issuer and legal sources checked; qualified dates/prices retained where no superseding evidence was verified. Incorporated overnight liquidity and AI funding/licensing risks where relevant."
+    },
+    {
+      "id": "2026-12-16-FLASH PMI",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://www.pmi.spglobal.com/Public/Home/PDF/UK_Rel_Dates#page=3",
+        "https://www.spglobal.com/market-intelligence/en/news-insights/research/2026/12/us-pmi-signals-weaker-growth-as-only-the-tech-sector-bucks-demand-slowdown",
+        "https://www.pmi.spglobal.com/Public/Home/PDF/UK_Rel_Dates#page=3",
+        "https://www.spglobal.com/content/dam/spglobal/mi/en/documents/news-insights/research/2026/12/6334661_6334658_0.1.pdf#page=4"
+      ],
+      "decision": "Re-evaluated official or dated baseline separately from supportive and adverse scenarios. Current available agency, issuer and legal sources checked; qualified dates/prices retained where no superseding evidence was verified. Incorporated overnight liquidity and AI funding/licensing risks where relevant."
+    },
+    {
+      "id": "2026-12-16-IND PROD",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://www.federalreserve.gov/newsevents/2026-december.htm",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-02/",
+        "https://www.reuters.com/business/wall-st-futures-fall-investors-await-huangs-senate-hearing-2026-12-03/",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/"
+      ],
+      "decision": "Re-evaluated official or dated baseline separately from supportive and adverse scenarios. Current available agency, issuer and legal sources checked; qualified dates/prices retained where no superseding evidence was verified. Incorporated overnight liquidity and AI funding/licensing risks where relevant."
+    },
+    {
+      "id": "2026-12-16-ISM FORECAST",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-02/",
+        "https://www.reuters.com/business/wall-st-futures-fall-investors-await-huangs-senate-hearing-2026-12-03/",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/"
+      ],
+      "decision": "Re-evaluated official or dated baseline separately from supportive and adverse scenarios. Current available agency, issuer and legal sources checked; qualified dates/prices retained where no superseding evidence was verified. Incorporated overnight liquidity and AI funding/licensing risks where relevant."
+    },
+    {
+      "id": "2026-12-16-Retail",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://www.census.gov/retail/release_schedule.html",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://www.census.gov/retail/marts/www/marts_current.pdf",
+        "https://www.bls.gov/news.release/archives/empsit_12042026.htm"
+      ],
+      "decision": "Re-evaluated official or dated baseline separately from supportive and adverse scenarios. Current available agency, issuer and legal sources checked; qualified dates/prices retained where no superseding evidence was verified. Incorporated overnight liquidity and AI funding/licensing risks where relevant."
+    },
+    {
+      "id": "2026-12-17-CLAIMS",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://oui.doleta.gov/unemploy/claims_arch.asp",
+        "https://www.reuters.com/business/wall-st-futures-fall-investors-await-huangs-senate-hearing-2026-12-03/",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://www.bls.gov/news.release/archives/empsit_12042026.htm"
+      ],
+      "decision": "Re-evaluated official or dated baseline separately from supportive and adverse scenarios. Current available agency, issuer and legal sources checked; qualified dates/prices retained where no superseding evidence was verified. Incorporated overnight liquidity and AI funding/licensing risks where relevant."
+    },
+    {
+      "id": "2026-12-17-LUTNICK SENATE",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.reed.senate.gov/news/releases/reed-lutnick-should-publicly-testify-or-resign"
+      ],
+      "decision": "Re-evaluated official or dated baseline separately from supportive and adverse scenarios. Current available agency, issuer and legal sources checked; qualified dates/prices retained where no superseding evidence was verified. Incorporated overnight liquidity and AI funding/licensing risks where relevant."
+    },
+    {
+      "id": "2026-12-17-MU Earnings",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://investors.micron.com/news/press-release/2026/Micron-Technology-to-Report-Fiscal-First-Quarter-Results-on-December-17-2026/default.aspx",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
+        "https://www.channelnewsasia.com/business/asia-shares-edge-down-wary-eye-nvidia-6608511"
+      ],
+      "decision": "Re-evaluated official or dated baseline separately from supportive and adverse scenarios. Current available agency, issuer and legal sources checked; qualified dates/prices retained where no superseding evidence was verified. Incorporated overnight liquidity and AI funding/licensing risks where relevant."
+    },
+    {
+      "id": "2026-12-18-BOJ",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://www.boj.or.jp/en/about/calendar/",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-02/",
+        "https://www.reuters.com/business/wall-st-futures-fall-investors-await-huangs-senate-hearing-2026-12-03/",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/"
+      ],
+      "decision": "Re-evaluated official or dated baseline separately from supportive and adverse scenarios. Current available agency, issuer and legal sources checked; qualified dates/prices retained where no superseding evidence was verified. Incorporated overnight liquidity and AI funding/licensing risks where relevant."
+    },
+    {
+      "id": "2026-12-18-MICH FIN",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://data.sca.isr.umich.edu/fetchdoc.php?docid=79628",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-02/",
+        "https://www.reuters.com/business/wall-st-futures-fall-investors-await-huangs-senate-hearing-2026-12-03/",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/"
+      ],
+      "decision": "Re-evaluated official or dated baseline separately from supportive and adverse scenarios. Current available agency, issuer and legal sources checked; qualified dates/prices retained where no superseding evidence was verified. Incorporated overnight liquidity and AI funding/licensing risks where relevant."
+    },
+    {
+      "id": "2026-12-18-OPEX",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://infomemo.theocc.com/infomemos?number=57897",
+        "https://www.reuters.com/business/wall-st-futures-fall-investors-await-huangs-senate-hearing-2026-12-03/",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://www.nasdaq.com/newsroom/nasdaq-explains-what-is-23-5-trading"
+      ],
+      "decision": "Re-evaluated official or dated baseline separately from supportive and adverse scenarios. Current available agency, issuer and legal sources checked; qualified dates/prices retained where no superseding evidence was verified. Incorporated overnight liquidity and AI funding/licensing risks where relevant."
+    },
+    {
+      "id": "2026-12-21-BIS SHIPMENT SAVINGS",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://media.bis.gov/media/documents/faq-12.1.2026.pdf",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-02/",
+        "https://www.reuters.com/business/wall-st-futures-fall-investors-await-huangs-senate-hearing-2026-12-03/",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/"
+      ],
+      "decision": "Re-evaluated official or dated baseline separately from supportive and adverse scenarios. Current available agency, issuer and legal sources checked; qualified dates/prices retained where no superseding evidence was verified. Incorporated overnight liquidity and AI funding/licensing risks where relevant."
+    },
+    {
+      "id": "2026-12-23-DURABLE GOODS",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://www.census.gov/manufacturing/m3/adv/pdf/durgd.pdf?ts=20261027",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-02/",
+        "https://www.reuters.com/business/wall-st-futures-fall-investors-await-huangs-senate-hearing-2026-12-03/",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/"
+      ],
+      "decision": "Re-evaluated official or dated baseline separately from supportive and adverse scenarios. Current available agency, issuer and legal sources checked; qualified dates/prices retained where no superseding evidence was verified. Incorporated overnight liquidity and AI funding/licensing risks where relevant."
+    },
+    {
+      "id": "2026-12-23-GDP",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://www.bea.gov/news/schedule",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-02/",
+        "https://www.reuters.com/business/wall-st-futures-fall-investors-await-huangs-senate-hearing-2026-12-03/",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/"
+      ],
+      "decision": "Re-evaluated official or dated baseline separately from supportive and adverse scenarios. Current available agency, issuer and legal sources checked; qualified dates/prices retained where no superseding evidence was verified. Incorporated overnight liquidity and AI funding/licensing risks where relevant."
+    },
+    {
+      "id": "2026-12-23-PCE",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://www.bea.gov/news/schedule",
+        "https://www.reuters.com/business/wall-st-futures-fall-investors-await-huangs-senate-hearing-2026-12-03/",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://www.bls.gov/news.release/archives/empsit_12042026.htm"
+      ],
+      "decision": "Re-evaluated official or dated baseline separately from supportive and adverse scenarios. Current available agency, issuer and legal sources checked; qualified dates/prices retained where no superseding evidence was verified. Incorporated overnight liquidity and AI funding/licensing risks where relevant."
+    },
+    {
+      "id": "2026-12-23-UST 20Y",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://home.treasury.gov/system/files/221/TentativeAuctionScheduleQ32026.pdf",
+        "https://www.reuters.com/business/wall-st-futures-fall-investors-await-huangs-senate-hearing-2026-12-03/",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://au.investing.com/news/economy-news/asian-shares-rise-on-tech-rally-bitcoin-extends-fall-on-encryption-fear-4812243"
+      ],
+      "decision": "Re-evaluated official or dated baseline separately from supportive and adverse scenarios. Current available agency, issuer and legal sources checked; qualified dates/prices retained where no superseding evidence was verified. Incorporated overnight liquidity and AI funding/licensing risks where relevant."
+    },
+    {
+      "id": "2026-12-24-CLAIMS",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://oui.doleta.gov/unemploy/claims_arch.asp",
+        "https://www.reuters.com/business/wall-st-futures-fall-investors-await-huangs-senate-hearing-2026-12-03/",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://www.bls.gov/news.release/archives/empsit_12042026.htm"
+      ],
+      "decision": "Re-evaluated official or dated baseline separately from supportive and adverse scenarios. Current available agency, issuer and legal sources checked; qualified dates/prices retained where no superseding evidence was verified. Incorporated overnight liquidity and AI funding/licensing risks where relevant."
+    },
+    {
+      "id": "2026-12-24-EARLY CLOSE",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.nasdaq.com/market-activity/stock-market-holiday-schedule",
+        "https://www.reuters.com/business/wall-st-futures-fall-investors-await-huangs-senate-hearing-2026-12-03/",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://www.nasdaq.com/newsroom/nasdaq-explains-what-is-23-5-trading"
+      ],
+      "decision": "Re-evaluated official or dated baseline separately from supportive and adverse scenarios. Current available agency, issuer and legal sources checked; qualified dates/prices retained where no superseding evidence was verified. Incorporated overnight liquidity and AI funding/licensing risks where relevant."
+    },
+    {
+      "id": "2026-12-25-CHRISTMAS CLOSE",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.nasdaq.com/market-activity/stock-market-holiday-schedule",
+        "https://www.reuters.com/business/wall-st-futures-fall-investors-await-huangs-senate-hearing-2026-12-03/",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://www.nasdaq.com/newsroom/nasdaq-explains-what-is-23-5-trading"
+      ],
+      "decision": "Re-evaluated official or dated baseline separately from supportive and adverse scenarios. Current available agency, issuer and legal sources checked; qualified dates/prices retained where no superseding evidence was verified. Incorporated overnight liquidity and AI funding/licensing risks where relevant."
+    },
+    {
+      "id": "2026-12-27-China Green Probe",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://cacs.mofcom.gov.cn/cacscms/article/jkdc?articleId=189382&type=11",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-02/",
+        "https://www.reuters.com/business/wall-st-futures-fall-investors-await-huangs-senate-hearing-2026-12-03/",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/"
+      ],
+      "decision": "Re-evaluated official or dated baseline separately from supportive and adverse scenarios. Current available agency, issuer and legal sources checked; qualified dates/prices retained where no superseding evidence was verified. Incorporated overnight liquidity and AI funding/licensing risks where relevant."
+    },
+    {
+      "id": "2026-12-27-China Supply Probe",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://trb.mofcom.gov.cn/mybldc/art/2026/art_a9e8355f3cf148eca2a0e32c0e3af70a.html",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-02/",
+        "https://www.reuters.com/business/wall-st-futures-fall-investors-await-huangs-senate-hearing-2026-12-03/",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/"
+      ],
+      "decision": "Re-evaluated official or dated baseline separately from supportive and adverse scenarios. Current available agency, issuer and legal sources checked; qualified dates/prices retained where no superseding evidence was verified. Incorporated overnight liquidity and AI funding/licensing risks where relevant."
+    },
+    {
+      "id": "2026-12-29-UST 7Y",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://home.treasury.gov/system/files/221/TentativeAuctionScheduleQ32026.pdf",
+        "https://www.reuters.com/business/wall-st-futures-fall-investors-await-huangs-senate-hearing-2026-12-03/",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://au.investing.com/news/economy-news/asian-shares-rise-on-tech-rally-bitcoin-extends-fall-on-encryption-fear-4812243"
+      ],
+      "decision": "Re-evaluated official or dated baseline separately from supportive and adverse scenarios. Current available agency, issuer and legal sources checked; qualified dates/prices retained where no superseding evidence was verified. Incorporated overnight liquidity and AI funding/licensing risks where relevant."
+    },
+    {
+      "id": "2026-12-30-FOMC MINUTES",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://www.federalreserve.gov/newsevents/2026-december.htm",
+        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
+        "https://au.investing.com/news/economy-news/asian-shares-rise-on-tech-rally-bitcoin-extends-fall-on-encryption-fear-4812243",
+        "https://www.bls.gov/news.release/archives/empsit_12042026.htm"
+      ],
+      "decision": "Re-evaluated official or dated baseline separately from supportive and adverse scenarios. Current available agency, issuer and legal sources checked; qualified dates/prices retained where no superseding evidence was verified. Incorporated overnight liquidity and AI funding/licensing risks where relevant."
+    },
+    {
+      "id": "2026-12-31-CLAIMS",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://oui.doleta.gov/unemploy/claims_arch.asp",
+        "https://www.reuters.com/business/wall-st-futures-fall-investors-await-huangs-senate-hearing-2026-12-03/",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://www.bls.gov/news.release/archives/empsit_12042026.htm"
+      ],
+      "decision": "Re-evaluated official or dated baseline separately from supportive and adverse scenarios. Current available agency, issuer and legal sources checked; qualified dates/prices retained where no superseding evidence was verified. Incorporated overnight liquidity and AI funding/licensing risks where relevant."
+    },
+    {
+      "id": "2027-01-01-CANADA AUTO TARIFF",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://www.reuters.com/business/autos-transportation/trump-says-he-will-raise-tariffs-all-cars-trucks-50-amid-canada-trade-spat-2026-08-24/",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-02/",
+        "https://www.reuters.com/business/wall-st-futures-fall-investors-await-huangs-senate-hearing-2026-12-03/",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/"
+      ],
+      "decision": "Re-evaluated official or dated baseline separately from supportive and adverse scenarios. Current available agency, issuer and legal sources checked; qualified dates/prices retained where no superseding evidence was verified. Incorporated overnight liquidity and AI funding/licensing risks where relevant."
+    },
+    {
+      "id": "2027-01-04-ISM MFG",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/pmi/november/",
+        "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/pmi/november/",
+        "https://www.reuters.com/business/wall-st-futures-fall-investors-await-huangs-senate-hearing-2026-12-03/",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/"
+      ],
+      "decision": "Re-evaluated official or dated baseline separately from supportive and adverse scenarios. Current available agency, issuer and legal sources checked; qualified dates/prices retained where no superseding evidence was verified. Incorporated overnight liquidity and AI funding/licensing risks where relevant."
+    },
+    {
+      "id": "2027-01-05-301 COMMENTS",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://www.ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-makes-determinations-and-proposes-actions-14-section-301-investigations-relating-structural",
+        "https://www.govinfo.gov/content/pkg/FR-2026-12-03/pdf/2026-24549.pdf",
+        "https://www.reuters.com/business/wall-st-futures-fall-investors-await-huangs-senate-hearing-2026-12-03/",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/"
+      ],
+      "decision": "Re-evaluated official or dated baseline separately from supportive and adverse scenarios. Current available agency, issuer and legal sources checked; qualified dates/prices retained where no superseding evidence was verified. Incorporated overnight liquidity and AI funding/licensing risks where relevant."
+    },
+    {
+      "id": "2027-01-05-JOLTS",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://www.bls.gov/schedule/2027/01_sched_list.htm",
+        "https://www.reuters.com/business/wall-st-futures-fall-investors-await-huangs-senate-hearing-2026-12-03/",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://www.bls.gov/news.release/archives/empsit_12042026.htm"
+      ],
+      "decision": "Re-evaluated official or dated baseline separately from supportive and adverse scenarios. Current available agency, issuer and legal sources checked; qualified dates/prices retained where no superseding evidence was verified. Incorporated overnight liquidity and AI funding/licensing risks where relevant."
+    },
+    {
+      "id": "2027-01-06-ADP",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://adpemploymentreport.com/Default.aspx",
+        "https://www.reuters.com/business/wall-st-futures-fall-investors-await-huangs-senate-hearing-2026-12-03/",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://www.bls.gov/news.release/archives/empsit_12042026.htm"
+      ],
+      "decision": "Re-evaluated official or dated baseline separately from supportive and adverse scenarios. Current available agency, issuer and legal sources checked; qualified dates/prices retained where no superseding evidence was verified. Incorporated overnight liquidity and AI funding/licensing risks where relevant."
+    },
+    {
+      "id": "2027-01-06-ISM SERVICES",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/services/november/",
+        "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/services/november/",
+        "https://www.reuters.com/business/wall-st-futures-fall-investors-await-huangs-senate-hearing-2026-12-03/",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/"
+      ],
+      "decision": "Re-evaluated official or dated baseline separately from supportive and adverse scenarios. Current available agency, issuer and legal sources checked; qualified dates/prices retained where no superseding evidence was verified. Incorporated overnight liquidity and AI funding/licensing risks where relevant."
+    },
+    {
+      "id": "2027-01-07-CLAIMS",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://oui.doleta.gov/unemploy/claims_arch.asp",
+        "https://www.reuters.com/business/wall-st-futures-fall-investors-await-huangs-senate-hearing-2026-12-03/",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://www.bls.gov/news.release/archives/empsit_12042026.htm"
+      ],
+      "decision": "Re-evaluated official or dated baseline separately from supportive and adverse scenarios. Current available agency, issuer and legal sources checked; qualified dates/prices retained where no superseding evidence was verified. Incorporated overnight liquidity and AI funding/licensing risks where relevant."
+    },
+    {
+      "id": "2027-01-08-JOBS",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://www.bls.gov/schedule/2027/01_sched_list.htm",
+        "https://www.reuters.com/business/wall-st-futures-fall-investors-await-huangs-senate-hearing-2026-12-03/",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://www.bls.gov/news.release/archives/empsit_12042026.htm"
+      ],
+      "decision": "Re-evaluated official or dated baseline separately from supportive and adverse scenarios. Current available agency, issuer and legal sources checked; qualified dates/prices retained where no superseding evidence was verified. Incorporated overnight liquidity and AI funding/licensing risks where relevant."
+    },
+    {
+      "id": "2027-01-09-301 EXCLUSIONS EXPIRY",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://ustr.gov/sites/default/files/files/Issue_Areas/Enforcement/Section%20301/USTR%20FRN%20Extending%20Section%20301%20China%20FTT%20Exclusions%20to%20Jan%202027.pdf",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-02/",
+        "https://www.reuters.com/business/wall-st-futures-fall-investors-await-huangs-senate-hearing-2026-12-03/",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/"
+      ],
+      "decision": "Re-evaluated official or dated baseline separately from supportive and adverse scenarios. Current available agency, issuer and legal sources checked; qualified dates/prices retained where no superseding evidence was verified. Incorporated overnight liquidity and AI funding/licensing risks where relevant."
+    },
+    {
+      "id": "2026-11-10-BIS AFFILIATES",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://www.federalregister.gov/d/2026-22793",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-02/",
+        "https://www.reuters.com/business/wall-st-futures-fall-investors-await-huangs-senate-hearing-2026-12-03/",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/"
+      ],
+      "decision": "Re-evaluated official or dated baseline separately from supportive and adverse scenarios. Current available agency, issuer and legal sources checked; qualified dates/prices retained where no superseding evidence was verified. Incorporated overnight liquidity and AI funding/licensing risks where relevant."
+    },
+    {
+      "id": "2027-01-10-US-CHINA-TRUCE",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://english.www.gov.cn/news/202609/28/content_WS6aba53c5c6d00ca5f9a0d803.html",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-02/",
+        "https://www.reuters.com/business/wall-st-futures-fall-investors-await-huangs-senate-hearing-2026-12-03/",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/"
+      ],
+      "decision": "Re-evaluated official or dated baseline separately from supportive and adverse scenarios. Current available agency, issuer and legal sources checked; qualified dates/prices retained where no superseding evidence was verified. Incorporated overnight liquidity and AI funding/licensing risks where relevant."
+    },
+    {
+      "id": "2027-01-12-UST 10Y",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://home.treasury.gov/system/files/221/Tentative-Auction-Schedule.pdf",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://home.treasury.gov/news/press-releases/sb0678/",
+        "https://au.investing.com/news/economy-news/asian-shares-rise-on-tech-rally-bitcoin-extends-fall-on-encryption-fear-4812243"
+      ],
+      "decision": "Re-evaluated official or dated baseline separately from supportive and adverse scenarios. Current available agency, issuer and legal sources checked; qualified dates/prices retained where no superseding evidence was verified. Incorporated overnight liquidity and AI funding/licensing risks where relevant."
+    },
+    {
+      "id": "2027-01-13-CPI",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://www.bls.gov/schedule/news_release/cpi.htm",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://www.bls.gov/news.release/archives/empsit_12042026.htm",
+        "https://kalshi.com/economics/cpi-predictions"
+      ],
+      "decision": "Re-evaluated official or dated baseline separately from supportive and adverse scenarios. Current available agency, issuer and legal sources checked; qualified dates/prices retained where no superseding evidence was verified. Incorporated overnight liquidity and AI funding/licensing risks where relevant."
+    },
+    {
+      "id": "2027-01-13-UST 30Y",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://home.treasury.gov/system/files/221/Tentative-Auction-Schedule.pdf",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://home.treasury.gov/news/press-releases/sb0678/",
+        "https://au.investing.com/news/economy-news/asian-shares-rise-on-tech-rally-bitcoin-extends-fall-on-encryption-fear-4812243"
+      ],
+      "decision": "Re-evaluated official or dated baseline separately from supportive and adverse scenarios. Current available agency, issuer and legal sources checked; qualified dates/prices retained where no superseding evidence was verified. Incorporated overnight liquidity and AI funding/licensing risks where relevant."
+    },
+    {
+      "id": "2027-01-14-CLAIMS",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://oui.doleta.gov/unemploy/claims_arch.asp",
+        "https://www.reuters.com/business/wall-st-futures-fall-investors-await-huangs-senate-hearing-2026-12-03/",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://www.bls.gov/news.release/archives/empsit_12042026.htm"
+      ],
+      "decision": "Re-evaluated official or dated baseline separately from supportive and adverse scenarios. Current available agency, issuer and legal sources checked; qualified dates/prices retained where no superseding evidence was verified. Incorporated overnight liquidity and AI funding/licensing risks where relevant."
+    },
+    {
+      "id": "2027-01-14-PPI",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://www.bls.gov/schedule/2027/01_sched_list.htm",
+        "https://www.reuters.com/business/wall-st-futures-fall-investors-await-huangs-senate-hearing-2026-12-03/",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://www.bls.gov/news.release/archives/empsit_12042026.htm"
+      ],
+      "decision": "Re-evaluated official or dated baseline separately from supportive and adverse scenarios. Current available agency, issuer and legal sources checked; qualified dates/prices retained where no superseding evidence was verified. Incorporated overnight liquidity and AI funding/licensing risks where relevant."
+    },
+    {
+      "id": "2027-01-15-IND PROD",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://www.federalreserve.gov/releases/g17/",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-02/",
+        "https://www.reuters.com/business/wall-st-futures-fall-investors-await-huangs-senate-hearing-2026-12-03/",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/"
+      ],
+      "decision": "Re-evaluated official or dated baseline separately from supportive and adverse scenarios. Current available agency, issuer and legal sources checked; qualified dates/prices retained where no superseding evidence was verified. Incorporated overnight liquidity and AI funding/licensing risks where relevant."
+    },
+    {
+      "id": "2027-01-15-OPEX",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.optionseducation.org/referencelibrary/expiration-calendar",
+        "https://www.reuters.com/business/wall-st-futures-fall-investors-await-huangs-senate-hearing-2026-12-03/",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://www.nasdaq.com/newsroom/nasdaq-explains-what-is-23-5-trading"
+      ],
+      "decision": "Re-evaluated official or dated baseline separately from supportive and adverse scenarios. Current available agency, issuer and legal sources checked; qualified dates/prices retained where no superseding evidence was verified. Incorporated overnight liquidity and AI funding/licensing risks where relevant."
+    },
+    {
+      "id": "2027-01-15-Retail",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://www.census.gov/retail/release_schedule.html",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://www.census.gov/retail/marts/www/marts_current.pdf",
+        "https://www.bls.gov/news.release/archives/empsit_12042026.htm"
+      ],
+      "decision": "Re-evaluated official or dated baseline separately from supportive and adverse scenarios. Current available agency, issuer and legal sources checked; qualified dates/prices retained where no superseding evidence was verified. Incorporated overnight liquidity and AI funding/licensing risks where relevant."
+    },
+    {
+      "id": "2027-01-20-UST 20Y",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://home.treasury.gov/system/files/221/Tentative-Auction-Schedule.pdf",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://home.treasury.gov/news/press-releases/sb0678/",
+        "https://au.investing.com/news/economy-news/asian-shares-rise-on-tech-rally-bitcoin-extends-fall-on-encryption-fear-4812243"
+      ],
+      "decision": "Re-evaluated official or dated baseline separately from supportive and adverse scenarios. Current available agency, issuer and legal sources checked; qualified dates/prices retained where no superseding evidence was verified. Incorporated overnight liquidity and AI funding/licensing risks where relevant."
+    },
+    {
+      "id": "2027-01-21-CLAIMS",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://oui.doleta.gov/unemploy/claims_arch.asp",
+        "https://www.reuters.com/business/wall-st-futures-fall-investors-await-huangs-senate-hearing-2026-12-03/",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://www.bls.gov/news.release/archives/empsit_12042026.htm"
+      ],
+      "decision": "Re-evaluated official or dated baseline separately from supportive and adverse scenarios. Current available agency, issuer and legal sources checked; qualified dates/prices retained where no superseding evidence was verified. Incorporated overnight liquidity and AI funding/licensing risks where relevant."
+    },
+    {
+      "id": "2027-01-25-301 HEARING",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://www.ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-makes-determinations-and-proposes-actions-14-section-301-investigations-relating-structural",
+        "https://www.govinfo.gov/content/pkg/FR-2026-12-03/pdf/2026-24549.pdf",
+        "https://www.reuters.com/business/wall-st-futures-fall-investors-await-huangs-senate-hearing-2026-12-03/",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/"
+      ],
+      "decision": "Re-evaluated official or dated baseline separately from supportive and adverse scenarios. Current available agency, issuer and legal sources checked; qualified dates/prices retained where no superseding evidence was verified. Incorporated overnight liquidity and AI funding/licensing risks where relevant."
+    },
+    {
+      "id": "2027-01-26-FOMC 1",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
+        "https://au.investing.com/news/economy-news/asian-shares-rise-on-tech-rally-bitcoin-extends-fall-on-encryption-fear-4812243",
+        "https://www.bls.gov/news.release/archives/empsit_12042026.htm"
+      ],
+      "decision": "Re-evaluated official or dated baseline separately from supportive and adverse scenarios. Current available agency, issuer and legal sources checked; qualified dates/prices retained where no superseding evidence was verified. Incorporated overnight liquidity and AI funding/licensing risks where relevant."
+    },
+    {
+      "id": "2026-11-27-CHINA DUAL USE",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://www.mofcom.gov.cn/zcfb/dwmygl/art/2026/art_1bb17d2be5de433283d33f213f0824ef.html",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-02/",
+        "https://www.reuters.com/business/wall-st-futures-fall-investors-await-huangs-senate-hearing-2026-12-03/",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/"
+      ],
+      "decision": "Re-evaluated official or dated baseline separately from supportive and adverse scenarios. Current available agency, issuer and legal sources checked; qualified dates/prices retained where no superseding evidence was verified. Incorporated overnight liquidity and AI funding/licensing risks where relevant."
+    },
+    {
+      "id": "2027-01-27-FED",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
+        "https://au.investing.com/news/economy-news/asian-shares-rise-on-tech-rally-bitcoin-extends-fall-on-encryption-fear-4812243",
+        "https://www.bls.gov/news.release/archives/empsit_12042026.htm"
+      ],
+      "decision": "Re-evaluated official or dated baseline separately from supportive and adverse scenarios. Current available agency, issuer and legal sources checked; qualified dates/prices retained where no superseding evidence was verified. Incorporated overnight liquidity and AI funding/licensing risks where relevant."
+    },
+    {
+      "id": "2027-01-28-CLAIMS",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://oui.doleta.gov/unemploy/claims_arch.asp",
+        "https://www.reuters.com/business/wall-st-futures-fall-investors-await-huangs-senate-hearing-2026-12-03/",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://www.bls.gov/news.release/archives/empsit_12042026.htm"
+      ],
+      "decision": "Re-evaluated official or dated baseline separately from supportive and adverse scenarios. Current available agency, issuer and legal sources checked; qualified dates/prices retained where no superseding evidence was verified. Incorporated overnight liquidity and AI funding/licensing risks where relevant."
+    },
+    {
+      "id": "2027-01-28-GDP",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://www.bea.gov/news/schedule/next-year",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-02/",
+        "https://www.reuters.com/business/wall-st-futures-fall-investors-await-huangs-senate-hearing-2026-12-03/",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/"
+      ],
+      "decision": "Re-evaluated official or dated baseline separately from supportive and adverse scenarios. Current available agency, issuer and legal sources checked; qualified dates/prices retained where no superseding evidence was verified. Incorporated overnight liquidity and AI funding/licensing risks where relevant."
+    },
+    {
+      "id": "2027-01-28-PCE",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://www.bea.gov/news/schedule/next-year",
+        "https://www.reuters.com/business/wall-st-futures-fall-investors-await-huangs-senate-hearing-2026-12-03/",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://www.bls.gov/news.release/archives/empsit_12042026.htm"
+      ],
+      "decision": "Re-evaluated official or dated baseline separately from supportive and adverse scenarios. Current available agency, issuer and legal sources checked; qualified dates/prices retained where no superseding evidence was verified. Incorporated overnight liquidity and AI funding/licensing risks where relevant."
+    },
+    {
+      "id": "2027-01-28-UST 7Y",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://home.treasury.gov/system/files/221/Tentative-Auction-Schedule.pdf",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://home.treasury.gov/news/press-releases/sb0678/",
+        "https://au.investing.com/news/economy-news/asian-shares-rise-on-tech-rally-bitcoin-extends-fall-on-encryption-fear-4812243"
+      ],
+      "decision": "Re-evaluated official or dated baseline separately from supportive and adverse scenarios. Current available agency, issuer and legal sources checked; qualified dates/prices retained where no superseding evidence was verified. Incorporated overnight liquidity and AI funding/licensing risks where relevant."
+    },
+    {
+      "id": "2027-01-29-ECI",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://www.bls.gov/schedule/news_release/eci.htm",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://www.bls.gov/news.release/eci.nr0.htm",
+        "https://www.bls.gov/news.release/archives/empsit_12042026.htm"
+      ],
+      "decision": "Re-evaluated official or dated baseline separately from supportive and adverse scenarios. Current available agency, issuer and legal sources checked; qualified dates/prices retained where no superseding evidence was verified. Incorporated overnight liquidity and AI funding/licensing risks where relevant."
+    },
+    {
+      "id": "2027-02-01-ISM MFG",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/",
+        "https://www.reuters.com/business/wall-st-futures-fall-investors-await-huangs-senate-hearing-2026-12-03/",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/pmi/november/"
+      ],
+      "decision": "Re-evaluated official or dated baseline separately from supportive and adverse scenarios. Current available agency, issuer and legal sources checked; qualified dates/prices retained where no superseding evidence was verified. Incorporated overnight liquidity and AI funding/licensing risks where relevant."
+    },
+    {
+      "id": "2027-02-02-JOLTS",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://www.bls.gov/schedule/2027/02_sched_list.htm",
+        "https://www.reuters.com/business/wall-st-futures-fall-investors-await-huangs-senate-hearing-2026-12-03/",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://www.bls.gov/news.release/archives/empsit_12042026.htm"
+      ],
+      "decision": "Re-evaluated official or dated baseline separately from supportive and adverse scenarios. Current available agency, issuer and legal sources checked; qualified dates/prices retained where no superseding evidence was verified. Incorporated overnight liquidity and AI funding/licensing risks where relevant."
+    },
+    {
+      "id": "2027-02-03-ADP",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://adpemploymentreport.com/Default.aspx",
+        "https://www.reuters.com/business/wall-st-futures-fall-investors-await-huangs-senate-hearing-2026-12-03/",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://www.bls.gov/news.release/archives/empsit_12042026.htm"
+      ],
+      "decision": "Re-evaluated official or dated baseline separately from supportive and adverse scenarios. Current available agency, issuer and legal sources checked; qualified dates/prices retained where no superseding evidence was verified. Incorporated overnight liquidity and AI funding/licensing risks where relevant."
+    },
+    {
+      "id": "2027-02-03-ISM SERVICES",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/",
+        "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/services/november/",
+        "https://www.reuters.com/business/wall-st-futures-fall-investors-await-huangs-senate-hearing-2026-12-03/",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/"
+      ],
+      "decision": "Re-evaluated official or dated baseline separately from supportive and adverse scenarios. Current available agency, issuer and legal sources checked; qualified dates/prices retained where no superseding evidence was verified. Incorporated overnight liquidity and AI funding/licensing risks where relevant."
+    },
+    {
+      "id": "2027-02-03-TREASURY REFUNDING",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://home.treasury.gov/news/press-releases/sb0678/",
+        "https://www.reuters.com/business/wall-st-futures-fall-investors-await-huangs-senate-hearing-2026-12-03/",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://au.investing.com/news/economy-news/asian-shares-rise-on-tech-rally-bitcoin-extends-fall-on-encryption-fear-4812243"
+      ],
+      "decision": "Re-evaluated official or dated baseline separately from supportive and adverse scenarios. Current available agency, issuer and legal sources checked; qualified dates/prices retained where no superseding evidence was verified. Incorporated overnight liquidity and AI funding/licensing risks where relevant."
+    },
+    {
+      "id": "2027-02-04-CLAIMS",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://oui.doleta.gov/unemploy/claims_arch.asp",
+        "https://www.reuters.com/business/wall-st-futures-fall-investors-await-huangs-senate-hearing-2026-12-03/",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://www.bls.gov/news.release/archives/empsit_12042026.htm"
+      ],
+      "decision": "Re-evaluated official or dated baseline separately from supportive and adverse scenarios. Current available agency, issuer and legal sources checked; qualified dates/prices retained where no superseding evidence was verified. Incorporated overnight liquidity and AI funding/licensing risks where relevant."
+    },
+    {
+      "id": "2027-02-04-PRODUCTIVITY",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://www.bls.gov/schedule/2027/02_sched_list.htm",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-02/",
+        "https://www.reuters.com/business/wall-st-futures-fall-investors-await-huangs-senate-hearing-2026-12-03/",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/"
+      ],
+      "decision": "Re-evaluated official or dated baseline separately from supportive and adverse scenarios. Current available agency, issuer and legal sources checked; qualified dates/prices retained where no superseding evidence was verified. Incorporated overnight liquidity and AI funding/licensing risks where relevant."
+    },
+    {
+      "id": "2027-02-05-JOBS",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://www.bls.gov/schedule/2027/02_sched_list.htm",
+        "https://www.reuters.com/business/wall-st-futures-fall-investors-await-huangs-senate-hearing-2026-12-03/",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://www.bls.gov/news.release/archives/empsit_12042026.htm"
+      ],
+      "decision": "Re-evaluated official or dated baseline separately from supportive and adverse scenarios. Current available agency, issuer and legal sources checked; qualified dates/prices retained where no superseding evidence was verified. Incorporated overnight liquidity and AI funding/licensing risks where relevant."
+    },
+    {
+      "id": "2027-02-11-CPI",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://www.bls.gov/schedule/2027/02_sched_list.htm",
+        "https://www.reuters.com/business/wall-st-futures-fall-investors-await-huangs-senate-hearing-2026-12-03/",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://www.bls.gov/news.release/archives/empsit_12042026.htm"
+      ],
+      "decision": "Re-evaluated official or dated baseline separately from supportive and adverse scenarios. Current available agency, issuer and legal sources checked; qualified dates/prices retained where no superseding evidence was verified. Incorporated overnight liquidity and AI funding/licensing risks where relevant."
+    },
+    {
+      "id": "2027-02-12-PPI",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://www.bls.gov/schedule/2027/02_sched_list.htm",
+        "https://www.reuters.com/business/wall-st-futures-fall-investors-await-huangs-senate-hearing-2026-12-03/",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://www.bls.gov/news.release/archives/empsit_12042026.htm"
+      ],
+      "decision": "Re-evaluated official or dated baseline separately from supportive and adverse scenarios. Current available agency, issuer and legal sources checked; qualified dates/prices retained where no superseding evidence was verified. Incorporated overnight liquidity and AI funding/licensing risks where relevant."
+    },
+    {
+      "id": "2027-02-17-BIS REMOTE AUTH",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "negative"
+      ],
+      "evidence": [
+        "https://media.bis.gov/media/documents/faq-12.1.2026.pdf",
+        "https://www.reuters.com/business/wall-st-futures-fall-investors-await-huangs-senate-hearing-2026-12-03/",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://www.channelnewsasia.com/business/asia-shares-edge-down-wary-eye-nvidia-6608511"
+      ],
+      "decision": "Re-evaluated official or dated baseline separately from supportive and adverse scenarios. Current available agency, issuer and legal sources checked; qualified dates/prices retained where no superseding evidence was verified. Incorporated overnight liquidity and AI funding/licensing risks where relevant."
+    },
+    {
+      "id": "2027-02-25-GDP",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://www.bea.gov/news/schedule/next-year",
+        "https://www.reuters.com/business/wall-st-futures-fall-investors-await-huangs-senate-hearing-2026-12-03/",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://www.bea.gov/news/2026/gdp-second-estimate-and-corporate-profits-3rd-quarter-2026"
+      ],
+      "decision": "Re-evaluated official or dated baseline separately from supportive and adverse scenarios. Current available agency, issuer and legal sources checked; qualified dates/prices retained where no superseding evidence was verified. Incorporated overnight liquidity and AI funding/licensing risks where relevant."
+    },
+    {
+      "id": "2027-02-25-PCE",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://www.bea.gov/news/schedule/next-year",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://www.bea.gov/news/2026/personal-income-and-outlays-october-2026",
+        "https://www.bls.gov/news.release/archives/empsit_12042026.htm"
+      ],
+      "decision": "Re-evaluated official or dated baseline separately from supportive and adverse scenarios. Current available agency, issuer and legal sources checked; qualified dates/prices retained where no superseding evidence was verified. Incorporated overnight liquidity and AI funding/licensing risks where relevant."
+    },
+    {
+      "id": "2027-03-01-ISM MFG",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/pmi/november/"
+      ],
+      "decision": "New officially dated event within 90 days. Baseline and both conditional scenarios freshly assessed; distant consensus is explicitly unavailable."
+    },
+    {
+      "id": "2027-03-03-ISM SERVICES",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/",
+        "https://www.reuters.com/business/wall-st-futures-fall-investors-await-huangs-senate-hearing-2026-12-03/",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/"
+      ],
+      "decision": "New officially dated event within 90 days. Baseline and both conditional scenarios freshly assessed; distant consensus is explicitly unavailable."
+    },
+    {
+      "id": "2027-03-04-PRODUCTIVITY",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.bls.gov/schedule/2027/03_sched_list.htm",
+        "https://www.reuters.com/business/wall-st-futures-fall-investors-await-huangs-senate-hearing-2026-12-03/",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/"
+      ],
+      "decision": "New officially dated event within 90 days. Baseline and both conditional scenarios freshly assessed; distant consensus is explicitly unavailable."
+    },
+    {
+      "id": "2027-03-05-JOBS",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.bls.gov/schedule/2027/03_sched_list.htm",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://www.bls.gov/news.release/archives/empsit_12042026.htm"
+      ],
+      "decision": "New officially dated event within 90 days. Baseline and both conditional scenarios freshly assessed; distant consensus is explicitly unavailable."
+    }
+  ],
+  "sources": {
+    "hours": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ETA2026-77",
+    "hoursExplained": "https://www.nasdaq.com/newsroom/nasdaq-explains-what-is-23-5-trading",
+    "letter": "https://www.finance.senate.gov/wp-content/uploads/2026/12/12.02.2026-Wyden-and-Warren-Letter-to-Nvidia-on-Accounting-Tax-Reporting-Practices.pdf",
+    "lutnick": "https://www.reuters.com/world/us/lutnick-testify-before-senate-banking-committee-december-17-2026-12-02/",
+    "reed": "https://www.reed.senate.gov/news/releases/reed-lutnick-should-publicly-testify-or-resign",
+    "cantwell": "https://www.commerce.senate.gov/press/dem/release/cantwell-requests-senate-banking-commerce-committees-jointly-convene-public-hearing-with-commerce-secretary-lutnick-on-december-17/",
+    "markets": "https://www.channelnewsasia.com/business/asia-shares-edge-down-wary-eye-nvidia-6608511"
+  },
+  "independentScan": [
+    "White House, Treasury and Federal Reserve official announcements",
+    "Reuters current Asia, G20, export-controls and political developments",
+    "Nasdaq official launch alert and first-session liquidity guidance",
+    "Official Senate letter and oversight statements; no new rule or guilt inferred",
+    "BLS/BEA/Census/DOL/ISM and issuer baselines, Treasury and exchange schedules"
+  ],
+  "withheld": [
+    {
+      "item": "Lutnick public access and start time",
+      "reason": "Earlier sworn-interview arrangement and later public-hearing reports differ; final agenda remains controlling."
+    },
+    {
+      "item": "New legal restrictions from oversight",
+      "reason": "Requests, testimony and proposals are not enacted rules."
+    },
+    {
+      "item": "Live Fed percentage",
+      "reason": "Latest detailed verified snapshot remains December 4 and is explicitly dated."
+    }
+  ],
+  "noCancellationFromAbsence": true,
+  "tavilyUsed": false,
+  "paidOpenAiApiUsed": false,
+  "horizonCompletion": {
+    "through": "2027-03-07",
+    "officialSources": {
+      "bls": "https://www.bls.gov/schedule/2027/03_sched_list.htm",
+      "ism": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/"
+    }
+  }
+}
