@@ -1,0 +1,89 @@
+{
+  "asOf": "2026-12-08",
+  "checkedAt": "2026-12-08T04:19:16.560Z",
+  "publicationDecision": "No meaningful verified change to displayed calendar events; do not refresh Site or HTML",
+  "collector": {
+    "sha": "90a40e290b08775ec6cab07ae7ba7c1f1143da70",
+    "checkedAt": "2026-10-10T10:11:31.811Z",
+    "sourceHealth": {
+      "marketwatch": "stale 401",
+      "bls": "stale 403",
+      "pmi": "stale 403",
+      "otherOk": "October 10 observations, not current source health"
+    },
+    "proposals": [],
+    "announcements": "October 9 Survey of Consumer Finances only",
+    "nextFlashPmi": "Obsolete October 23 flag; independently checked next displayed release"
+  },
+  "nextFlashPmi": {
+    "id": "2026-12-16-FLASH PMI",
+    "date": "2026-12-16",
+    "timeET": "09:45",
+    "present": true,
+    "officialDateVerified": true,
+    "requiresReview": false,
+    "evidence": "Official December S&P bulletin re-retrieved; prior official release-calendar visual confirmation retained despite current monitor endpoint failure."
+  },
+  "comparison": {
+    "githubLiveBlob": "6ba357e808dde060539690e9c4db62806560c229",
+    "siteVersion": 93,
+    "libraryVersion": 83,
+    "libraryBytesMatchExport": true
+  },
+  "independentResearch": [
+    {
+      "item": "NVIDIA possible further 10-Q delay",
+      "decision": "Reuters explicitly could not verify Semafor report; no issuer-confirmed reschedule. Retain December 9 extension checkpoint.",
+      "url": "https://www.reuters.com/business/nvidia-races-meet-earnings-report-deadline-directors-mull-further-delay-semafor-2026-12-08/"
+    },
+    {
+      "item": "Vance statement on personal investigation",
+      "decision": "Attributed statement that Huang is not personally under government investigation does not end company board reviews, accounting-control questions, or export-policy scrutiny. Existing calendar does not assert personal guilt or a personal government probe.",
+      "url": "https://www.reuters.com/technology/vance-us-told-nvidias-jensen-huang-he-is-not-under-investigation-2026-12-07/"
+    },
+    {
+      "item": "Fed baseline",
+      "decision": "New December 7 wire reporting still expects 25 bp; no official emergency communication or changed meeting date verified. Existing expectation and dated detailed pricing remain appropriately qualified.",
+      "url": "https://www.reuters.com/business/bond-investors-brace-fed-hike-some-wonder-if-its-warranted-2026-12-07/"
+    },
+    {
+      "item": "Senate donation-information request",
+      "decision": "January 4 response deadline verified in official letter. Political-donation request lacks a confirmed rule, enforcement outcome or sufficiently established incremental Nasdaq-wide impact for high-priority inclusion.",
+      "url": "https://www.hsgac.senate.gov/wp-content/uploads/2026-12-07-Letter-from-Senator-Blumenthal-to-Jensen-Huang.pdf"
+    },
+    {
+      "item": "Three chip-export bills",
+      "decision": "Proposals reported; no dated vote, enacted rule or implementation deadline verified.",
+      "url": "https://www.reuters.com/technology/vance-us-told-nvidias-jensen-huang-he-is-not-under-investigation-2026-12-07/"
+    },
+    {
+      "item": "Shipping escalation",
+      "decision": "Checked fresh specialist/AP accounts and official-attributed Reuters reports. Specific new mine-attribution claims remain unverified; no confirmed new export/loading halt or dated market event established. Existing energy/freight inflation risks remain relevant.",
+      "urls": [
+        "https://gcaptain.com/lng-tanker-ablaze-after-projectile-strike-in-strait-of-hormuz/",
+        "https://www.opb.org/article/2026/12/07/iran-says-3-oil-tankers-struck-mines-in-the-strait-of-hormuz-and-other-mideast-news/"
+      ]
+    },
+    {
+      "item": "Treasury fourth sanctions-modernization round",
+      "decision": "Official bulletin confirms list maintenance including deceased people, defunct companies and inoperative vessels. No new broad Nasdaq-sensitive sanctions policy or future implementation checkpoint established.",
+      "url": "https://content.govdelivery.com/accounts/USTREAS/bulletins/4356732"
+    }
+  ],
+  "sources": [
+    "https://www.spglobal.com/content/dam/spglobal/mi/en/documents/news-insights/research/2026/12/6334661_6334658_0.1.pdf#page=4",
+    "https://www.federalreserve.gov/newsevents/2026-december.htm",
+    "https://www.whitehouse.gov/presidential-actions/",
+    "https://home.treasury.gov/news/press-releases",
+    "https://www.bls.gov/schedule/2026/12_sched_list.htm",
+    "https://www.bea.gov/news/schedule",
+    "https://content.govdelivery.com/accounts/USTREAS/bulletins/4356732"
+  ],
+  "limitations": [
+    "BIS press endpoint and S&P live monitor inaccessible; independent official documents and wire research used.",
+    "No artifact refreshed, so no new all-event interpretation-review timestamp asserted."
+  ],
+  "noCancellationFromAbsence": true,
+  "tavilyUsed": false,
+  "paidOpenAiApiUsed": false
+}
