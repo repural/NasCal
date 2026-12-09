@@ -1,0 +1,70 @@
+{
+  "asOf": "2026-12-09",
+  "checkedAt": "2026-12-09T04:23:50.481Z",
+  "publicationDecision": "No newly confirmed material future calendar change; retain existing Site and HTML",
+  "collector": {
+    "checkedAt": "2026-10-10T10:11:31.811Z",
+    "sourceHealth": "Stale MarketWatch 401 and BLS/PMI 403; October ok flags are not current health",
+    "proposals": [],
+    "announcements": "October 9 SCF only",
+    "nextFlashPmi": "Obsolete October flag, independently superseded by current December entry"
+  },
+  "nextFlashPmi": {
+    "id": "2026-12-16-FLASH PMI",
+    "date": "2026-12-16",
+    "timeET": "09:45",
+    "present": true,
+    "officialDateVerified": true,
+    "requiresReview": false,
+    "evidence": "Official December S&P bulletin retrieved again confirms December 16. Existing official-calendar visual confirmation of 09:45 ET retained; blocked monitor does not imply cancellation."
+  },
+  "comparison": {
+    "githubLiveBlob": "6ba357e808dde060539690e9c4db62806560c229",
+    "siteVersion": 93,
+    "libraryVersion": 83,
+    "libraryBytesMatchExport": true
+  },
+  "findings": [
+    {
+      "item": "NVIDIA filing deadline",
+      "decision": "Retain December 9. Reuters still attributes possible further delay to Semafor and explicitly cannot verify it; no issuer-confirmed reschedule established.",
+      "source": "https://www.reuters.com/business/nvidia-races-meet-earnings-report-deadline-directors-mull-further-delay-semafor-2026-12-08/"
+    },
+    {
+      "item": "Huang classified appearance",
+      "decision": "Official committee news still identifies December 10; no new start time or reschedule verified.",
+      "source": "https://intelligence.house.gov/news/"
+    },
+    {
+      "item": "EU 22nd sanctions package",
+      "decision": "Proposal remains under debate and requires unanimous adoption. No adopted measures or firm future implementation date established; do not invent a calendar start.",
+      "source": "https://www.reuters.com/business/finance/key-measures-european-commissions-proposed-22nd-russia-sanctions-package-2026-12-08/"
+    },
+    {
+      "item": "Gallium shipment approval",
+      "decision": "Reported small approval occurred around November talks; further shipments unclear. No new blanket relaxation or changed January 27 legal checkpoint established.",
+      "source": "https://www.reuters.com/world/china/china-approves-first-us-gallium-shipment-since-2023-sources-say-2026-12-08/"
+    },
+    {
+      "item": "Federal Reserve",
+      "decision": "December 8–9 FOMC dates remain confirmed; 25 bp remains prevailing expectation. Pre-scheduled Board meeting is not evidence of an emergency FOMC communication.",
+      "sources": [
+        "https://www.federalreserve.gov/newsevents/2026-december.htm",
+        "https://www.federalreserve.gov/aboutthefed/boardmeetings/20261208closed.htm"
+      ]
+    }
+  ],
+  "sources": [
+    "https://www.spglobal.com/content/dam/spglobal/mi/en/documents/news-insights/research/2026/12/6334661_6334658_0.1.pdf#page=4",
+    "https://www.whitehouse.gov/presidential-actions/",
+    "https://home.treasury.gov/news/press-releases",
+    "https://www.reuters.com/business/wall-st-futures-edge-up-ai-firms-recover-fed-focus-2026-12-08/"
+  ],
+  "limitations": [
+    "Direct PMI monitor inaccessible; official bulletin and prior publisher-calendar evidence used.",
+    "No calendar artifact refreshed; no new all-event interpretation review timestamp asserted."
+  ],
+  "noCancellationFromAbsence": true,
+  "tavilyUsed": false,
+  "paidOpenAiApiUsed": false
+}
