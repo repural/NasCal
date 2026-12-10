@@ -1,70 +1,60 @@
 {
-  "checkedAt": "2026-12-10T02:09:15.342Z",
+  "checkedAt": "2026-12-10T16:52:51.571Z",
   "issues": [
     {
-      "id": "2026-12-09-FED",
+      "id": "2026-12-10-CPI",
+      "field": "outcome",
+      "reason": "Official source HTTP 403; MarketWatch HTTP 401"
+    },
+    {
+      "id": "2026-12-10-TSMC Sales",
       "field": "outcome",
       "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
     },
     {
-      "id": "2026-12-09-FED",
+      "id": "2026-12-10-CLAIMS",
+      "field": "outcome",
+      "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
+    },
+    {
+      "id": "2026-12-09-HUANG HPSCI REQUEST",
+      "field": "outcome",
+      "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
+    },
+    {
+      "id": "2026-12-09-HUANG HPSCI REQUEST",
       "asset": "nasdaq",
       "reason": "HTTP 403"
     },
     {
-      "id": "2026-12-09-FED",
+      "id": "2026-12-09-HUANG HPSCI REQUEST",
       "asset": "sox",
       "reason": "HTTP 403"
     },
     {
-      "id": "2026-12-09-AVGO Earnings",
+      "id": "2026-11-22-HORMUZ 219",
       "field": "outcome",
       "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
     },
     {
-      "id": "2026-12-09-AVGO Earnings",
+      "id": "2026-11-22-HORMUZ 219",
       "asset": "nasdaq",
       "reason": "Due price window unavailable; see capture states"
     },
     {
-      "id": "2026-12-09-AVGO Earnings",
+      "id": "2026-11-22-HORMUZ 219",
       "asset": "sox",
       "reason": "Due price window unavailable; see capture states"
     },
     {
-      "id": "2026-12-09-NVDA 10Q EXTENSION",
-      "field": "outcome",
-      "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
-    },
-    {
-      "id": "2026-12-09-NVDA 10Q EXTENSION",
+      "id": "2026-11-15-CHINA AI CONSULTATION",
       "asset": "nasdaq",
       "reason": "Due price window unavailable; see capture states"
     },
     {
-      "id": "2026-12-09-NVDA 10Q EXTENSION",
+      "id": "2026-11-15-CHINA AI CONSULTATION",
       "asset": "sox",
       "reason": "Due price window unavailable; see capture states"
-    },
-    {
-      "id": "2026-11-07-IRON GATE",
-      "asset": "nasdaq",
-      "reason": "Due price window unavailable; see capture states"
-    },
-    {
-      "id": "2026-11-07-IRON GATE",
-      "asset": "sox",
-      "reason": "Due price window unavailable; see capture states"
-    },
-    {
-      "id": "2026-10-07-FOMC MINUTES",
-      "field": "outcome",
-      "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
-    },
-    {
-      "id": "2026-11-24-CONSUMER CONFIDENCE",
-      "field": "outcome",
-      "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
     }
   ],
   "requests": 10
