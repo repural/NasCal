@@ -1,0 +1,1634 @@
+{
+  "asOf": "2026-12-10",
+  "checkedAt": "2026-12-10T04:34:33.791Z",
+  "collector": {
+    "checkedAt": "2026-10-10T10:11:31.811Z",
+    "sourceHealth": "Stale MarketWatch 401, BLS and PMI 403; historical ok flags are not fresh verification",
+    "proposals": [],
+    "announcements": "October 9 SCF only",
+    "nextFlashPmi": "Obsolete October 23 flags, official false and requiresReview true; superseded by independent current research"
+  },
+  "nextFlashPmi": {
+    "id": "2026-12-16-FLASH PMI",
+    "date": "2026-12-16",
+    "timeET": "09:45",
+    "present": true,
+    "officialDateVerified": true,
+    "requiresReview": false,
+    "evidence": "https://www.spglobal.com/content/dam/spglobal/mi/en/documents/news-insights/research/2026/12/6334661_6334658_0.1.pdf#page=4",
+    "verification": "Official December bulletin re-retrieved; retained December 6 official release-calendar visual confirming 09:45 ET. Current direct calendar endpoint failed; no cancellation inferred."
+  },
+  "added": [
+    "2027-03-09-JOLTS",
+    "2027-03-10-CPI"
+  ],
+  "completed": [
+    {
+      "id": "2026-12-09-FED",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+    },
+    {
+      "id": "2026-12-09-AVGO Earnings",
+      "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm"
+    },
+    {
+      "id": "2026-12-09-NVDA 10Q EXTENSION",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm"
+    },
+    {
+      "id": "2026-12-08-PRODUCTIVITY",
+      "url": "https://www.bls.gov/news.release/prod2.nr0.htm"
+    }
+  ],
+  "comparison": {
+    "mainBlobBefore": "6ba357e808dde060539690e9c4db62806560c229",
+    "siteVersionBefore": 93,
+    "libraryVersionBefore": 83,
+    "libraryExportBytesMatched": true
+  },
+  "interpretationReview": [
+    {
+      "id": "2026-12-09-HUANG HPSCI REQUEST",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://intelligence.house.gov/2026/12/04/nvidias-jensen-huang-set-to-appear-for-classified-hearing-before-house-intel-committee-on-december-10/",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://uk.marketscreener.com/news/us-stocks-end-flat-yields-fall-after-fed-hikes-nvidia-up-after-hours-ce7850dbdd81f32c",
+        "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm"
+      ],
+      "decision": "Freshly reviewed the current or explicitly dated official/issuer/market baseline and uncertainty separately from conditional Nasdaq-supportive and adverse scenarios. Unchanged expectations retained only after review found no verified superseding information; no release-specific consensus invented."
+    },
+    {
+      "id": "2026-12-10-CLAIMS",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://oui.doleta.gov/unemploy/claims_arch.asp",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://www.bls.gov/news.release/archives/empsit_12042026.htm",
+        "https://uk.marketscreener.com/news/us-stocks-end-flat-yields-fall-after-fed-hikes-nvidia-up-after-hours-ce7850dbdd81f32c"
+      ],
+      "decision": "Freshly reviewed the current or explicitly dated official/issuer/market baseline and uncertainty separately from conditional Nasdaq-supportive and adverse scenarios. Unchanged expectations retained only after review found no verified superseding information; no release-specific consensus invented."
+    },
+    {
+      "id": "2026-12-10-CPI",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.bls.gov/schedule/2026/12_sched_list.htm",
+        "https://www.bls.gov/news.release/archives/empsit_12042026.htm",
+        "https://kalshi.com/economics/cpi-predictions",
+        "https://uk.marketscreener.com/news/us-stocks-end-flat-yields-fall-after-fed-hikes-nvidia-up-after-hours-ce7850dbdd81f32c"
+      ],
+      "decision": "Freshly reviewed the current or explicitly dated official/issuer/market baseline and uncertainty separately from conditional Nasdaq-supportive and adverse scenarios. Unchanged expectations retained only after review found no verified superseding information; no release-specific consensus invented."
+    },
+    {
+      "id": "2026-12-10-TSMC Sales",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://investor.cld.tsmc.com/english/financial-calendar",
+        "https://www.channelnewsasia.com/business/asia-shares-edge-down-wary-eye-nvidia-6608511",
+        "https://uk.marketscreener.com/news/us-stocks-end-flat-yields-fall-after-fed-hikes-nvidia-up-after-hours-ce7850dbdd81f32c",
+        "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm"
+      ],
+      "decision": "Freshly reviewed the current or explicitly dated official/issuer/market baseline and uncertainty separately from conditional Nasdaq-supportive and adverse scenarios. Unchanged expectations retained only after review found no verified superseding information; no release-specific consensus invented."
+    },
+    {
+      "id": "2026-12-10-UST 30Y",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://home.treasury.gov/system/files/221/TentativeAuctionScheduleQ32026.pdf",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://au.investing.com/news/economy-news/asian-shares-rise-on-tech-rally-bitcoin-extends-fall-on-encryption-fear-4812243",
+        "https://uk.marketscreener.com/news/us-stocks-end-flat-yields-fall-after-fed-hikes-nvidia-up-after-hours-ce7850dbdd81f32c"
+      ],
+      "decision": "Freshly reviewed the current or explicitly dated official/issuer/market baseline and uncertainty separately from conditional Nasdaq-supportive and adverse scenarios. Unchanged expectations retained only after review found no verified superseding information; no release-specific consensus invented."
+    },
+    {
+      "id": "2026-12-14-G20",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://home.treasury.gov/news/press-releases/sb0398",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://www.reuters.com/world/us-is-not-inviting-imf-world-bank-heads-g20-summit-bloomberg-news-reports-2026-12-03/",
+        "https://uk.marketscreener.com/news/us-stocks-end-flat-yields-fall-after-fed-hikes-nvidia-up-after-hours-ce7850dbdd81f32c"
+      ],
+      "decision": "Freshly reviewed the current or explicitly dated official/issuer/market baseline and uncertainty separately from conditional Nasdaq-supportive and adverse scenarios. Unchanged expectations retained only after review found no verified superseding information; no release-specific consensus invented."
+    },
+    {
+      "id": "2026-12-14-NVDA SENATE RESPONSE",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.finance.senate.gov/wp-content/uploads/2026/12/12.02.2026-Wyden-and-Warren-Letter-to-Nvidia-on-Accounting-Tax-Reporting-Practices.pdf",
+        "https://uk.marketscreener.com/news/us-stocks-end-flat-yields-fall-after-fed-hikes-nvidia-up-after-hours-ce7850dbdd81f32c",
+        "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm"
+      ],
+      "decision": "Freshly reviewed the current or explicitly dated official/issuer/market baseline and uncertainty separately from conditional Nasdaq-supportive and adverse scenarios. Unchanged expectations retained only after review found no verified superseding information; no release-specific consensus invented."
+    },
+    {
+      "id": "2026-12-14-ORCL Earnings",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://investor.oracle.com/faq/default.aspx?LanguageId=1",
+        "https://www.channelnewsasia.com/business/asia-shares-edge-down-wary-eye-nvidia-6608511",
+        "https://uk.marketscreener.com/news/us-stocks-end-flat-yields-fall-after-fed-hikes-nvidia-up-after-hours-ce7850dbdd81f32c",
+        "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm"
+      ],
+      "decision": "Freshly reviewed the current or explicitly dated official/issuer/market baseline and uncertainty separately from conditional Nasdaq-supportive and adverse scenarios. Unchanged expectations retained only after review found no verified superseding information; no release-specific consensus invented."
+    },
+    {
+      "id": "2026-12-15-PPI",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.bls.gov/schedule/2026/12_sched_list.htm",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://www.bls.gov/news.release/archives/empsit_12042026.htm",
+        "https://uk.marketscreener.com/news/us-stocks-end-flat-yields-fall-after-fed-hikes-nvidia-up-after-hours-ce7850dbdd81f32c"
+      ],
+      "decision": "Freshly reviewed the current or explicitly dated official/issuer/market baseline and uncertainty separately from conditional Nasdaq-supportive and adverse scenarios. Unchanged expectations retained only after review found no verified superseding information; no release-specific consensus invented."
+    },
+    {
+      "id": "2026-12-16-FLASH PMI",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.pmi.spglobal.com/Public/Home/PDF/UK_Rel_Dates#page=3",
+        "https://www.pmi.spglobal.com/Public/Home/PDF/UK_Rel_Dates#page=3",
+        "https://www.spglobal.com/content/dam/spglobal/mi/en/documents/news-insights/research/2026/12/6334661_6334658_0.1.pdf#page=4",
+        "https://uk.marketscreener.com/news/us-stocks-end-flat-yields-fall-after-fed-hikes-nvidia-up-after-hours-ce7850dbdd81f32c"
+      ],
+      "decision": "Freshly reviewed the current or explicitly dated official/issuer/market baseline and uncertainty separately from conditional Nasdaq-supportive and adverse scenarios. Unchanged expectations retained only after review found no verified superseding information; no release-specific consensus invented."
+    },
+    {
+      "id": "2026-12-16-IND PROD",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.federalreserve.gov/newsevents/2026-december.htm",
+        "https://www.reuters.com/business/wall-st-futures-fall-investors-await-huangs-senate-hearing-2026-12-03/",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://uk.marketscreener.com/news/us-stocks-end-flat-yields-fall-after-fed-hikes-nvidia-up-after-hours-ce7850dbdd81f32c"
+      ],
+      "decision": "Freshly reviewed the current or explicitly dated official/issuer/market baseline and uncertainty separately from conditional Nasdaq-supportive and adverse scenarios. Unchanged expectations retained only after review found no verified superseding information; no release-specific consensus invented."
+    },
+    {
+      "id": "2026-12-16-ISM FORECAST",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar",
+        "https://www.reuters.com/business/wall-st-futures-fall-investors-await-huangs-senate-hearing-2026-12-03/",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://uk.marketscreener.com/news/us-stocks-end-flat-yields-fall-after-fed-hikes-nvidia-up-after-hours-ce7850dbdd81f32c"
+      ],
+      "decision": "Freshly reviewed the current or explicitly dated official/issuer/market baseline and uncertainty separately from conditional Nasdaq-supportive and adverse scenarios. Unchanged expectations retained only after review found no verified superseding information; no release-specific consensus invented."
+    },
+    {
+      "id": "2026-12-16-Retail",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.census.gov/retail/release_schedule.html",
+        "https://www.census.gov/retail/marts/www/marts_current.pdf",
+        "https://www.bls.gov/news.release/archives/empsit_12042026.htm",
+        "https://uk.marketscreener.com/news/us-stocks-end-flat-yields-fall-after-fed-hikes-nvidia-up-after-hours-ce7850dbdd81f32c"
+      ],
+      "decision": "Freshly reviewed the current or explicitly dated official/issuer/market baseline and uncertainty separately from conditional Nasdaq-supportive and adverse scenarios. Unchanged expectations retained only after review found no verified superseding information; no release-specific consensus invented."
+    },
+    {
+      "id": "2026-12-17-CLAIMS",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://oui.doleta.gov/unemploy/claims_arch.asp",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://www.bls.gov/news.release/archives/empsit_12042026.htm",
+        "https://uk.marketscreener.com/news/us-stocks-end-flat-yields-fall-after-fed-hikes-nvidia-up-after-hours-ce7850dbdd81f32c"
+      ],
+      "decision": "Freshly reviewed the current or explicitly dated official/issuer/market baseline and uncertainty separately from conditional Nasdaq-supportive and adverse scenarios. Unchanged expectations retained only after review found no verified superseding information; no release-specific consensus invented."
+    },
+    {
+      "id": "2026-12-17-LUTNICK SENATE",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.reed.senate.gov/news/releases/reed-lutnick-should-publicly-testify-or-resign",
+        "https://uk.marketscreener.com/news/us-stocks-end-flat-yields-fall-after-fed-hikes-nvidia-up-after-hours-ce7850dbdd81f32c",
+        "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm"
+      ],
+      "decision": "Freshly reviewed the current or explicitly dated official/issuer/market baseline and uncertainty separately from conditional Nasdaq-supportive and adverse scenarios. Unchanged expectations retained only after review found no verified superseding information; no release-specific consensus invented."
+    },
+    {
+      "id": "2026-12-17-MU Earnings",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://investors.micron.com/news/press-release/2026/Micron-Technology-to-Report-Fiscal-First-Quarter-Results-on-December-17-2026/default.aspx",
+        "https://www.channelnewsasia.com/business/asia-shares-edge-down-wary-eye-nvidia-6608511",
+        "https://uk.marketscreener.com/news/us-stocks-end-flat-yields-fall-after-fed-hikes-nvidia-up-after-hours-ce7850dbdd81f32c",
+        "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm"
+      ],
+      "decision": "Freshly reviewed the current or explicitly dated official/issuer/market baseline and uncertainty separately from conditional Nasdaq-supportive and adverse scenarios. Unchanged expectations retained only after review found no verified superseding information; no release-specific consensus invented."
+    },
+    {
+      "id": "2026-12-18-BOJ",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.boj.or.jp/en/about/calendar/",
+        "https://www.reuters.com/business/wall-st-futures-fall-investors-await-huangs-senate-hearing-2026-12-03/",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://uk.marketscreener.com/news/us-stocks-end-flat-yields-fall-after-fed-hikes-nvidia-up-after-hours-ce7850dbdd81f32c"
+      ],
+      "decision": "Freshly reviewed the current or explicitly dated official/issuer/market baseline and uncertainty separately from conditional Nasdaq-supportive and adverse scenarios. Unchanged expectations retained only after review found no verified superseding information; no release-specific consensus invented."
+    },
+    {
+      "id": "2026-12-18-MICH FIN",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://data.sca.isr.umich.edu/fetchdoc.php?docid=79628",
+        "https://www.reuters.com/business/wall-st-futures-fall-investors-await-huangs-senate-hearing-2026-12-03/",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://uk.marketscreener.com/news/us-stocks-end-flat-yields-fall-after-fed-hikes-nvidia-up-after-hours-ce7850dbdd81f32c"
+      ],
+      "decision": "Freshly reviewed the current or explicitly dated official/issuer/market baseline and uncertainty separately from conditional Nasdaq-supportive and adverse scenarios. Unchanged expectations retained only after review found no verified superseding information; no release-specific consensus invented."
+    },
+    {
+      "id": "2026-12-18-OPEX",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://infomemo.theocc.com/infomemos?number=57897",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://www.nasdaq.com/newsroom/nasdaq-explains-what-is-23-5-trading",
+        "https://uk.marketscreener.com/news/us-stocks-end-flat-yields-fall-after-fed-hikes-nvidia-up-after-hours-ce7850dbdd81f32c"
+      ],
+      "decision": "Freshly reviewed the current or explicitly dated official/issuer/market baseline and uncertainty separately from conditional Nasdaq-supportive and adverse scenarios. Unchanged expectations retained only after review found no verified superseding information; no release-specific consensus invented."
+    },
+    {
+      "id": "2026-12-21-BIS SHIPMENT SAVINGS",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://media.bis.gov/media/documents/faq-12.1.2026.pdf",
+        "https://www.reuters.com/business/wall-st-futures-fall-investors-await-huangs-senate-hearing-2026-12-03/",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://uk.marketscreener.com/news/us-stocks-end-flat-yields-fall-after-fed-hikes-nvidia-up-after-hours-ce7850dbdd81f32c"
+      ],
+      "decision": "Freshly reviewed the current or explicitly dated official/issuer/market baseline and uncertainty separately from conditional Nasdaq-supportive and adverse scenarios. Unchanged expectations retained only after review found no verified superseding information; no release-specific consensus invented."
+    },
+    {
+      "id": "2026-12-23-DURABLE GOODS",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.census.gov/manufacturing/m3/adv/pdf/durgd.pdf?ts=20261027",
+        "https://www.reuters.com/business/wall-st-futures-fall-investors-await-huangs-senate-hearing-2026-12-03/",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://uk.marketscreener.com/news/us-stocks-end-flat-yields-fall-after-fed-hikes-nvidia-up-after-hours-ce7850dbdd81f32c"
+      ],
+      "decision": "Freshly reviewed the current or explicitly dated official/issuer/market baseline and uncertainty separately from conditional Nasdaq-supportive and adverse scenarios. Unchanged expectations retained only after review found no verified superseding information; no release-specific consensus invented."
+    },
+    {
+      "id": "2026-12-23-GDP",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.bea.gov/news/schedule",
+        "https://www.reuters.com/business/wall-st-futures-fall-investors-await-huangs-senate-hearing-2026-12-03/",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://uk.marketscreener.com/news/us-stocks-end-flat-yields-fall-after-fed-hikes-nvidia-up-after-hours-ce7850dbdd81f32c"
+      ],
+      "decision": "Freshly reviewed the current or explicitly dated official/issuer/market baseline and uncertainty separately from conditional Nasdaq-supportive and adverse scenarios. Unchanged expectations retained only after review found no verified superseding information; no release-specific consensus invented."
+    },
+    {
+      "id": "2026-12-23-PCE",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.bea.gov/news/schedule",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://www.bls.gov/news.release/archives/empsit_12042026.htm",
+        "https://uk.marketscreener.com/news/us-stocks-end-flat-yields-fall-after-fed-hikes-nvidia-up-after-hours-ce7850dbdd81f32c"
+      ],
+      "decision": "Freshly reviewed the current or explicitly dated official/issuer/market baseline and uncertainty separately from conditional Nasdaq-supportive and adverse scenarios. Unchanged expectations retained only after review found no verified superseding information; no release-specific consensus invented."
+    },
+    {
+      "id": "2026-12-23-UST 20Y",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://home.treasury.gov/system/files/221/TentativeAuctionScheduleQ32026.pdf",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://au.investing.com/news/economy-news/asian-shares-rise-on-tech-rally-bitcoin-extends-fall-on-encryption-fear-4812243",
+        "https://uk.marketscreener.com/news/us-stocks-end-flat-yields-fall-after-fed-hikes-nvidia-up-after-hours-ce7850dbdd81f32c"
+      ],
+      "decision": "Freshly reviewed the current or explicitly dated official/issuer/market baseline and uncertainty separately from conditional Nasdaq-supportive and adverse scenarios. Unchanged expectations retained only after review found no verified superseding information; no release-specific consensus invented."
+    },
+    {
+      "id": "2026-12-24-CLAIMS",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://oui.doleta.gov/unemploy/claims_arch.asp",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://www.bls.gov/news.release/archives/empsit_12042026.htm",
+        "https://uk.marketscreener.com/news/us-stocks-end-flat-yields-fall-after-fed-hikes-nvidia-up-after-hours-ce7850dbdd81f32c"
+      ],
+      "decision": "Freshly reviewed the current or explicitly dated official/issuer/market baseline and uncertainty separately from conditional Nasdaq-supportive and adverse scenarios. Unchanged expectations retained only after review found no verified superseding information; no release-specific consensus invented."
+    },
+    {
+      "id": "2026-12-24-EARLY CLOSE",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.nasdaq.com/market-activity/stock-market-holiday-schedule",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://www.nasdaq.com/newsroom/nasdaq-explains-what-is-23-5-trading",
+        "https://uk.marketscreener.com/news/us-stocks-end-flat-yields-fall-after-fed-hikes-nvidia-up-after-hours-ce7850dbdd81f32c"
+      ],
+      "decision": "Freshly reviewed the current or explicitly dated official/issuer/market baseline and uncertainty separately from conditional Nasdaq-supportive and adverse scenarios. Unchanged expectations retained only after review found no verified superseding information; no release-specific consensus invented."
+    },
+    {
+      "id": "2026-12-25-CHRISTMAS CLOSE",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.nasdaq.com/market-activity/stock-market-holiday-schedule",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://www.nasdaq.com/newsroom/nasdaq-explains-what-is-23-5-trading",
+        "https://uk.marketscreener.com/news/us-stocks-end-flat-yields-fall-after-fed-hikes-nvidia-up-after-hours-ce7850dbdd81f32c"
+      ],
+      "decision": "Freshly reviewed the current or explicitly dated official/issuer/market baseline and uncertainty separately from conditional Nasdaq-supportive and adverse scenarios. Unchanged expectations retained only after review found no verified superseding information; no release-specific consensus invented."
+    },
+    {
+      "id": "2026-12-27-China Green Probe",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://cacs.mofcom.gov.cn/cacscms/article/jkdc?articleId=189382&type=11",
+        "https://www.reuters.com/business/wall-st-futures-fall-investors-await-huangs-senate-hearing-2026-12-03/",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://uk.marketscreener.com/news/us-stocks-end-flat-yields-fall-after-fed-hikes-nvidia-up-after-hours-ce7850dbdd81f32c"
+      ],
+      "decision": "Freshly reviewed the current or explicitly dated official/issuer/market baseline and uncertainty separately from conditional Nasdaq-supportive and adverse scenarios. Unchanged expectations retained only after review found no verified superseding information; no release-specific consensus invented."
+    },
+    {
+      "id": "2026-12-27-China Supply Probe",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://trb.mofcom.gov.cn/mybldc/art/2026/art_a9e8355f3cf148eca2a0e32c0e3af70a.html",
+        "https://www.reuters.com/business/wall-st-futures-fall-investors-await-huangs-senate-hearing-2026-12-03/",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://uk.marketscreener.com/news/us-stocks-end-flat-yields-fall-after-fed-hikes-nvidia-up-after-hours-ce7850dbdd81f32c"
+      ],
+      "decision": "Freshly reviewed the current or explicitly dated official/issuer/market baseline and uncertainty separately from conditional Nasdaq-supportive and adverse scenarios. Unchanged expectations retained only after review found no verified superseding information; no release-specific consensus invented."
+    },
+    {
+      "id": "2026-12-29-UST 7Y",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://home.treasury.gov/system/files/221/TentativeAuctionScheduleQ32026.pdf",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://au.investing.com/news/economy-news/asian-shares-rise-on-tech-rally-bitcoin-extends-fall-on-encryption-fear-4812243",
+        "https://uk.marketscreener.com/news/us-stocks-end-flat-yields-fall-after-fed-hikes-nvidia-up-after-hours-ce7850dbdd81f32c"
+      ],
+      "decision": "Freshly reviewed the current or explicitly dated official/issuer/market baseline and uncertainty separately from conditional Nasdaq-supportive and adverse scenarios. Unchanged expectations retained only after review found no verified superseding information; no release-specific consensus invented."
+    },
+    {
+      "id": "2026-12-30-FOMC MINUTES",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://www.federalreserve.gov/newsevents/2026-december.htm",
+        "https://au.investing.com/news/economy-news/asian-shares-rise-on-tech-rally-bitcoin-extends-fall-on-encryption-fear-4812243",
+        "https://www.bls.gov/news.release/archives/empsit_12042026.htm",
+        "https://uk.marketscreener.com/news/us-stocks-end-flat-yields-fall-after-fed-hikes-nvidia-up-after-hours-ce7850dbdd81f32c"
+      ],
+      "decision": "Freshly reviewed the current or explicitly dated official/issuer/market baseline and uncertainty separately from conditional Nasdaq-supportive and adverse scenarios. Unchanged expectations retained only after review found no verified superseding information; no release-specific consensus invented."
+    },
+    {
+      "id": "2026-12-31-CLAIMS",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://oui.doleta.gov/unemploy/claims_arch.asp",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://www.bls.gov/news.release/archives/empsit_12042026.htm",
+        "https://uk.marketscreener.com/news/us-stocks-end-flat-yields-fall-after-fed-hikes-nvidia-up-after-hours-ce7850dbdd81f32c"
+      ],
+      "decision": "Freshly reviewed the current or explicitly dated official/issuer/market baseline and uncertainty separately from conditional Nasdaq-supportive and adverse scenarios. Unchanged expectations retained only after review found no verified superseding information; no release-specific consensus invented."
+    },
+    {
+      "id": "2027-01-01-CANADA AUTO TARIFF",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.reuters.com/business/autos-transportation/trump-says-he-will-raise-tariffs-all-cars-trucks-50-amid-canada-trade-spat-2026-08-24/",
+        "https://www.reuters.com/business/wall-st-futures-fall-investors-await-huangs-senate-hearing-2026-12-03/",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://uk.marketscreener.com/news/us-stocks-end-flat-yields-fall-after-fed-hikes-nvidia-up-after-hours-ce7850dbdd81f32c"
+      ],
+      "decision": "Freshly reviewed the current or explicitly dated official/issuer/market baseline and uncertainty separately from conditional Nasdaq-supportive and adverse scenarios. Unchanged expectations retained only after review found no verified superseding information; no release-specific consensus invented."
+    },
+    {
+      "id": "2027-01-04-ISM MFG",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/pmi/november/",
+        "https://www.reuters.com/business/wall-st-futures-fall-investors-await-huangs-senate-hearing-2026-12-03/",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://uk.marketscreener.com/news/us-stocks-end-flat-yields-fall-after-fed-hikes-nvidia-up-after-hours-ce7850dbdd81f32c"
+      ],
+      "decision": "Freshly reviewed the current or explicitly dated official/issuer/market baseline and uncertainty separately from conditional Nasdaq-supportive and adverse scenarios. Unchanged expectations retained only after review found no verified superseding information; no release-specific consensus invented."
+    },
+    {
+      "id": "2027-01-05-301 COMMENTS",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-makes-determinations-and-proposes-actions-14-section-301-investigations-relating-structural",
+        "https://www.reuters.com/business/wall-st-futures-fall-investors-await-huangs-senate-hearing-2026-12-03/",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://uk.marketscreener.com/news/us-stocks-end-flat-yields-fall-after-fed-hikes-nvidia-up-after-hours-ce7850dbdd81f32c"
+      ],
+      "decision": "Freshly reviewed the current or explicitly dated official/issuer/market baseline and uncertainty separately from conditional Nasdaq-supportive and adverse scenarios. Unchanged expectations retained only after review found no verified superseding information; no release-specific consensus invented."
+    },
+    {
+      "id": "2027-01-05-JOLTS",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.bls.gov/schedule/2027/01_sched_list.htm",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://www.bls.gov/news.release/archives/empsit_12042026.htm",
+        "https://uk.marketscreener.com/news/us-stocks-end-flat-yields-fall-after-fed-hikes-nvidia-up-after-hours-ce7850dbdd81f32c"
+      ],
+      "decision": "Freshly reviewed the current or explicitly dated official/issuer/market baseline and uncertainty separately from conditional Nasdaq-supportive and adverse scenarios. Unchanged expectations retained only after review found no verified superseding information; no release-specific consensus invented."
+    },
+    {
+      "id": "2027-01-06-ADP",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://adpemploymentreport.com/Default.aspx",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://www.bls.gov/news.release/archives/empsit_12042026.htm",
+        "https://uk.marketscreener.com/news/us-stocks-end-flat-yields-fall-after-fed-hikes-nvidia-up-after-hours-ce7850dbdd81f32c"
+      ],
+      "decision": "Freshly reviewed the current or explicitly dated official/issuer/market baseline and uncertainty separately from conditional Nasdaq-supportive and adverse scenarios. Unchanged expectations retained only after review found no verified superseding information; no release-specific consensus invented."
+    },
+    {
+      "id": "2027-01-06-ISM SERVICES",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/services/november/",
+        "https://www.reuters.com/business/wall-st-futures-fall-investors-await-huangs-senate-hearing-2026-12-03/",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://uk.marketscreener.com/news/us-stocks-end-flat-yields-fall-after-fed-hikes-nvidia-up-after-hours-ce7850dbdd81f32c"
+      ],
+      "decision": "Freshly reviewed the current or explicitly dated official/issuer/market baseline and uncertainty separately from conditional Nasdaq-supportive and adverse scenarios. Unchanged expectations retained only after review found no verified superseding information; no release-specific consensus invented."
+    },
+    {
+      "id": "2027-01-07-CLAIMS",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://oui.doleta.gov/unemploy/claims_arch.asp",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://www.bls.gov/news.release/archives/empsit_12042026.htm",
+        "https://uk.marketscreener.com/news/us-stocks-end-flat-yields-fall-after-fed-hikes-nvidia-up-after-hours-ce7850dbdd81f32c"
+      ],
+      "decision": "Freshly reviewed the current or explicitly dated official/issuer/market baseline and uncertainty separately from conditional Nasdaq-supportive and adverse scenarios. Unchanged expectations retained only after review found no verified superseding information; no release-specific consensus invented."
+    },
+    {
+      "id": "2027-01-08-JOBS",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.bls.gov/schedule/2027/01_sched_list.htm",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://www.bls.gov/news.release/archives/empsit_12042026.htm",
+        "https://uk.marketscreener.com/news/us-stocks-end-flat-yields-fall-after-fed-hikes-nvidia-up-after-hours-ce7850dbdd81f32c"
+      ],
+      "decision": "Freshly reviewed the current or explicitly dated official/issuer/market baseline and uncertainty separately from conditional Nasdaq-supportive and adverse scenarios. Unchanged expectations retained only after review found no verified superseding information; no release-specific consensus invented."
+    },
+    {
+      "id": "2027-01-09-301 EXCLUSIONS EXPIRY",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://ustr.gov/sites/default/files/files/Issue_Areas/Enforcement/Section%20301/USTR%20FRN%20Extending%20Section%20301%20China%20FTT%20Exclusions%20to%20Jan%202027.pdf",
+        "https://www.reuters.com/business/wall-st-futures-fall-investors-await-huangs-senate-hearing-2026-12-03/",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://uk.marketscreener.com/news/us-stocks-end-flat-yields-fall-after-fed-hikes-nvidia-up-after-hours-ce7850dbdd81f32c"
+      ],
+      "decision": "Freshly reviewed the current or explicitly dated official/issuer/market baseline and uncertainty separately from conditional Nasdaq-supportive and adverse scenarios. Unchanged expectations retained only after review found no verified superseding information; no release-specific consensus invented."
+    },
+    {
+      "id": "2026-11-10-BIS AFFILIATES",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.federalregister.gov/d/2026-22793",
+        "https://www.reuters.com/business/wall-st-futures-fall-investors-await-huangs-senate-hearing-2026-12-03/",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://uk.marketscreener.com/news/us-stocks-end-flat-yields-fall-after-fed-hikes-nvidia-up-after-hours-ce7850dbdd81f32c"
+      ],
+      "decision": "Freshly reviewed the current or explicitly dated official/issuer/market baseline and uncertainty separately from conditional Nasdaq-supportive and adverse scenarios. Unchanged expectations retained only after review found no verified superseding information; no release-specific consensus invented."
+    },
+    {
+      "id": "2027-01-10-US-CHINA-TRUCE",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://english.www.gov.cn/news/202609/28/content_WS6aba53c5c6d00ca5f9a0d803.html",
+        "https://www.reuters.com/business/wall-st-futures-fall-investors-await-huangs-senate-hearing-2026-12-03/",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://uk.marketscreener.com/news/us-stocks-end-flat-yields-fall-after-fed-hikes-nvidia-up-after-hours-ce7850dbdd81f32c"
+      ],
+      "decision": "Freshly reviewed the current or explicitly dated official/issuer/market baseline and uncertainty separately from conditional Nasdaq-supportive and adverse scenarios. Unchanged expectations retained only after review found no verified superseding information; no release-specific consensus invented."
+    },
+    {
+      "id": "2027-01-12-UST 10Y",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://home.treasury.gov/system/files/221/Tentative-Auction-Schedule.pdf",
+        "https://home.treasury.gov/news/press-releases/sb0678/",
+        "https://au.investing.com/news/economy-news/asian-shares-rise-on-tech-rally-bitcoin-extends-fall-on-encryption-fear-4812243",
+        "https://uk.marketscreener.com/news/us-stocks-end-flat-yields-fall-after-fed-hikes-nvidia-up-after-hours-ce7850dbdd81f32c"
+      ],
+      "decision": "Freshly reviewed the current or explicitly dated official/issuer/market baseline and uncertainty separately from conditional Nasdaq-supportive and adverse scenarios. Unchanged expectations retained only after review found no verified superseding information; no release-specific consensus invented."
+    },
+    {
+      "id": "2027-01-13-CPI",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.bls.gov/schedule/news_release/cpi.htm",
+        "https://www.bls.gov/news.release/archives/empsit_12042026.htm",
+        "https://kalshi.com/economics/cpi-predictions",
+        "https://uk.marketscreener.com/news/us-stocks-end-flat-yields-fall-after-fed-hikes-nvidia-up-after-hours-ce7850dbdd81f32c"
+      ],
+      "decision": "Freshly reviewed the current or explicitly dated official/issuer/market baseline and uncertainty separately from conditional Nasdaq-supportive and adverse scenarios. Unchanged expectations retained only after review found no verified superseding information; no release-specific consensus invented."
+    },
+    {
+      "id": "2027-01-13-UST 30Y",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://home.treasury.gov/system/files/221/Tentative-Auction-Schedule.pdf",
+        "https://home.treasury.gov/news/press-releases/sb0678/",
+        "https://au.investing.com/news/economy-news/asian-shares-rise-on-tech-rally-bitcoin-extends-fall-on-encryption-fear-4812243",
+        "https://uk.marketscreener.com/news/us-stocks-end-flat-yields-fall-after-fed-hikes-nvidia-up-after-hours-ce7850dbdd81f32c"
+      ],
+      "decision": "Freshly reviewed the current or explicitly dated official/issuer/market baseline and uncertainty separately from conditional Nasdaq-supportive and adverse scenarios. Unchanged expectations retained only after review found no verified superseding information; no release-specific consensus invented."
+    },
+    {
+      "id": "2027-01-14-CLAIMS",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://oui.doleta.gov/unemploy/claims_arch.asp",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://www.bls.gov/news.release/archives/empsit_12042026.htm",
+        "https://uk.marketscreener.com/news/us-stocks-end-flat-yields-fall-after-fed-hikes-nvidia-up-after-hours-ce7850dbdd81f32c"
+      ],
+      "decision": "Freshly reviewed the current or explicitly dated official/issuer/market baseline and uncertainty separately from conditional Nasdaq-supportive and adverse scenarios. Unchanged expectations retained only after review found no verified superseding information; no release-specific consensus invented."
+    },
+    {
+      "id": "2027-01-14-PPI",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.bls.gov/schedule/2027/01_sched_list.htm",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://www.bls.gov/news.release/archives/empsit_12042026.htm",
+        "https://uk.marketscreener.com/news/us-stocks-end-flat-yields-fall-after-fed-hikes-nvidia-up-after-hours-ce7850dbdd81f32c"
+      ],
+      "decision": "Freshly reviewed the current or explicitly dated official/issuer/market baseline and uncertainty separately from conditional Nasdaq-supportive and adverse scenarios. Unchanged expectations retained only after review found no verified superseding information; no release-specific consensus invented."
+    },
+    {
+      "id": "2027-01-15-IND PROD",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.federalreserve.gov/releases/g17/",
+        "https://www.reuters.com/business/wall-st-futures-fall-investors-await-huangs-senate-hearing-2026-12-03/",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://uk.marketscreener.com/news/us-stocks-end-flat-yields-fall-after-fed-hikes-nvidia-up-after-hours-ce7850dbdd81f32c"
+      ],
+      "decision": "Freshly reviewed the current or explicitly dated official/issuer/market baseline and uncertainty separately from conditional Nasdaq-supportive and adverse scenarios. Unchanged expectations retained only after review found no verified superseding information; no release-specific consensus invented."
+    },
+    {
+      "id": "2027-01-15-OPEX",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.optionseducation.org/referencelibrary/expiration-calendar",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://www.nasdaq.com/newsroom/nasdaq-explains-what-is-23-5-trading",
+        "https://uk.marketscreener.com/news/us-stocks-end-flat-yields-fall-after-fed-hikes-nvidia-up-after-hours-ce7850dbdd81f32c"
+      ],
+      "decision": "Freshly reviewed the current or explicitly dated official/issuer/market baseline and uncertainty separately from conditional Nasdaq-supportive and adverse scenarios. Unchanged expectations retained only after review found no verified superseding information; no release-specific consensus invented."
+    },
+    {
+      "id": "2027-01-15-Retail",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.census.gov/retail/release_schedule.html",
+        "https://www.census.gov/retail/marts/www/marts_current.pdf",
+        "https://www.bls.gov/news.release/archives/empsit_12042026.htm",
+        "https://uk.marketscreener.com/news/us-stocks-end-flat-yields-fall-after-fed-hikes-nvidia-up-after-hours-ce7850dbdd81f32c"
+      ],
+      "decision": "Freshly reviewed the current or explicitly dated official/issuer/market baseline and uncertainty separately from conditional Nasdaq-supportive and adverse scenarios. Unchanged expectations retained only after review found no verified superseding information; no release-specific consensus invented."
+    },
+    {
+      "id": "2027-01-20-UST 20Y",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://home.treasury.gov/system/files/221/Tentative-Auction-Schedule.pdf",
+        "https://home.treasury.gov/news/press-releases/sb0678/",
+        "https://au.investing.com/news/economy-news/asian-shares-rise-on-tech-rally-bitcoin-extends-fall-on-encryption-fear-4812243",
+        "https://uk.marketscreener.com/news/us-stocks-end-flat-yields-fall-after-fed-hikes-nvidia-up-after-hours-ce7850dbdd81f32c"
+      ],
+      "decision": "Freshly reviewed the current or explicitly dated official/issuer/market baseline and uncertainty separately from conditional Nasdaq-supportive and adverse scenarios. Unchanged expectations retained only after review found no verified superseding information; no release-specific consensus invented."
+    },
+    {
+      "id": "2027-01-21-CLAIMS",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://oui.doleta.gov/unemploy/claims_arch.asp",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://www.bls.gov/news.release/archives/empsit_12042026.htm",
+        "https://uk.marketscreener.com/news/us-stocks-end-flat-yields-fall-after-fed-hikes-nvidia-up-after-hours-ce7850dbdd81f32c"
+      ],
+      "decision": "Freshly reviewed the current or explicitly dated official/issuer/market baseline and uncertainty separately from conditional Nasdaq-supportive and adverse scenarios. Unchanged expectations retained only after review found no verified superseding information; no release-specific consensus invented."
+    },
+    {
+      "id": "2027-01-25-301 HEARING",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-makes-determinations-and-proposes-actions-14-section-301-investigations-relating-structural",
+        "https://www.reuters.com/business/wall-st-futures-fall-investors-await-huangs-senate-hearing-2026-12-03/",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://uk.marketscreener.com/news/us-stocks-end-flat-yields-fall-after-fed-hikes-nvidia-up-after-hours-ce7850dbdd81f32c"
+      ],
+      "decision": "Freshly reviewed the current or explicitly dated official/issuer/market baseline and uncertainty separately from conditional Nasdaq-supportive and adverse scenarios. Unchanged expectations retained only after review found no verified superseding information; no release-specific consensus invented."
+    },
+    {
+      "id": "2027-01-26-FOMC 1",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+        "https://www.bls.gov/news.release/archives/empsit_12042026.htm",
+        "https://uk.marketscreener.com/news/us-stocks-end-flat-yields-fall-after-fed-hikes-nvidia-up-after-hours-ce7850dbdd81f32c",
+        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+      ],
+      "decision": "Freshly reviewed the current or explicitly dated official/issuer/market baseline and uncertainty separately from conditional Nasdaq-supportive and adverse scenarios. Unchanged expectations retained only after review found no verified superseding information; no release-specific consensus invented."
+    },
+    {
+      "id": "2026-11-27-CHINA DUAL USE",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.mofcom.gov.cn/zcfb/dwmygl/art/2026/art_1bb17d2be5de433283d33f213f0824ef.html",
+        "https://www.reuters.com/business/wall-st-futures-fall-investors-await-huangs-senate-hearing-2026-12-03/",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://uk.marketscreener.com/news/us-stocks-end-flat-yields-fall-after-fed-hikes-nvidia-up-after-hours-ce7850dbdd81f32c"
+      ],
+      "decision": "Freshly reviewed the current or explicitly dated official/issuer/market baseline and uncertainty separately from conditional Nasdaq-supportive and adverse scenarios. Unchanged expectations retained only after review found no verified superseding information; no release-specific consensus invented."
+    },
+    {
+      "id": "2027-01-27-FED",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+        "https://uk.marketscreener.com/news/us-stocks-end-flat-yields-fall-after-fed-hikes-nvidia-up-after-hours-ce7850dbdd81f32c",
+        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+        "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm"
+      ],
+      "decision": "Freshly reviewed the current or explicitly dated official/issuer/market baseline and uncertainty separately from conditional Nasdaq-supportive and adverse scenarios. Unchanged expectations retained only after review found no verified superseding information; no release-specific consensus invented."
+    },
+    {
+      "id": "2027-01-28-CLAIMS",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://oui.doleta.gov/unemploy/claims_arch.asp",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://www.bls.gov/news.release/archives/empsit_12042026.htm",
+        "https://uk.marketscreener.com/news/us-stocks-end-flat-yields-fall-after-fed-hikes-nvidia-up-after-hours-ce7850dbdd81f32c"
+      ],
+      "decision": "Freshly reviewed the current or explicitly dated official/issuer/market baseline and uncertainty separately from conditional Nasdaq-supportive and adverse scenarios. Unchanged expectations retained only after review found no verified superseding information; no release-specific consensus invented."
+    },
+    {
+      "id": "2027-01-28-GDP",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.bea.gov/news/schedule/next-year",
+        "https://www.reuters.com/business/wall-st-futures-fall-investors-await-huangs-senate-hearing-2026-12-03/",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://uk.marketscreener.com/news/us-stocks-end-flat-yields-fall-after-fed-hikes-nvidia-up-after-hours-ce7850dbdd81f32c"
+      ],
+      "decision": "Freshly reviewed the current or explicitly dated official/issuer/market baseline and uncertainty separately from conditional Nasdaq-supportive and adverse scenarios. Unchanged expectations retained only after review found no verified superseding information; no release-specific consensus invented."
+    },
+    {
+      "id": "2027-01-28-PCE",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.bea.gov/news/schedule/next-year",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://www.bls.gov/news.release/archives/empsit_12042026.htm",
+        "https://uk.marketscreener.com/news/us-stocks-end-flat-yields-fall-after-fed-hikes-nvidia-up-after-hours-ce7850dbdd81f32c"
+      ],
+      "decision": "Freshly reviewed the current or explicitly dated official/issuer/market baseline and uncertainty separately from conditional Nasdaq-supportive and adverse scenarios. Unchanged expectations retained only after review found no verified superseding information; no release-specific consensus invented."
+    },
+    {
+      "id": "2027-01-28-UST 7Y",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://home.treasury.gov/system/files/221/Tentative-Auction-Schedule.pdf",
+        "https://home.treasury.gov/news/press-releases/sb0678/",
+        "https://au.investing.com/news/economy-news/asian-shares-rise-on-tech-rally-bitcoin-extends-fall-on-encryption-fear-4812243",
+        "https://uk.marketscreener.com/news/us-stocks-end-flat-yields-fall-after-fed-hikes-nvidia-up-after-hours-ce7850dbdd81f32c"
+      ],
+      "decision": "Freshly reviewed the current or explicitly dated official/issuer/market baseline and uncertainty separately from conditional Nasdaq-supportive and adverse scenarios. Unchanged expectations retained only after review found no verified superseding information; no release-specific consensus invented."
+    },
+    {
+      "id": "2027-01-29-ECI",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.bls.gov/schedule/news_release/eci.htm",
+        "https://www.bls.gov/news.release/eci.nr0.htm",
+        "https://www.bls.gov/news.release/archives/empsit_12042026.htm",
+        "https://uk.marketscreener.com/news/us-stocks-end-flat-yields-fall-after-fed-hikes-nvidia-up-after-hours-ce7850dbdd81f32c"
+      ],
+      "decision": "Freshly reviewed the current or explicitly dated official/issuer/market baseline and uncertainty separately from conditional Nasdaq-supportive and adverse scenarios. Unchanged expectations retained only after review found no verified superseding information; no release-specific consensus invented."
+    },
+    {
+      "id": "2027-02-01-ISM MFG",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/pmi/november/",
+        "https://uk.marketscreener.com/news/us-stocks-end-flat-yields-fall-after-fed-hikes-nvidia-up-after-hours-ce7850dbdd81f32c"
+      ],
+      "decision": "Freshly reviewed the current or explicitly dated official/issuer/market baseline and uncertainty separately from conditional Nasdaq-supportive and adverse scenarios. Unchanged expectations retained only after review found no verified superseding information; no release-specific consensus invented."
+    },
+    {
+      "id": "2027-02-02-JOLTS",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.bls.gov/schedule/2027/02_sched_list.htm",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://www.bls.gov/news.release/archives/empsit_12042026.htm",
+        "https://uk.marketscreener.com/news/us-stocks-end-flat-yields-fall-after-fed-hikes-nvidia-up-after-hours-ce7850dbdd81f32c"
+      ],
+      "decision": "Freshly reviewed the current or explicitly dated official/issuer/market baseline and uncertainty separately from conditional Nasdaq-supportive and adverse scenarios. Unchanged expectations retained only after review found no verified superseding information; no release-specific consensus invented."
+    },
+    {
+      "id": "2027-02-03-ADP",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://adpemploymentreport.com/Default.aspx",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://www.bls.gov/news.release/archives/empsit_12042026.htm",
+        "https://uk.marketscreener.com/news/us-stocks-end-flat-yields-fall-after-fed-hikes-nvidia-up-after-hours-ce7850dbdd81f32c"
+      ],
+      "decision": "Freshly reviewed the current or explicitly dated official/issuer/market baseline and uncertainty separately from conditional Nasdaq-supportive and adverse scenarios. Unchanged expectations retained only after review found no verified superseding information; no release-specific consensus invented."
+    },
+    {
+      "id": "2027-02-03-ISM SERVICES",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/",
+        "https://www.reuters.com/business/wall-st-futures-fall-investors-await-huangs-senate-hearing-2026-12-03/",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://uk.marketscreener.com/news/us-stocks-end-flat-yields-fall-after-fed-hikes-nvidia-up-after-hours-ce7850dbdd81f32c"
+      ],
+      "decision": "Freshly reviewed the current or explicitly dated official/issuer/market baseline and uncertainty separately from conditional Nasdaq-supportive and adverse scenarios. Unchanged expectations retained only after review found no verified superseding information; no release-specific consensus invented."
+    },
+    {
+      "id": "2027-02-03-TREASURY REFUNDING",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://home.treasury.gov/news/press-releases/sb0678/",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://au.investing.com/news/economy-news/asian-shares-rise-on-tech-rally-bitcoin-extends-fall-on-encryption-fear-4812243",
+        "https://uk.marketscreener.com/news/us-stocks-end-flat-yields-fall-after-fed-hikes-nvidia-up-after-hours-ce7850dbdd81f32c"
+      ],
+      "decision": "Freshly reviewed the current or explicitly dated official/issuer/market baseline and uncertainty separately from conditional Nasdaq-supportive and adverse scenarios. Unchanged expectations retained only after review found no verified superseding information; no release-specific consensus invented."
+    },
+    {
+      "id": "2027-02-04-CLAIMS",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://oui.doleta.gov/unemploy/claims_arch.asp",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://www.bls.gov/news.release/archives/empsit_12042026.htm",
+        "https://uk.marketscreener.com/news/us-stocks-end-flat-yields-fall-after-fed-hikes-nvidia-up-after-hours-ce7850dbdd81f32c"
+      ],
+      "decision": "Freshly reviewed the current or explicitly dated official/issuer/market baseline and uncertainty separately from conditional Nasdaq-supportive and adverse scenarios. Unchanged expectations retained only after review found no verified superseding information; no release-specific consensus invented."
+    },
+    {
+      "id": "2027-02-04-PRODUCTIVITY",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.bls.gov/schedule/2027/02_sched_list.htm",
+        "https://www.reuters.com/business/wall-st-futures-fall-investors-await-huangs-senate-hearing-2026-12-03/",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://uk.marketscreener.com/news/us-stocks-end-flat-yields-fall-after-fed-hikes-nvidia-up-after-hours-ce7850dbdd81f32c"
+      ],
+      "decision": "Freshly reviewed the current or explicitly dated official/issuer/market baseline and uncertainty separately from conditional Nasdaq-supportive and adverse scenarios. Unchanged expectations retained only after review found no verified superseding information; no release-specific consensus invented."
+    },
+    {
+      "id": "2027-02-05-JOBS",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.bls.gov/schedule/2027/02_sched_list.htm",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://www.bls.gov/news.release/archives/empsit_12042026.htm",
+        "https://uk.marketscreener.com/news/us-stocks-end-flat-yields-fall-after-fed-hikes-nvidia-up-after-hours-ce7850dbdd81f32c"
+      ],
+      "decision": "Freshly reviewed the current or explicitly dated official/issuer/market baseline and uncertainty separately from conditional Nasdaq-supportive and adverse scenarios. Unchanged expectations retained only after review found no verified superseding information; no release-specific consensus invented."
+    },
+    {
+      "id": "2027-02-11-CPI",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.bls.gov/schedule/2027/02_sched_list.htm",
+        "https://www.bls.gov/news.release/archives/empsit_12042026.htm",
+        "https://uk.marketscreener.com/news/us-stocks-end-flat-yields-fall-after-fed-hikes-nvidia-up-after-hours-ce7850dbdd81f32c",
+        "https://kalshi.com/economics/cpi-predictions"
+      ],
+      "decision": "Freshly reviewed the current or explicitly dated official/issuer/market baseline and uncertainty separately from conditional Nasdaq-supportive and adverse scenarios. Unchanged expectations retained only after review found no verified superseding information; no release-specific consensus invented."
+    },
+    {
+      "id": "2027-02-12-PPI",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.bls.gov/schedule/2027/02_sched_list.htm",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://www.bls.gov/news.release/archives/empsit_12042026.htm",
+        "https://uk.marketscreener.com/news/us-stocks-end-flat-yields-fall-after-fed-hikes-nvidia-up-after-hours-ce7850dbdd81f32c"
+      ],
+      "decision": "Freshly reviewed the current or explicitly dated official/issuer/market baseline and uncertainty separately from conditional Nasdaq-supportive and adverse scenarios. Unchanged expectations retained only after review found no verified superseding information; no release-specific consensus invented."
+    },
+    {
+      "id": "2027-02-17-BIS REMOTE AUTH",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive"
+      ],
+      "evidence": [
+        "https://media.bis.gov/media/documents/faq-12.1.2026.pdf",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://www.channelnewsasia.com/business/asia-shares-edge-down-wary-eye-nvidia-6608511",
+        "https://uk.marketscreener.com/news/us-stocks-end-flat-yields-fall-after-fed-hikes-nvidia-up-after-hours-ce7850dbdd81f32c"
+      ],
+      "decision": "Freshly reviewed the current or explicitly dated official/issuer/market baseline and uncertainty separately from conditional Nasdaq-supportive and adverse scenarios. Unchanged expectations retained only after review found no verified superseding information; no release-specific consensus invented."
+    },
+    {
+      "id": "2027-02-25-GDP",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.bea.gov/news/schedule/next-year",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://www.bea.gov/news/2026/gdp-second-estimate-and-corporate-profits-3rd-quarter-2026",
+        "https://uk.marketscreener.com/news/us-stocks-end-flat-yields-fall-after-fed-hikes-nvidia-up-after-hours-ce7850dbdd81f32c"
+      ],
+      "decision": "Freshly reviewed the current or explicitly dated official/issuer/market baseline and uncertainty separately from conditional Nasdaq-supportive and adverse scenarios. Unchanged expectations retained only after review found no verified superseding information; no release-specific consensus invented."
+    },
+    {
+      "id": "2027-02-25-PCE",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.bea.gov/news/schedule/next-year",
+        "https://www.bea.gov/news/2026/personal-income-and-outlays-october-2026",
+        "https://www.bls.gov/news.release/archives/empsit_12042026.htm",
+        "https://uk.marketscreener.com/news/us-stocks-end-flat-yields-fall-after-fed-hikes-nvidia-up-after-hours-ce7850dbdd81f32c"
+      ],
+      "decision": "Freshly reviewed the current or explicitly dated official/issuer/market baseline and uncertainty separately from conditional Nasdaq-supportive and adverse scenarios. Unchanged expectations retained only after review found no verified superseding information; no release-specific consensus invented."
+    },
+    {
+      "id": "2027-03-01-ISM MFG",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/pmi/november/",
+        "https://uk.marketscreener.com/news/us-stocks-end-flat-yields-fall-after-fed-hikes-nvidia-up-after-hours-ce7850dbdd81f32c"
+      ],
+      "decision": "Freshly reviewed the current or explicitly dated official/issuer/market baseline and uncertainty separately from conditional Nasdaq-supportive and adverse scenarios. Unchanged expectations retained only after review found no verified superseding information; no release-specific consensus invented."
+    },
+    {
+      "id": "2027-03-03-ISM SERVICES",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/",
+        "https://www.reuters.com/business/wall-st-futures-fall-investors-await-huangs-senate-hearing-2026-12-03/",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://uk.marketscreener.com/news/us-stocks-end-flat-yields-fall-after-fed-hikes-nvidia-up-after-hours-ce7850dbdd81f32c"
+      ],
+      "decision": "Freshly reviewed the current or explicitly dated official/issuer/market baseline and uncertainty separately from conditional Nasdaq-supportive and adverse scenarios. Unchanged expectations retained only after review found no verified superseding information; no release-specific consensus invented."
+    },
+    {
+      "id": "2027-03-04-PRODUCTIVITY",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.bls.gov/schedule/2027/03_sched_list.htm",
+        "https://www.reuters.com/business/wall-st-futures-fall-investors-await-huangs-senate-hearing-2026-12-03/",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://uk.marketscreener.com/news/us-stocks-end-flat-yields-fall-after-fed-hikes-nvidia-up-after-hours-ce7850dbdd81f32c"
+      ],
+      "decision": "Freshly reviewed the current or explicitly dated official/issuer/market baseline and uncertainty separately from conditional Nasdaq-supportive and adverse scenarios. Unchanged expectations retained only after review found no verified superseding information; no release-specific consensus invented."
+    },
+    {
+      "id": "2027-03-05-JOBS",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.bls.gov/schedule/2027/03_sched_list.htm",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+        "https://www.bls.gov/news.release/archives/empsit_12042026.htm",
+        "https://uk.marketscreener.com/news/us-stocks-end-flat-yields-fall-after-fed-hikes-nvidia-up-after-hours-ce7850dbdd81f32c"
+      ],
+      "decision": "Freshly reviewed the current or explicitly dated official/issuer/market baseline and uncertainty separately from conditional Nasdaq-supportive and adverse scenarios. Unchanged expectations retained only after review found no verified superseding information; no release-specific consensus invented."
+    },
+    {
+      "id": "2027-03-09-JOLTS",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.bls.gov/schedule/2027/03_sched_list.htm",
+        "https://uk.marketscreener.com/news/us-stocks-end-flat-yields-fall-after-fed-hikes-nvidia-up-after-hours-ce7850dbdd81f32c",
+        "https://www.bls.gov/news.release/jolts.nr0.htm"
+      ],
+      "decision": "Freshly reviewed the current or explicitly dated official/issuer/market baseline and uncertainty separately from conditional Nasdaq-supportive and adverse scenarios. Unchanged expectations retained only after review found no verified superseding information; no release-specific consensus invented."
+    },
+    {
+      "id": "2027-03-10-CPI",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.bls.gov/schedule/2027/03_sched_list.htm",
+        "https://uk.marketscreener.com/news/us-stocks-end-flat-yields-fall-after-fed-hikes-nvidia-up-after-hours-ce7850dbdd81f32c",
+        "https://kalshi.com/economics/cpi-predictions"
+      ],
+      "decision": "Freshly reviewed the current or explicitly dated official/issuer/market baseline and uncertainty separately from conditional Nasdaq-supportive and adverse scenarios. Unchanged expectations retained only after review found no verified superseding information; no release-specific consensus invented."
+    }
+  ],
+  "sources": {
+    "fed": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+    "sep": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm",
+    "nvda": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+    "avgo": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm",
+    "prod": "https://www.bls.gov/news.release/prod2.nr0.htm",
+    "march": "https://www.bls.gov/schedule/2027/03_sched_list.htm",
+    "cpi": "https://kalshi.com/economics/cpi-predictions",
+    "markets": "https://uk.marketscreener.com/news/us-stocks-end-flat-yields-fall-after-fed-hikes-nvidia-up-after-hours-ce7850dbdd81f32c",
+    "pmi": "https://www.spglobal.com/content/dam/spglobal/mi/en/documents/news-insights/research/2026/12/6334661_6334658_0.1.pdf#page=4",
+    "oil": "https://home.treasury.gov/news/press-releases/sb0706/"
+  },
+  "independentScan": [
+    "Federal Reserve decision, implementation note and SEP; official baseline replaces pre-decision futures snapshot",
+    "SEC issuer reports and committee notices; filing completion distinct from control remediation and oversight",
+    "BLS/BEA/Census/DOL/ISM, exchange and Treasury schedules and baselines",
+    "White House December 9 signed bills and Treasury December 8 oil-network sanctions: no newly confirmed future Nasdaq-critical date identified",
+    "Reuters current tariff talks, geopolitical developments and technology-policy proposals; no invented adoption deadlines"
+  ],
+  "withheld": [
+    {
+      "item": "MATCH Act / DiversifyEU / EU sanctions proposals",
+      "reason": "No confirmed adoption date or enacted new restriction verified."
+    },
+    {
+      "item": "Lutnick final public format and start time",
+      "reason": "Official requests and earlier arrangements differ; no new definitive agenda verified."
+    },
+    {
+      "item": "January Fed probability",
+      "reason": "December decision/SEP supersede the old snapshot; no fresh reliable percentage verified."
+    },
+    {
+      "item": "Future NVIDIA/Broadcom earnings date",
+      "reason": "Completed releases do not establish the next reporting date."
+    }
+  ],
+  "noCancellationFromAbsence": true,
+  "tavilyUsed": false,
+  "paidOpenAiApiUsed": false
+}
