@@ -1,0 +1,1600 @@
+{
+  "asOf": "2026-12-12",
+  "checkedAt": "2026-12-12T04:32:55.786Z",
+  "collector": {
+    "checkedAt": "2026-10-10T10:11:31.811Z",
+    "sourceHealth": "Historical MarketWatch 401 and BLS/PMI 403; stale ok flags are not current verification",
+    "proposals": [],
+    "announcements": "Only October 9 SCF announcement",
+    "nextFlashPmi": "Obsolete October 23 entry: official false/requiresReview true; superseded by independent official evidence"
+  },
+  "nextFlashPmi": {
+    "id": "2026-12-16-FLASH PMI",
+    "date": "2026-12-16",
+    "timeET": "09:45",
+    "present": true,
+    "officialDateVerified": true,
+    "requiresReview": false,
+    "evidence": "https://www.spglobal.com/content/dam/spglobal/mi/en/documents/news-insights/research/2026/12/6334661_6334658_0.1.pdf#page=4",
+    "verification": "Official December bulletin re-retrieved; prior official release-calendar visual confirms 09:45 ET. Current direct date endpoints remain unavailable; no cancellation inferred."
+  },
+  "added": [
+    {
+      "id": "2026-12-12-FEDERAL FUNDING",
+      "date": "2026-12-12",
+      "source": "https://www.reuters.com/world/us-senate-passes-stopgap-bill-avert-weekend-government-shutdown-2026-12-12/",
+      "verification": {
+        "asOf": "2026-12-12",
+        "dateConfirmed": true,
+        "timeConfirmed": true,
+        "officialDateVerified": false,
+        "standard": "Strong confirmation from Reuters and AP; passage and intended signature separated from verified enactment."
+      }
+    },
+    {
+      "id": "2026-12-15-BIS QUANTUM CHIP CONTROLS",
+      "date": "2026-12-15",
+      "source": "https://public-inspection.federalregister.gov/2026-25447.pdf",
+      "verification": {
+        "asOf": "2026-12-12",
+        "dateConfirmed": true,
+        "timeConfirmed": false,
+        "officialDateVerified": true,
+        "standard": "Official public-inspection cover fixes scheduled publication December 15. Effective, 30-day shipment-savings and 60-day comment dates remain tied to actual publication; final dated text must be checked."
+      }
+    },
+    {
+      "id": "2027-02-09-CYBER FUNDING REVIEW",
+      "date": "2027-02-09",
+      "source": "https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/",
+      "verification": {
+        "asOf": "2026-12-12",
+        "dateConfirmed": true,
+        "timeConfirmed": false,
+        "officialDateVerified": true,
+        "standard": "Calculated calendar date from explicit 60-day deadline in section 3(c), anchored to December 11; internal review, not a scheduled public announcement."
+      }
+    },
+    {
+      "id": "2027-03-11-CYBER ZERO TRUST PLAN",
+      "date": "2027-03-11",
+      "source": "https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/",
+      "verification": {
+        "asOf": "2026-12-12",
+        "dateConfirmed": true,
+        "timeConfirmed": false,
+        "officialDateVerified": true,
+        "standard": "Calculated calendar date from explicit 90-day deadline in section 3(d); distinguished from separate 30/60-day tasks and any later appropriations."
+      }
+    },
+    {
+      "id": "2027-03-12-PPI",
+      "date": "2027-03-12",
+      "source": "https://www.bls.gov/schedule/2027/03_sched_list.htm",
+      "verification": {
+        "asOf": "2026-12-12",
+        "dateConfirmed": true,
+        "timeConfirmed": true,
+        "officialDateVerified": true,
+        "standard": "Official BLS March schedule explicitly confirms February PPI on March 12 at 08:30 ET; Istanbul conversion reflects U.S. daylight saving time."
+      }
+    }
+  ],
+  "comparison": {
+    "mainBlobBefore": "cdb3c9ccc3336ec498cdbda2bdba142e59ad9fc4",
+    "siteVersionBefore": 95,
+    "libraryVersionBefore": 85,
+    "libraryExportBytesMatched": true
+  },
+  "interpretationReview": [
+    {
+      "id": "2026-12-12-FEDERAL FUNDING",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.reuters.com/world/us-senate-passes-stopgap-bill-avert-weekend-government-shutdown-2026-12-12/",
+        "https://www.reuters.com/world/us-senate-passes-stopgap-bill-avert-weekend-government-shutdown-2026-12-12/",
+        "https://apnews.com/article/shutdown-senate-house-spending-trump-government-f9c60caef79b0dda325e992fea08aa74",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/"
+      ],
+      "decision": "Re-evaluated official/issuer baselines, reliable current market pricing and uncertainty separately from supportive and adverse Nasdaq scenarios. Incorporated lower oil/yields, continuing AI funding stress and newly confirmed policy implementation. Retained unchanged event-specific text only after fresh review found no verified superseding information."
+    },
+    {
+      "id": "2026-12-14-G20",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://home.treasury.gov/news/press-releases/sb0398",
+        "https://www.reuters.com/world/china/trump-says-us-will-extend-trade-truce-with-china-2026-12-10/",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/",
+        "https://public-inspection.federalregister.gov/2026-25447.pdf"
+      ],
+      "decision": "Re-evaluated official/issuer baselines, reliable current market pricing and uncertainty separately from supportive and adverse Nasdaq scenarios. Incorporated lower oil/yields, continuing AI funding stress and newly confirmed policy implementation. Retained unchanged event-specific text only after fresh review found no verified superseding information."
+    },
+    {
+      "id": "2026-12-14-NVDA SENATE RESPONSE",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://www.finance.senate.gov/wp-content/uploads/2026/12/12.02.2026-Wyden-and-Warren-Letter-to-Nvidia-on-Accounting-Tax-Reporting-Practices.pdf",
+        "https://intelligence.house.gov/2026/12/10/chairman-crawford-statement-on-jensen-huang-testimony-before-house-intel-committee/",
+        "https://www.reuters.com/business/us-lawmakers-grill-nvidia-ceo-classified-intelligence-briefing-2026-12-10/",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/"
+      ],
+      "decision": "Re-evaluated official/issuer baselines, reliable current market pricing and uncertainty separately from supportive and adverse Nasdaq scenarios. Incorporated lower oil/yields, continuing AI funding stress and newly confirmed policy implementation. Retained unchanged event-specific text only after fresh review found no verified superseding information."
+    },
+    {
+      "id": "2026-12-14-ORCL Earnings",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://investor.oracle.com/faq/default.aspx?LanguageId=1",
+        "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-10/",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/"
+      ],
+      "decision": "Re-evaluated official/issuer baselines, reliable current market pricing and uncertainty separately from supportive and adverse Nasdaq scenarios. Incorporated lower oil/yields, continuing AI funding stress and newly confirmed policy implementation. Retained unchanged event-specific text only after fresh review found no verified superseding information."
+    },
+    {
+      "id": "2026-12-15-BIS QUANTUM CHIP CONTROLS",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://public-inspection.federalregister.gov/2026-25447.pdf",
+        "https://public-inspection.federalregister.gov/2026-25447.pdf",
+        "https://www.reuters.com/technology/us-impose-export-licensing-requirement-some-quantum-semiconductor-technology-2026-12-11/",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/"
+      ],
+      "decision": "Re-evaluated official/issuer baselines, reliable current market pricing and uncertainty separately from supportive and adverse Nasdaq scenarios. Incorporated lower oil/yields, continuing AI funding stress and newly confirmed policy implementation. Retained unchanged event-specific text only after fresh review found no verified superseding information."
+    },
+    {
+      "id": "2026-12-15-PPI",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.bls.gov/schedule/2026/12_sched_list.htm",
+        "https://uk.marketscreener.com/news/us-stocks-end-flat-yields-fall-after-fed-hikes-nvidia-up-after-hours-ce7850dbdd81f32c",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-10/",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/"
+      ],
+      "decision": "Re-evaluated official/issuer baselines, reliable current market pricing and uncertainty separately from supportive and adverse Nasdaq scenarios. Incorporated lower oil/yields, continuing AI funding stress and newly confirmed policy implementation. Retained unchanged event-specific text only after fresh review found no verified superseding information."
+    },
+    {
+      "id": "2026-12-16-FLASH PMI",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://www.pmi.spglobal.com/Public/Home/PDF/UK_Rel_Dates#page=3",
+        "https://uk.marketscreener.com/news/us-stocks-end-flat-yields-fall-after-fed-hikes-nvidia-up-after-hours-ce7850dbdd81f32c",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-10/",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/"
+      ],
+      "decision": "Re-evaluated official/issuer baselines, reliable current market pricing and uncertainty separately from supportive and adverse Nasdaq scenarios. Incorporated lower oil/yields, continuing AI funding stress and newly confirmed policy implementation. Retained unchanged event-specific text only after fresh review found no verified superseding information."
+    },
+    {
+      "id": "2026-12-16-IND PROD",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://www.federalreserve.gov/newsevents/2026-december.htm",
+        "https://uk.marketscreener.com/news/us-stocks-end-flat-yields-fall-after-fed-hikes-nvidia-up-after-hours-ce7850dbdd81f32c",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-10/",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/"
+      ],
+      "decision": "Re-evaluated official/issuer baselines, reliable current market pricing and uncertainty separately from supportive and adverse Nasdaq scenarios. Incorporated lower oil/yields, continuing AI funding stress and newly confirmed policy implementation. Retained unchanged event-specific text only after fresh review found no verified superseding information."
+    },
+    {
+      "id": "2026-12-16-ISM FORECAST",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar",
+        "https://uk.marketscreener.com/news/us-stocks-end-flat-yields-fall-after-fed-hikes-nvidia-up-after-hours-ce7850dbdd81f32c",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-10/",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/"
+      ],
+      "decision": "Re-evaluated official/issuer baselines, reliable current market pricing and uncertainty separately from supportive and adverse Nasdaq scenarios. Incorporated lower oil/yields, continuing AI funding stress and newly confirmed policy implementation. Retained unchanged event-specific text only after fresh review found no verified superseding information."
+    },
+    {
+      "id": "2026-12-16-Retail",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://www.census.gov/retail/release_schedule.html",
+        "https://uk.marketscreener.com/news/us-stocks-end-flat-yields-fall-after-fed-hikes-nvidia-up-after-hours-ce7850dbdd81f32c",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-10/",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/"
+      ],
+      "decision": "Re-evaluated official/issuer baselines, reliable current market pricing and uncertainty separately from supportive and adverse Nasdaq scenarios. Incorporated lower oil/yields, continuing AI funding stress and newly confirmed policy implementation. Retained unchanged event-specific text only after fresh review found no verified superseding information."
+    },
+    {
+      "id": "2026-12-17-BOE",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
+        "https://www.reuters.com/world/boe-hold-rates-400-december-17-says-narrow-majority-economists-2026-12-10/",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-10/",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/"
+      ],
+      "decision": "Re-evaluated official/issuer baselines, reliable current market pricing and uncertainty separately from supportive and adverse Nasdaq scenarios. Incorporated lower oil/yields, continuing AI funding stress and newly confirmed policy implementation. Retained unchanged event-specific text only after fresh review found no verified superseding information."
+    },
+    {
+      "id": "2026-12-17-CLAIMS",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "negative"
+      ],
+      "evidence": [
+        "https://oui.doleta.gov/unemploy/claims_arch.asp",
+        "https://www.dol.gov/ui/data.pdf",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/",
+        "https://apnews.com/article/trump-cybersecurity-presidential-memorandum-ai-29551f3dce15430cab197919bfaa04f6"
+      ],
+      "decision": "Re-evaluated official/issuer baselines, reliable current market pricing and uncertainty separately from supportive and adverse Nasdaq scenarios. Incorporated lower oil/yields, continuing AI funding stress and newly confirmed policy implementation. Retained unchanged event-specific text only after fresh review found no verified superseding information."
+    },
+    {
+      "id": "2026-12-17-ECB",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html",
+        "https://www.investing.com/news/economy-news/ecb-to-hike-rates-on-december-17-and-again-next-quarter-economists-say-reuters-poll-5076229",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-10/",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/"
+      ],
+      "decision": "Re-evaluated official/issuer baselines, reliable current market pricing and uncertainty separately from supportive and adverse Nasdaq scenarios. Incorporated lower oil/yields, continuing AI funding stress and newly confirmed policy implementation. Retained unchanged event-specific text only after fresh review found no verified superseding information."
+    },
+    {
+      "id": "2026-12-17-LUTNICK SENATE",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.banking.senate.gov/hearings/oversight-of-u-s-export-controls/",
+        "https://intelligence.house.gov/2026/12/10/chairman-crawford-statement-on-jensen-huang-testimony-before-house-intel-committee/",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/",
+        "https://public-inspection.federalregister.gov/2026-25447.pdf"
+      ],
+      "decision": "Re-evaluated official/issuer baselines, reliable current market pricing and uncertainty separately from supportive and adverse Nasdaq scenarios. Incorporated lower oil/yields, continuing AI funding stress and newly confirmed policy implementation. Retained unchanged event-specific text only after fresh review found no verified superseding information."
+    },
+    {
+      "id": "2026-12-17-MU Earnings",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://investors.micron.com/news/press-release/2026/Micron-Technology-to-Report-Fiscal-First-Quarter-Results-on-December-17-2026/default.aspx",
+        "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-10/",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/"
+      ],
+      "decision": "Re-evaluated official/issuer baselines, reliable current market pricing and uncertainty separately from supportive and adverse Nasdaq scenarios. Incorporated lower oil/yields, continuing AI funding stress and newly confirmed policy implementation. Retained unchanged event-specific text only after fresh review found no verified superseding information."
+    },
+    {
+      "id": "2026-12-18-BOJ",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://www.boj.or.jp/en/about/calendar/",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-10/",
+        "https://www.investing.com/news/economy-news/boj-to-raise-rates-in-december-and-twice-more-to-reach-2-next-year-reuters-poll-5077661",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/"
+      ],
+      "decision": "Re-evaluated official/issuer baselines, reliable current market pricing and uncertainty separately from supportive and adverse Nasdaq scenarios. Incorporated lower oil/yields, continuing AI funding stress and newly confirmed policy implementation. Retained unchanged event-specific text only after fresh review found no verified superseding information."
+    },
+    {
+      "id": "2026-12-18-MICH FIN",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://data.sca.isr.umich.edu/fetchdoc.php?docid=79628",
+        "https://uk.marketscreener.com/news/us-stocks-end-flat-yields-fall-after-fed-hikes-nvidia-up-after-hours-ce7850dbdd81f32c",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-10/",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/"
+      ],
+      "decision": "Re-evaluated official/issuer baselines, reliable current market pricing and uncertainty separately from supportive and adverse Nasdaq scenarios. Incorporated lower oil/yields, continuing AI funding stress and newly confirmed policy implementation. Retained unchanged event-specific text only after fresh review found no verified superseding information."
+    },
+    {
+      "id": "2026-12-18-OPEX",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://infomemo.theocc.com/infomemos?number=57897",
+        "https://uk.marketscreener.com/news/us-stocks-end-flat-yields-fall-after-fed-hikes-nvidia-up-after-hours-ce7850dbdd81f32c",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-10/",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/"
+      ],
+      "decision": "Re-evaluated official/issuer baselines, reliable current market pricing and uncertainty separately from supportive and adverse Nasdaq scenarios. Incorporated lower oil/yields, continuing AI funding stress and newly confirmed policy implementation. Retained unchanged event-specific text only after fresh review found no verified superseding information."
+    },
+    {
+      "id": "2026-12-21-BIS SHIPMENT SAVINGS",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://media.bis.gov/media/documents/faq-12.1.2026.pdf",
+        "https://uk.marketscreener.com/news/us-stocks-end-flat-yields-fall-after-fed-hikes-nvidia-up-after-hours-ce7850dbdd81f32c",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-10/",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/"
+      ],
+      "decision": "Re-evaluated official/issuer baselines, reliable current market pricing and uncertainty separately from supportive and adverse Nasdaq scenarios. Incorporated lower oil/yields, continuing AI funding stress and newly confirmed policy implementation. Retained unchanged event-specific text only after fresh review found no verified superseding information."
+    },
+    {
+      "id": "2026-12-23-DURABLE GOODS",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://www.census.gov/manufacturing/m3/adv/pdf/durgd.pdf?ts=20261027",
+        "https://uk.marketscreener.com/news/us-stocks-end-flat-yields-fall-after-fed-hikes-nvidia-up-after-hours-ce7850dbdd81f32c",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-10/",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/"
+      ],
+      "decision": "Re-evaluated official/issuer baselines, reliable current market pricing and uncertainty separately from supportive and adverse Nasdaq scenarios. Incorporated lower oil/yields, continuing AI funding stress and newly confirmed policy implementation. Retained unchanged event-specific text only after fresh review found no verified superseding information."
+    },
+    {
+      "id": "2026-12-23-GDP",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://www.bea.gov/news/schedule",
+        "https://uk.marketscreener.com/news/us-stocks-end-flat-yields-fall-after-fed-hikes-nvidia-up-after-hours-ce7850dbdd81f32c",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-10/",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/"
+      ],
+      "decision": "Re-evaluated official/issuer baselines, reliable current market pricing and uncertainty separately from supportive and adverse Nasdaq scenarios. Incorporated lower oil/yields, continuing AI funding stress and newly confirmed policy implementation. Retained unchanged event-specific text only after fresh review found no verified superseding information."
+    },
+    {
+      "id": "2026-12-23-PCE",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.bea.gov/news/schedule",
+        "https://kalshi.com/economics/cpi-predictions",
+        "https://www.bls.gov/news.release/cpi.nr0.htm",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/"
+      ],
+      "decision": "Re-evaluated official/issuer baselines, reliable current market pricing and uncertainty separately from supportive and adverse Nasdaq scenarios. Incorporated lower oil/yields, continuing AI funding stress and newly confirmed policy implementation. Retained unchanged event-specific text only after fresh review found no verified superseding information."
+    },
+    {
+      "id": "2026-12-23-UST 20Y",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://home.treasury.gov/system/files/221/TentativeAuctionScheduleQ32026.pdf",
+        "https://uk.marketscreener.com/news/us-stocks-end-flat-yields-fall-after-fed-hikes-nvidia-up-after-hours-ce7850dbdd81f32c",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-10/",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/"
+      ],
+      "decision": "Re-evaluated official/issuer baselines, reliable current market pricing and uncertainty separately from supportive and adverse Nasdaq scenarios. Incorporated lower oil/yields, continuing AI funding stress and newly confirmed policy implementation. Retained unchanged event-specific text only after fresh review found no verified superseding information."
+    },
+    {
+      "id": "2026-12-24-CLAIMS",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "expects"
+      ],
+      "evidence": [
+        "https://oui.doleta.gov/unemploy/claims_arch.asp",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/",
+        "https://oui.doleta.gov/unemploy/archive.asp",
+        "https://www.whitehouse.gov/presidential-actions/2026/12/providing-for-the-closing-of-executive-departments-and-agencies-of-the-federal-government-on-december-24-2026/"
+      ],
+      "decision": "Re-evaluated official/issuer baselines, reliable current market pricing and uncertainty separately from supportive and adverse Nasdaq scenarios. Incorporated lower oil/yields, continuing AI funding stress and newly confirmed policy implementation. Retained unchanged event-specific text only after fresh review found no verified superseding information."
+    },
+    {
+      "id": "2026-12-24-EARLY CLOSE",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.nasdaq.com/market-activity/stock-market-holiday-schedule",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-10/",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/",
+        "https://www.whitehouse.gov/presidential-actions/2026/12/providing-for-the-closing-of-executive-departments-and-agencies-of-the-federal-government-on-december-24-2026/"
+      ],
+      "decision": "Re-evaluated official/issuer baselines, reliable current market pricing and uncertainty separately from supportive and adverse Nasdaq scenarios. Incorporated lower oil/yields, continuing AI funding stress and newly confirmed policy implementation. Retained unchanged event-specific text only after fresh review found no verified superseding information."
+    },
+    {
+      "id": "2026-12-25-CHRISTMAS CLOSE",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.nasdaq.com/market-activity/stock-market-holiday-schedule",
+        "https://uk.marketscreener.com/news/us-stocks-end-flat-yields-fall-after-fed-hikes-nvidia-up-after-hours-ce7850dbdd81f32c",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-10/",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/"
+      ],
+      "decision": "Re-evaluated official/issuer baselines, reliable current market pricing and uncertainty separately from supportive and adverse Nasdaq scenarios. Incorporated lower oil/yields, continuing AI funding stress and newly confirmed policy implementation. Retained unchanged event-specific text only after fresh review found no verified superseding information."
+    },
+    {
+      "id": "2026-12-27-China Green Probe",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://cacs.mofcom.gov.cn/cacscms/article/jkdc?articleId=189382&type=11",
+        "https://uk.marketscreener.com/news/us-stocks-end-flat-yields-fall-after-fed-hikes-nvidia-up-after-hours-ce7850dbdd81f32c",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-10/",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/"
+      ],
+      "decision": "Re-evaluated official/issuer baselines, reliable current market pricing and uncertainty separately from supportive and adverse Nasdaq scenarios. Incorporated lower oil/yields, continuing AI funding stress and newly confirmed policy implementation. Retained unchanged event-specific text only after fresh review found no verified superseding information."
+    },
+    {
+      "id": "2026-12-27-China Supply Probe",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://trb.mofcom.gov.cn/mybldc/art/2026/art_a9e8355f3cf148eca2a0e32c0e3af70a.html",
+        "https://uk.marketscreener.com/news/us-stocks-end-flat-yields-fall-after-fed-hikes-nvidia-up-after-hours-ce7850dbdd81f32c",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-10/",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/"
+      ],
+      "decision": "Re-evaluated official/issuer baselines, reliable current market pricing and uncertainty separately from supportive and adverse Nasdaq scenarios. Incorporated lower oil/yields, continuing AI funding stress and newly confirmed policy implementation. Retained unchanged event-specific text only after fresh review found no verified superseding information."
+    },
+    {
+      "id": "2026-12-29-UST 7Y",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://home.treasury.gov/system/files/221/TentativeAuctionScheduleQ32026.pdf",
+        "https://uk.marketscreener.com/news/us-stocks-end-flat-yields-fall-after-fed-hikes-nvidia-up-after-hours-ce7850dbdd81f32c",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-10/",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/"
+      ],
+      "decision": "Re-evaluated official/issuer baselines, reliable current market pricing and uncertainty separately from supportive and adverse Nasdaq scenarios. Incorporated lower oil/yields, continuing AI funding stress and newly confirmed policy implementation. Retained unchanged event-specific text only after fresh review found no verified superseding information."
+    },
+    {
+      "id": "2026-12-30-FOMC MINUTES",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://www.federalreserve.gov/newsevents/2026-december.htm",
+        "https://uk.marketscreener.com/news/us-stocks-end-flat-yields-fall-after-fed-hikes-nvidia-up-after-hours-ce7850dbdd81f32c",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-10/",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/"
+      ],
+      "decision": "Re-evaluated official/issuer baselines, reliable current market pricing and uncertainty separately from supportive and adverse Nasdaq scenarios. Incorporated lower oil/yields, continuing AI funding stress and newly confirmed policy implementation. Retained unchanged event-specific text only after fresh review found no verified superseding information."
+    },
+    {
+      "id": "2026-12-31-CLAIMS",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://oui.doleta.gov/unemploy/claims_arch.asp",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-10/",
+        "https://www.dol.gov/ui/data.pdf",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/"
+      ],
+      "decision": "Re-evaluated official/issuer baselines, reliable current market pricing and uncertainty separately from supportive and adverse Nasdaq scenarios. Incorporated lower oil/yields, continuing AI funding stress and newly confirmed policy implementation. Retained unchanged event-specific text only after fresh review found no verified superseding information."
+    },
+    {
+      "id": "2027-01-01-CANADA AUTO TARIFF",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://www.reuters.com/business/autos-transportation/trump-says-he-will-raise-tariffs-all-cars-trucks-50-amid-canada-trade-spat-2026-08-24/",
+        "https://uk.marketscreener.com/news/us-stocks-end-flat-yields-fall-after-fed-hikes-nvidia-up-after-hours-ce7850dbdd81f32c",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-10/",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/"
+      ],
+      "decision": "Re-evaluated official/issuer baselines, reliable current market pricing and uncertainty separately from supportive and adverse Nasdaq scenarios. Incorporated lower oil/yields, continuing AI funding stress and newly confirmed policy implementation. Retained unchanged event-specific text only after fresh review found no verified superseding information."
+    },
+    {
+      "id": "2027-01-04-ISM MFG",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/pmi/november/",
+        "https://uk.marketscreener.com/news/us-stocks-end-flat-yields-fall-after-fed-hikes-nvidia-up-after-hours-ce7850dbdd81f32c",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-10/",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/"
+      ],
+      "decision": "Re-evaluated official/issuer baselines, reliable current market pricing and uncertainty separately from supportive and adverse Nasdaq scenarios. Incorporated lower oil/yields, continuing AI funding stress and newly confirmed policy implementation. Retained unchanged event-specific text only after fresh review found no verified superseding information."
+    },
+    {
+      "id": "2027-01-05-301 COMMENTS",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://www.ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-makes-determinations-and-proposes-actions-14-section-301-investigations-relating-structural",
+        "https://uk.marketscreener.com/news/us-stocks-end-flat-yields-fall-after-fed-hikes-nvidia-up-after-hours-ce7850dbdd81f32c",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-10/",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/"
+      ],
+      "decision": "Re-evaluated official/issuer baselines, reliable current market pricing and uncertainty separately from supportive and adverse Nasdaq scenarios. Incorporated lower oil/yields, continuing AI funding stress and newly confirmed policy implementation. Retained unchanged event-specific text only after fresh review found no verified superseding information."
+    },
+    {
+      "id": "2027-01-05-JOLTS",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://www.bls.gov/schedule/2027/01_sched_list.htm",
+        "https://uk.marketscreener.com/news/us-stocks-end-flat-yields-fall-after-fed-hikes-nvidia-up-after-hours-ce7850dbdd81f32c",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-10/",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/"
+      ],
+      "decision": "Re-evaluated official/issuer baselines, reliable current market pricing and uncertainty separately from supportive and adverse Nasdaq scenarios. Incorporated lower oil/yields, continuing AI funding stress and newly confirmed policy implementation. Retained unchanged event-specific text only after fresh review found no verified superseding information."
+    },
+    {
+      "id": "2027-01-06-ADP",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://adpemploymentreport.com/Default.aspx",
+        "https://uk.marketscreener.com/news/us-stocks-end-flat-yields-fall-after-fed-hikes-nvidia-up-after-hours-ce7850dbdd81f32c",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-10/",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/"
+      ],
+      "decision": "Re-evaluated official/issuer baselines, reliable current market pricing and uncertainty separately from supportive and adverse Nasdaq scenarios. Incorporated lower oil/yields, continuing AI funding stress and newly confirmed policy implementation. Retained unchanged event-specific text only after fresh review found no verified superseding information."
+    },
+    {
+      "id": "2027-01-06-ISM SERVICES",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/services/november/",
+        "https://uk.marketscreener.com/news/us-stocks-end-flat-yields-fall-after-fed-hikes-nvidia-up-after-hours-ce7850dbdd81f32c",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-10/",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/"
+      ],
+      "decision": "Re-evaluated official/issuer baselines, reliable current market pricing and uncertainty separately from supportive and adverse Nasdaq scenarios. Incorporated lower oil/yields, continuing AI funding stress and newly confirmed policy implementation. Retained unchanged event-specific text only after fresh review found no verified superseding information."
+    },
+    {
+      "id": "2027-01-07-CLAIMS",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://oui.doleta.gov/unemploy/claims_arch.asp",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-10/",
+        "https://www.dol.gov/ui/data.pdf",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/"
+      ],
+      "decision": "Re-evaluated official/issuer baselines, reliable current market pricing and uncertainty separately from supportive and adverse Nasdaq scenarios. Incorporated lower oil/yields, continuing AI funding stress and newly confirmed policy implementation. Retained unchanged event-specific text only after fresh review found no verified superseding information."
+    },
+    {
+      "id": "2027-01-08-JOBS",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://www.bls.gov/schedule/2027/01_sched_list.htm",
+        "https://uk.marketscreener.com/news/us-stocks-end-flat-yields-fall-after-fed-hikes-nvidia-up-after-hours-ce7850dbdd81f32c",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-10/",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/"
+      ],
+      "decision": "Re-evaluated official/issuer baselines, reliable current market pricing and uncertainty separately from supportive and adverse Nasdaq scenarios. Incorporated lower oil/yields, continuing AI funding stress and newly confirmed policy implementation. Retained unchanged event-specific text only after fresh review found no verified superseding information."
+    },
+    {
+      "id": "2027-01-09-301 EXCLUSIONS EXPIRY",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://ustr.gov/sites/default/files/files/Issue_Areas/Enforcement/Section%20301/USTR%20FRN%20Extending%20Section%20301%20China%20FTT%20Exclusions%20to%20Jan%202027.pdf",
+        "https://uk.marketscreener.com/news/us-stocks-end-flat-yields-fall-after-fed-hikes-nvidia-up-after-hours-ce7850dbdd81f32c",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-10/",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/"
+      ],
+      "decision": "Re-evaluated official/issuer baselines, reliable current market pricing and uncertainty separately from supportive and adverse Nasdaq scenarios. Incorporated lower oil/yields, continuing AI funding stress and newly confirmed policy implementation. Retained unchanged event-specific text only after fresh review found no verified superseding information."
+    },
+    {
+      "id": "2026-11-10-BIS AFFILIATES",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://www.federalregister.gov/d/2026-22793",
+        "https://uk.marketscreener.com/news/us-stocks-end-flat-yields-fall-after-fed-hikes-nvidia-up-after-hours-ce7850dbdd81f32c",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-10/",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/"
+      ],
+      "decision": "Re-evaluated official/issuer baselines, reliable current market pricing and uncertainty separately from supportive and adverse Nasdaq scenarios. Incorporated lower oil/yields, continuing AI funding stress and newly confirmed policy implementation. Retained unchanged event-specific text only after fresh review found no verified superseding information."
+    },
+    {
+      "id": "2027-01-10-US-CHINA-TRUCE",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://english.www.gov.cn/news/202609/28/content_WS6aba53c5c6d00ca5f9a0d803.html",
+        "https://www.reuters.com/world/china/trump-says-us-will-extend-trade-truce-with-china-2026-12-10/",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/",
+        "https://public-inspection.federalregister.gov/2026-25447.pdf"
+      ],
+      "decision": "Re-evaluated official/issuer baselines, reliable current market pricing and uncertainty separately from supportive and adverse Nasdaq scenarios. Incorporated lower oil/yields, continuing AI funding stress and newly confirmed policy implementation. Retained unchanged event-specific text only after fresh review found no verified superseding information."
+    },
+    {
+      "id": "2027-01-12-UST 10Y",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://home.treasury.gov/system/files/221/Tentative-Auction-Schedule.pdf",
+        "https://uk.marketscreener.com/news/us-stocks-end-flat-yields-fall-after-fed-hikes-nvidia-up-after-hours-ce7850dbdd81f32c",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-10/",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/"
+      ],
+      "decision": "Re-evaluated official/issuer baselines, reliable current market pricing and uncertainty separately from supportive and adverse Nasdaq scenarios. Incorporated lower oil/yields, continuing AI funding stress and newly confirmed policy implementation. Retained unchanged event-specific text only after fresh review found no verified superseding information."
+    },
+    {
+      "id": "2027-01-13-CPI",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.bls.gov/schedule/news_release/cpi.htm",
+        "https://uk.marketscreener.com/news/us-stocks-end-flat-yields-fall-after-fed-hikes-nvidia-up-after-hours-ce7850dbdd81f32c",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-10/",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/"
+      ],
+      "decision": "Re-evaluated official/issuer baselines, reliable current market pricing and uncertainty separately from supportive and adverse Nasdaq scenarios. Incorporated lower oil/yields, continuing AI funding stress and newly confirmed policy implementation. Retained unchanged event-specific text only after fresh review found no verified superseding information."
+    },
+    {
+      "id": "2027-01-13-UST 30Y",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://home.treasury.gov/system/files/221/Tentative-Auction-Schedule.pdf",
+        "https://uk.marketscreener.com/news/us-stocks-end-flat-yields-fall-after-fed-hikes-nvidia-up-after-hours-ce7850dbdd81f32c",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-10/",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/"
+      ],
+      "decision": "Re-evaluated official/issuer baselines, reliable current market pricing and uncertainty separately from supportive and adverse Nasdaq scenarios. Incorporated lower oil/yields, continuing AI funding stress and newly confirmed policy implementation. Retained unchanged event-specific text only after fresh review found no verified superseding information."
+    },
+    {
+      "id": "2027-01-14-CLAIMS",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://oui.doleta.gov/unemploy/claims_arch.asp",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-10/",
+        "https://www.dol.gov/ui/data.pdf",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/"
+      ],
+      "decision": "Re-evaluated official/issuer baselines, reliable current market pricing and uncertainty separately from supportive and adverse Nasdaq scenarios. Incorporated lower oil/yields, continuing AI funding stress and newly confirmed policy implementation. Retained unchanged event-specific text only after fresh review found no verified superseding information."
+    },
+    {
+      "id": "2027-01-14-PPI",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.bls.gov/schedule/2027/01_sched_list.htm",
+        "https://uk.marketscreener.com/news/us-stocks-end-flat-yields-fall-after-fed-hikes-nvidia-up-after-hours-ce7850dbdd81f32c",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-10/",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/"
+      ],
+      "decision": "Re-evaluated official/issuer baselines, reliable current market pricing and uncertainty separately from supportive and adverse Nasdaq scenarios. Incorporated lower oil/yields, continuing AI funding stress and newly confirmed policy implementation. Retained unchanged event-specific text only after fresh review found no verified superseding information."
+    },
+    {
+      "id": "2027-01-15-IND PROD",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://www.federalreserve.gov/releases/g17/",
+        "https://uk.marketscreener.com/news/us-stocks-end-flat-yields-fall-after-fed-hikes-nvidia-up-after-hours-ce7850dbdd81f32c",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-10/",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/"
+      ],
+      "decision": "Re-evaluated official/issuer baselines, reliable current market pricing and uncertainty separately from supportive and adverse Nasdaq scenarios. Incorporated lower oil/yields, continuing AI funding stress and newly confirmed policy implementation. Retained unchanged event-specific text only after fresh review found no verified superseding information."
+    },
+    {
+      "id": "2027-01-15-OPEX",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.optionseducation.org/referencelibrary/expiration-calendar",
+        "https://uk.marketscreener.com/news/us-stocks-end-flat-yields-fall-after-fed-hikes-nvidia-up-after-hours-ce7850dbdd81f32c",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-10/",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/"
+      ],
+      "decision": "Re-evaluated official/issuer baselines, reliable current market pricing and uncertainty separately from supportive and adverse Nasdaq scenarios. Incorporated lower oil/yields, continuing AI funding stress and newly confirmed policy implementation. Retained unchanged event-specific text only after fresh review found no verified superseding information."
+    },
+    {
+      "id": "2027-01-15-Retail",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://www.census.gov/retail/release_schedule.html",
+        "https://uk.marketscreener.com/news/us-stocks-end-flat-yields-fall-after-fed-hikes-nvidia-up-after-hours-ce7850dbdd81f32c",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-10/",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/"
+      ],
+      "decision": "Re-evaluated official/issuer baselines, reliable current market pricing and uncertainty separately from supportive and adverse Nasdaq scenarios. Incorporated lower oil/yields, continuing AI funding stress and newly confirmed policy implementation. Retained unchanged event-specific text only after fresh review found no verified superseding information."
+    },
+    {
+      "id": "2027-01-20-UST 20Y",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://home.treasury.gov/system/files/221/Tentative-Auction-Schedule.pdf",
+        "https://uk.marketscreener.com/news/us-stocks-end-flat-yields-fall-after-fed-hikes-nvidia-up-after-hours-ce7850dbdd81f32c",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-10/",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/"
+      ],
+      "decision": "Re-evaluated official/issuer baselines, reliable current market pricing and uncertainty separately from supportive and adverse Nasdaq scenarios. Incorporated lower oil/yields, continuing AI funding stress and newly confirmed policy implementation. Retained unchanged event-specific text only after fresh review found no verified superseding information."
+    },
+    {
+      "id": "2027-01-21-CLAIMS",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://oui.doleta.gov/unemploy/claims_arch.asp",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-10/",
+        "https://www.dol.gov/ui/data.pdf",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/"
+      ],
+      "decision": "Re-evaluated official/issuer baselines, reliable current market pricing and uncertainty separately from supportive and adverse Nasdaq scenarios. Incorporated lower oil/yields, continuing AI funding stress and newly confirmed policy implementation. Retained unchanged event-specific text only after fresh review found no verified superseding information."
+    },
+    {
+      "id": "2027-01-25-301 HEARING",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://www.ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-makes-determinations-and-proposes-actions-14-section-301-investigations-relating-structural",
+        "https://uk.marketscreener.com/news/us-stocks-end-flat-yields-fall-after-fed-hikes-nvidia-up-after-hours-ce7850dbdd81f32c",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-10/",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/"
+      ],
+      "decision": "Re-evaluated official/issuer baselines, reliable current market pricing and uncertainty separately from supportive and adverse Nasdaq scenarios. Incorporated lower oil/yields, continuing AI funding stress and newly confirmed policy implementation. Retained unchanged event-specific text only after fresh review found no verified superseding information."
+    },
+    {
+      "id": "2027-01-26-FOMC 1",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-10/",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/"
+      ],
+      "decision": "Re-evaluated official/issuer baselines, reliable current market pricing and uncertainty separately from supportive and adverse Nasdaq scenarios. Incorporated lower oil/yields, continuing AI funding stress and newly confirmed policy implementation. Retained unchanged event-specific text only after fresh review found no verified superseding information."
+    },
+    {
+      "id": "2026-11-27-CHINA DUAL USE",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://www.mofcom.gov.cn/zcfb/dwmygl/art/2026/art_1bb17d2be5de433283d33f213f0824ef.html",
+        "https://uk.marketscreener.com/news/us-stocks-end-flat-yields-fall-after-fed-hikes-nvidia-up-after-hours-ce7850dbdd81f32c",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-10/",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/"
+      ],
+      "decision": "Re-evaluated official/issuer baselines, reliable current market pricing and uncertainty separately from supportive and adverse Nasdaq scenarios. Incorporated lower oil/yields, continuing AI funding stress and newly confirmed policy implementation. Retained unchanged event-specific text only after fresh review found no verified superseding information."
+    },
+    {
+      "id": "2027-01-27-FED",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-10/",
+        "https://www.wsj.com/livecoverage/stock-market-cpi-report-inflation-12-10-2026/card/despite-cooling-inflation-traders-see-a-quarter-point-rate-increase-next-month-Dzn3J4ByeA43CcbvmRWb",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/"
+      ],
+      "decision": "Re-evaluated official/issuer baselines, reliable current market pricing and uncertainty separately from supportive and adverse Nasdaq scenarios. Incorporated lower oil/yields, continuing AI funding stress and newly confirmed policy implementation. Retained unchanged event-specific text only after fresh review found no verified superseding information."
+    },
+    {
+      "id": "2027-01-28-CLAIMS",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://oui.doleta.gov/unemploy/claims_arch.asp",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-10/",
+        "https://www.dol.gov/ui/data.pdf",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/"
+      ],
+      "decision": "Re-evaluated official/issuer baselines, reliable current market pricing and uncertainty separately from supportive and adverse Nasdaq scenarios. Incorporated lower oil/yields, continuing AI funding stress and newly confirmed policy implementation. Retained unchanged event-specific text only after fresh review found no verified superseding information."
+    },
+    {
+      "id": "2027-01-28-GDP",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://www.bea.gov/news/schedule/next-year",
+        "https://uk.marketscreener.com/news/us-stocks-end-flat-yields-fall-after-fed-hikes-nvidia-up-after-hours-ce7850dbdd81f32c",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-10/",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/"
+      ],
+      "decision": "Re-evaluated official/issuer baselines, reliable current market pricing and uncertainty separately from supportive and adverse Nasdaq scenarios. Incorporated lower oil/yields, continuing AI funding stress and newly confirmed policy implementation. Retained unchanged event-specific text only after fresh review found no verified superseding information."
+    },
+    {
+      "id": "2027-01-28-PCE",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.bea.gov/news/schedule/next-year",
+        "https://uk.marketscreener.com/news/us-stocks-end-flat-yields-fall-after-fed-hikes-nvidia-up-after-hours-ce7850dbdd81f32c",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-10/",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/"
+      ],
+      "decision": "Re-evaluated official/issuer baselines, reliable current market pricing and uncertainty separately from supportive and adverse Nasdaq scenarios. Incorporated lower oil/yields, continuing AI funding stress and newly confirmed policy implementation. Retained unchanged event-specific text only after fresh review found no verified superseding information."
+    },
+    {
+      "id": "2027-01-28-UST 7Y",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://home.treasury.gov/system/files/221/Tentative-Auction-Schedule.pdf",
+        "https://uk.marketscreener.com/news/us-stocks-end-flat-yields-fall-after-fed-hikes-nvidia-up-after-hours-ce7850dbdd81f32c",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-10/",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/"
+      ],
+      "decision": "Re-evaluated official/issuer baselines, reliable current market pricing and uncertainty separately from supportive and adverse Nasdaq scenarios. Incorporated lower oil/yields, continuing AI funding stress and newly confirmed policy implementation. Retained unchanged event-specific text only after fresh review found no verified superseding information."
+    },
+    {
+      "id": "2027-01-29-ECI",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://www.bls.gov/schedule/news_release/eci.htm",
+        "https://uk.marketscreener.com/news/us-stocks-end-flat-yields-fall-after-fed-hikes-nvidia-up-after-hours-ce7850dbdd81f32c",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-10/",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/"
+      ],
+      "decision": "Re-evaluated official/issuer baselines, reliable current market pricing and uncertainty separately from supportive and adverse Nasdaq scenarios. Incorporated lower oil/yields, continuing AI funding stress and newly confirmed policy implementation. Retained unchanged event-specific text only after fresh review found no verified superseding information."
+    },
+    {
+      "id": "2027-02-01-ISM MFG",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/",
+        "https://uk.marketscreener.com/news/us-stocks-end-flat-yields-fall-after-fed-hikes-nvidia-up-after-hours-ce7850dbdd81f32c",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-10/",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/"
+      ],
+      "decision": "Re-evaluated official/issuer baselines, reliable current market pricing and uncertainty separately from supportive and adverse Nasdaq scenarios. Incorporated lower oil/yields, continuing AI funding stress and newly confirmed policy implementation. Retained unchanged event-specific text only after fresh review found no verified superseding information."
+    },
+    {
+      "id": "2027-02-02-JOLTS",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://www.bls.gov/schedule/2027/02_sched_list.htm",
+        "https://uk.marketscreener.com/news/us-stocks-end-flat-yields-fall-after-fed-hikes-nvidia-up-after-hours-ce7850dbdd81f32c",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-10/",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/"
+      ],
+      "decision": "Re-evaluated official/issuer baselines, reliable current market pricing and uncertainty separately from supportive and adverse Nasdaq scenarios. Incorporated lower oil/yields, continuing AI funding stress and newly confirmed policy implementation. Retained unchanged event-specific text only after fresh review found no verified superseding information."
+    },
+    {
+      "id": "2027-02-03-ADP",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://adpemploymentreport.com/Default.aspx",
+        "https://uk.marketscreener.com/news/us-stocks-end-flat-yields-fall-after-fed-hikes-nvidia-up-after-hours-ce7850dbdd81f32c",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-10/",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/"
+      ],
+      "decision": "Re-evaluated official/issuer baselines, reliable current market pricing and uncertainty separately from supportive and adverse Nasdaq scenarios. Incorporated lower oil/yields, continuing AI funding stress and newly confirmed policy implementation. Retained unchanged event-specific text only after fresh review found no verified superseding information."
+    },
+    {
+      "id": "2027-02-03-ISM SERVICES",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/",
+        "https://uk.marketscreener.com/news/us-stocks-end-flat-yields-fall-after-fed-hikes-nvidia-up-after-hours-ce7850dbdd81f32c",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-10/",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/"
+      ],
+      "decision": "Re-evaluated official/issuer baselines, reliable current market pricing and uncertainty separately from supportive and adverse Nasdaq scenarios. Incorporated lower oil/yields, continuing AI funding stress and newly confirmed policy implementation. Retained unchanged event-specific text only after fresh review found no verified superseding information."
+    },
+    {
+      "id": "2027-02-03-TREASURY REFUNDING",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://home.treasury.gov/news/press-releases/sb0678/",
+        "https://uk.marketscreener.com/news/us-stocks-end-flat-yields-fall-after-fed-hikes-nvidia-up-after-hours-ce7850dbdd81f32c",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-10/",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/"
+      ],
+      "decision": "Re-evaluated official/issuer baselines, reliable current market pricing and uncertainty separately from supportive and adverse Nasdaq scenarios. Incorporated lower oil/yields, continuing AI funding stress and newly confirmed policy implementation. Retained unchanged event-specific text only after fresh review found no verified superseding information."
+    },
+    {
+      "id": "2027-02-04-BOE",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2027/february-2027",
+        "https://www.reuters.com/world/boe-hold-rates-400-december-17-says-narrow-majority-economists-2026-12-10/",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-10/",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/"
+      ],
+      "decision": "Re-evaluated official/issuer baselines, reliable current market pricing and uncertainty separately from supportive and adverse Nasdaq scenarios. Incorporated lower oil/yields, continuing AI funding stress and newly confirmed policy implementation. Retained unchanged event-specific text only after fresh review found no verified superseding information."
+    },
+    {
+      "id": "2027-02-04-CLAIMS",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://oui.doleta.gov/unemploy/claims_arch.asp",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-10/",
+        "https://www.dol.gov/ui/data.pdf",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/"
+      ],
+      "decision": "Re-evaluated official/issuer baselines, reliable current market pricing and uncertainty separately from supportive and adverse Nasdaq scenarios. Incorporated lower oil/yields, continuing AI funding stress and newly confirmed policy implementation. Retained unchanged event-specific text only after fresh review found no verified superseding information."
+    },
+    {
+      "id": "2027-02-04-ECB",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html",
+        "https://www.investing.com/news/economy-news/ecb-to-hike-rates-on-december-17-and-again-next-quarter-economists-say-reuters-poll-5076229",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-10/",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/"
+      ],
+      "decision": "Re-evaluated official/issuer baselines, reliable current market pricing and uncertainty separately from supportive and adverse Nasdaq scenarios. Incorporated lower oil/yields, continuing AI funding stress and newly confirmed policy implementation. Retained unchanged event-specific text only after fresh review found no verified superseding information."
+    },
+    {
+      "id": "2027-02-04-PRODUCTIVITY",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://www.bls.gov/schedule/2027/02_sched_list.htm",
+        "https://uk.marketscreener.com/news/us-stocks-end-flat-yields-fall-after-fed-hikes-nvidia-up-after-hours-ce7850dbdd81f32c",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-10/",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/"
+      ],
+      "decision": "Re-evaluated official/issuer baselines, reliable current market pricing and uncertainty separately from supportive and adverse Nasdaq scenarios. Incorporated lower oil/yields, continuing AI funding stress and newly confirmed policy implementation. Retained unchanged event-specific text only after fresh review found no verified superseding information."
+    },
+    {
+      "id": "2027-02-05-JOBS",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://www.bls.gov/schedule/2027/02_sched_list.htm",
+        "https://uk.marketscreener.com/news/us-stocks-end-flat-yields-fall-after-fed-hikes-nvidia-up-after-hours-ce7850dbdd81f32c",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-10/",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/"
+      ],
+      "decision": "Re-evaluated official/issuer baselines, reliable current market pricing and uncertainty separately from supportive and adverse Nasdaq scenarios. Incorporated lower oil/yields, continuing AI funding stress and newly confirmed policy implementation. Retained unchanged event-specific text only after fresh review found no verified superseding information."
+    },
+    {
+      "id": "2027-02-09-CYBER FUNDING REVIEW",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/",
+        "https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/"
+      ],
+      "decision": "Re-evaluated official/issuer baselines, reliable current market pricing and uncertainty separately from supportive and adverse Nasdaq scenarios. Incorporated lower oil/yields, continuing AI funding stress and newly confirmed policy implementation. Retained unchanged event-specific text only after fresh review found no verified superseding information."
+    },
+    {
+      "id": "2027-02-11-CPI",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.bls.gov/schedule/2027/02_sched_list.htm",
+        "https://kalshi.com/economics/cpi-predictions",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-10/",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/"
+      ],
+      "decision": "Re-evaluated official/issuer baselines, reliable current market pricing and uncertainty separately from supportive and adverse Nasdaq scenarios. Incorporated lower oil/yields, continuing AI funding stress and newly confirmed policy implementation. Retained unchanged event-specific text only after fresh review found no verified superseding information."
+    },
+    {
+      "id": "2027-02-12-PPI",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.bls.gov/schedule/2027/02_sched_list.htm",
+        "https://uk.marketscreener.com/news/us-stocks-end-flat-yields-fall-after-fed-hikes-nvidia-up-after-hours-ce7850dbdd81f32c",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-10/",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/"
+      ],
+      "decision": "Re-evaluated official/issuer baselines, reliable current market pricing and uncertainty separately from supportive and adverse Nasdaq scenarios. Incorporated lower oil/yields, continuing AI funding stress and newly confirmed policy implementation. Retained unchanged event-specific text only after fresh review found no verified superseding information."
+    },
+    {
+      "id": "2027-02-17-BIS REMOTE AUTH",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://media.bis.gov/media/documents/faq-12.1.2026.pdf",
+        "https://uk.marketscreener.com/news/us-stocks-end-flat-yields-fall-after-fed-hikes-nvidia-up-after-hours-ce7850dbdd81f32c",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-10/",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/"
+      ],
+      "decision": "Re-evaluated official/issuer baselines, reliable current market pricing and uncertainty separately from supportive and adverse Nasdaq scenarios. Incorporated lower oil/yields, continuing AI funding stress and newly confirmed policy implementation. Retained unchanged event-specific text only after fresh review found no verified superseding information."
+    },
+    {
+      "id": "2027-02-25-GDP",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://www.bea.gov/news/schedule/next-year",
+        "https://uk.marketscreener.com/news/us-stocks-end-flat-yields-fall-after-fed-hikes-nvidia-up-after-hours-ce7850dbdd81f32c",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-10/",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/"
+      ],
+      "decision": "Re-evaluated official/issuer baselines, reliable current market pricing and uncertainty separately from supportive and adverse Nasdaq scenarios. Incorporated lower oil/yields, continuing AI funding stress and newly confirmed policy implementation. Retained unchanged event-specific text only after fresh review found no verified superseding information."
+    },
+    {
+      "id": "2027-02-25-PCE",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.bea.gov/news/schedule/next-year",
+        "https://uk.marketscreener.com/news/us-stocks-end-flat-yields-fall-after-fed-hikes-nvidia-up-after-hours-ce7850dbdd81f32c",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-10/",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/"
+      ],
+      "decision": "Re-evaluated official/issuer baselines, reliable current market pricing and uncertainty separately from supportive and adverse Nasdaq scenarios. Incorporated lower oil/yields, continuing AI funding stress and newly confirmed policy implementation. Retained unchanged event-specific text only after fresh review found no verified superseding information."
+    },
+    {
+      "id": "2027-03-01-ISM MFG",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/",
+        "https://uk.marketscreener.com/news/us-stocks-end-flat-yields-fall-after-fed-hikes-nvidia-up-after-hours-ce7850dbdd81f32c",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-10/",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/"
+      ],
+      "decision": "Re-evaluated official/issuer baselines, reliable current market pricing and uncertainty separately from supportive and adverse Nasdaq scenarios. Incorporated lower oil/yields, continuing AI funding stress and newly confirmed policy implementation. Retained unchanged event-specific text only after fresh review found no verified superseding information."
+    },
+    {
+      "id": "2027-03-03-ISM SERVICES",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/",
+        "https://uk.marketscreener.com/news/us-stocks-end-flat-yields-fall-after-fed-hikes-nvidia-up-after-hours-ce7850dbdd81f32c",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-10/",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/"
+      ],
+      "decision": "Re-evaluated official/issuer baselines, reliable current market pricing and uncertainty separately from supportive and adverse Nasdaq scenarios. Incorporated lower oil/yields, continuing AI funding stress and newly confirmed policy implementation. Retained unchanged event-specific text only after fresh review found no verified superseding information."
+    },
+    {
+      "id": "2027-03-04-PRODUCTIVITY",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://www.bls.gov/schedule/2027/03_sched_list.htm",
+        "https://uk.marketscreener.com/news/us-stocks-end-flat-yields-fall-after-fed-hikes-nvidia-up-after-hours-ce7850dbdd81f32c",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-10/",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/"
+      ],
+      "decision": "Re-evaluated official/issuer baselines, reliable current market pricing and uncertainty separately from supportive and adverse Nasdaq scenarios. Incorporated lower oil/yields, continuing AI funding stress and newly confirmed policy implementation. Retained unchanged event-specific text only after fresh review found no verified superseding information."
+    },
+    {
+      "id": "2027-03-05-JOBS",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://www.bls.gov/schedule/2027/03_sched_list.htm",
+        "https://uk.marketscreener.com/news/us-stocks-end-flat-yields-fall-after-fed-hikes-nvidia-up-after-hours-ce7850dbdd81f32c",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-10/",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/"
+      ],
+      "decision": "Re-evaluated official/issuer baselines, reliable current market pricing and uncertainty separately from supportive and adverse Nasdaq scenarios. Incorporated lower oil/yields, continuing AI funding stress and newly confirmed policy implementation. Retained unchanged event-specific text only after fresh review found no verified superseding information."
+    },
+    {
+      "id": "2027-03-09-JOLTS",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://www.bls.gov/schedule/2027/03_sched_list.htm",
+        "https://www.bls.gov/news.release/jolts.nr0.htm",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-10/",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/"
+      ],
+      "decision": "Re-evaluated official/issuer baselines, reliable current market pricing and uncertainty separately from supportive and adverse Nasdaq scenarios. Incorporated lower oil/yields, continuing AI funding stress and newly confirmed policy implementation. Retained unchanged event-specific text only after fresh review found no verified superseding information."
+    },
+    {
+      "id": "2027-03-10-CPI",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.bls.gov/schedule/2027/03_sched_list.htm",
+        "https://kalshi.com/economics/cpi-predictions",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-10/",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/"
+      ],
+      "decision": "Re-evaluated official/issuer baselines, reliable current market pricing and uncertainty separately from supportive and adverse Nasdaq scenarios. Incorporated lower oil/yields, continuing AI funding stress and newly confirmed policy implementation. Retained unchanged event-specific text only after fresh review found no verified superseding information."
+    },
+    {
+      "id": "2027-03-11-CYBER ZERO TRUST PLAN",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/",
+        "https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/"
+      ],
+      "decision": "Re-evaluated official/issuer baselines, reliable current market pricing and uncertainty separately from supportive and adverse Nasdaq scenarios. Incorporated lower oil/yields, continuing AI funding stress and newly confirmed policy implementation. Retained unchanged event-specific text only after fresh review found no verified superseding information."
+    },
+    {
+      "id": "2027-03-12-PPI",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.bls.gov/schedule/2027/03_sched_list.htm",
+        "https://www.bls.gov/schedule/2027/03_sched_list.htm",
+        "https://www.bls.gov/news.release/ppi.nr0.htm",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/"
+      ],
+      "decision": "Re-evaluated official/issuer baselines, reliable current market pricing and uncertainty separately from supportive and adverse Nasdaq scenarios. Incorporated lower oil/yields, continuing AI funding stress and newly confirmed policy implementation. Retained unchanged event-specific text only after fresh review found no verified superseding information."
+    }
+  ],
+  "sources": {
+    "quantum": "https://public-inspection.federalregister.gov/2026-25447.pdf",
+    "quantumWire": "https://www.reuters.com/technology/us-impose-export-licensing-requirement-some-quantum-semiconductor-technology-2026-12-11/",
+    "cyber": "https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/",
+    "closure": "https://www.whitehouse.gov/presidential-actions/2026/12/providing-for-the-closing-of-executive-departments-and-agencies-of-the-federal-government-on-december-24-2026/",
+    "claimsSchedule": "https://oui.doleta.gov/unemploy/archive.asp",
+    "cyberWire": "https://apnews.com/article/trump-cybersecurity-presidential-memorandum-ai-29551f3dce15430cab197919bfaa04f6",
+    "funding": "https://www.reuters.com/world/us-senate-passes-stopgap-bill-avert-weekend-government-shutdown-2026-12-12/",
+    "fundingAP": "https://apnews.com/article/shutdown-senate-house-spending-trump-government-f9c60caef79b0dda325e992fea08aa74",
+    "markets": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/",
+    "kalshi": "https://kalshi.com/economics/cpi-predictions",
+    "march": "https://www.bls.gov/schedule/2027/03_sched_list.htm",
+    "ppi": "https://www.bls.gov/news.release/ppi.nr0.htm",
+    "pmi": "https://www.spglobal.com/content/dam/spglobal/mi/en/documents/news-insights/research/2026/12/6334661_6334658_0.1.pdf#page=4"
+  },
+  "independentScan": [
+    "Official public-inspection BIS rule, including publication condition, narrow item scope and separate shipment-savings clause",
+    "Official NSPM-19 with calculated 60/90-day implementation dates and no promised public releases",
+    "Reuters/AP confirm funding bill passage and intended signature; no enactment claimed without confirmation",
+    "White House December 24 closure and DOL release exceptions; no automatic calendar rescheduling",
+    "Fresh BLS/BEA/Census/DOL/ISM, issuer guidance, Treasury and exchange schedules across displayed events",
+    "Current Reuters rates, G20, export controls and geopolitical news; no emergency future Fed event invented"
+  ],
+  "withheld": [
+    {
+      "item": "Quantum rule shipment-savings/comment calendar dates",
+      "reason": "The public-inspection text uses 30/60 days after actual publication; await final dated rule rather than assuming scheduled publication happened."
+    },
+    {
+      "item": "March 19 funding expiry",
+      "reason": "Outside the current 90-day horizon and signature not yet verified."
+    },
+    {
+      "item": "December 24 claims move",
+      "reason": "Agency closure alone does not establish a DOL release-date change; current schedule retained with timing review flag."
+    },
+    {
+      "item": "Cyber inventory internal administration tasks",
+      "reason": "Lower-priority internal milestones omitted; selected material funding and systems-plan obligations retained."
+    },
+    {
+      "item": "New tariff-truce expiry or broad AI-chip ban",
+      "reason": "No implementing successor date or blanket restriction verified."
+    }
+  ],
+  "noCancellationFromAbsence": true,
+  "tavilyUsed": false,
+  "paidOpenAiApiUsed": false
+}
