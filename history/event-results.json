@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "lastUpdated": "2026-12-12",
+  "lastUpdated": "2026-12-15",
   "datasetPurpose": "Append-only event outcomes for historical analysis and forecast calibration. Existing records should be corrected with an audit note, never silently overwritten. QQQ 15m and 1h measure price changes at exact release windows when available.",
   "analysisFields": {
     "eventKey": "Stable recurring event family used to compare like-for-like releases",
@@ -4664,6 +4664,325 @@
       "surpriseDirection": "unassessed",
       "nasdaqReactionDirection": "unverified",
       "dominantDriver": "ppi",
+      "confounders": []
+    },
+    "2026-12-14-COOK HEARING": {
+      "eventDate": "2026-12-14",
+      "eventKey": "white-house-cook-december-hearing",
+      "eventType": "Politics",
+      "importance": "Critical",
+      "timeET": "headline-driven",
+      "surpriseDirection": "unassessed",
+      "nasdaqReactionDirection": "unverified",
+      "dominantDriver": "white-house-cook-december-hearing",
+      "confounders": []
+    },
+    "2026-12-14-EU RUSSIA SANCTIONS": {
+      "eventDate": "2026-12-14",
+      "eventKey": "eu-russia-22nd-package-ministerial-approval",
+      "eventType": "Politics",
+      "importance": "High",
+      "timeET": "02:45",
+      "surpriseDirection": "unassessed",
+      "nasdaqReactionDirection": "unverified",
+      "dominantDriver": "eu-russia-22nd-package-ministerial-approval",
+      "confounders": []
+    },
+    "2026-12-14-FED RESERVE PURCHASES": {
+      "eventDate": "2026-12-14",
+      "eventKey": "nyfed-rmp-period-dec14-jan14",
+      "eventType": "Fed",
+      "importance": "High",
+      "timeET": "headline-driven",
+      "surpriseDirection": "unassessed",
+      "nasdaqReactionDirection": "unverified",
+      "dominantDriver": "nyfed-rmp-period-dec14-jan14",
+      "confounders": []
+    },
+    "2026-12-14-MUSALEM CNBC": {
+      "eventDate": "2026-12-14",
+      "eventKey": "musalem-cnbc-dec14",
+      "eventType": "Fed",
+      "importance": "High",
+      "timeET": "08:30",
+      "surpriseDirection": "unassessed",
+      "nasdaqReactionDirection": "unverified",
+      "dominantDriver": "musalem-cnbc-dec14",
+      "confounders": []
+    },
+    "2026-12-14-NDAA RULES": {
+      "eventDate": "2026-12-14",
+      "eventKey": "hr11244-december14-rule-markup",
+      "eventType": "Policy",
+      "importance": "High",
+      "timeET": "16:00",
+      "surpriseDirection": "unassessed",
+      "nasdaqReactionDirection": "unverified",
+      "dominantDriver": "hr11244-december14-rule-markup",
+      "confounders": []
+    },
+    "2026-12-14-US VIETNAM SIGNING": {
+      "eventDate": "2026-12-14",
+      "eventKey": "us-vietnam-g20-signing",
+      "eventType": "Politics",
+      "importance": "Critical",
+      "timeET": "headline-driven",
+      "surpriseDirection": "unassessed",
+      "nasdaqReactionDirection": "unverified",
+      "dominantDriver": "us-vietnam-g20-signing",
+      "confounders": []
+    },
+    "2026-12-15-BOWMAN SENATE": {
+      "eventDate": "2026-12-15",
+      "eventKey": "bowman-senate-prudential-dec15",
+      "eventType": "Fed",
+      "importance": "High",
+      "timeET": "10:00",
+      "surpriseDirection": "unassessed",
+      "nasdaqReactionDirection": "unverified",
+      "dominantDriver": "bowman-senate-prudential-dec15",
+      "confounders": []
+    },
+    "2026-12-15-NDAA FLOOR RULE": {
+      "eventDate": "2026-12-15",
+      "eventKey": "ndaa-fy27-house-floor-rule-1699",
+      "eventType": "Politics",
+      "importance": "High",
+      "timeET": "12:00",
+      "surpriseDirection": "unassessed",
+      "nasdaqReactionDirection": "unverified",
+      "dominantDriver": "ndaa-fy27-house-floor-rule-1699",
+      "confounders": []
+    },
+    "2026-12-15-TRUMP XI DINNER": {
+      "eventDate": "2026-12-15",
+      "eventKey": "trump-xi-g20-dinner",
+      "eventType": "Politics",
+      "importance": "Critical",
+      "timeET": "headline-driven",
+      "surpriseDirection": "unassessed",
+      "nasdaqReactionDirection": "unverified",
+      "dominantDriver": "trump-xi-g20-dinner",
+      "confounders": []
+    },
+    "2026-12-15-WILLIAMS GIC": {
+      "eventDate": "2026-12-15",
+      "eventKey": "williams-gic-dec15-keynote",
+      "eventType": "Fed",
+      "importance": "High",
+      "timeET": "13:15",
+      "surpriseDirection": "unassessed",
+      "nasdaqReactionDirection": "unverified",
+      "dominantDriver": "williams-gic-dec15-keynote",
+      "confounders": []
+    },
+    "2026-12-16-BATTERY 232 NOTICE": {
+      "eventDate": "2026-12-16",
+      "eventKey": "bis-2026-25552-battery-investigation-notice",
+      "eventType": "Policy",
+      "importance": "High",
+      "timeET": "headline-driven",
+      "surpriseDirection": "unassessed",
+      "nasdaqReactionDirection": "unverified",
+      "dominantDriver": "bis-2026-25552-battery-investigation-notice",
+      "confounders": []
+    },
+    "2026-12-16-BOWMAN POLICY": {
+      "eventDate": "2026-12-16",
+      "eventKey": "bowman-yale-ceo-dec16-policy",
+      "eventType": "Fed",
+      "importance": "High",
+      "timeET": "09:00",
+      "surpriseDirection": "unassessed",
+      "nasdaqReactionDirection": "unverified",
+      "dominantDriver": "bowman-yale-ceo-dec16-policy",
+      "confounders": []
+    },
+    "2026-12-21-NDX RECONSTITUTION": {
+      "eventDate": "2026-12-21",
+      "eventKey": "ndx-annual-reconstitution-2026",
+      "eventType": "Market Structure",
+      "importance": "High",
+      "timeET": "09:30",
+      "surpriseDirection": "unassessed",
+      "nasdaqReactionDirection": "unverified",
+      "dominantDriver": "ndx-annual-reconstitution-2026",
+      "confounders": []
+    },
+    "2026-12-23-UST 5Y TIPS": {
+      "eventDate": "2026-12-23",
+      "eventKey": "treasury-5y-tips",
+      "eventType": "Rates",
+      "importance": "High",
+      "timeET": "headline-driven",
+      "surpriseDirection": "unassessed",
+      "nasdaqReactionDirection": "unverified",
+      "dominantDriver": "treasury-5y-tips",
+      "confounders": []
+    },
+    "2027-01-01-NEW YEAR CLOSE": {
+      "eventDate": "2027-01-01",
+      "eventKey": "new-year-close",
+      "eventType": "Market Structure",
+      "importance": "High",
+      "timeET": "headline-driven",
+      "surpriseDirection": "unassessed",
+      "nasdaqReactionDirection": "unverified",
+      "dominantDriver": "new-year-close",
+      "confounders": []
+    },
+    "2027-01-18-MLK CLOSE": {
+      "eventDate": "2027-01-18",
+      "eventKey": "mlk-close",
+      "eventType": "Market Structure",
+      "importance": "High",
+      "timeET": "headline-driven",
+      "surpriseDirection": "unassessed",
+      "nasdaqReactionDirection": "unverified",
+      "dominantDriver": "mlk-close",
+      "confounders": []
+    },
+    "2027-01-21-UST 10Y TIPS": {
+      "eventDate": "2027-01-21",
+      "eventKey": "treasury-10y-tips",
+      "eventType": "Rates",
+      "importance": "High",
+      "timeET": "headline-driven",
+      "surpriseDirection": "unassessed",
+      "nasdaqReactionDirection": "unverified",
+      "dominantDriver": "treasury-10y-tips",
+      "confounders": []
+    },
+    "2027-02-10-UST 10Y": {
+      "eventDate": "2027-02-10",
+      "eventKey": "treasury-10y",
+      "eventType": "Rates",
+      "importance": "High",
+      "timeET": "headline-driven",
+      "surpriseDirection": "unassessed",
+      "nasdaqReactionDirection": "unverified",
+      "dominantDriver": "treasury-10y",
+      "confounders": []
+    },
+    "2027-02-11-UST 30Y": {
+      "eventDate": "2027-02-11",
+      "eventKey": "treasury-30y",
+      "eventType": "Rates",
+      "importance": "High",
+      "timeET": "headline-driven",
+      "surpriseDirection": "unassessed",
+      "nasdaqReactionDirection": "unverified",
+      "dominantDriver": "treasury-30y",
+      "confounders": []
+    },
+    "2027-02-15-PRESIDENTS CLOSE": {
+      "eventDate": "2027-02-15",
+      "eventKey": "presidents-close",
+      "eventType": "Market Structure",
+      "importance": "High",
+      "timeET": "headline-driven",
+      "surpriseDirection": "unassessed",
+      "nasdaqReactionDirection": "unverified",
+      "dominantDriver": "presidents-close",
+      "confounders": []
+    },
+    "2027-02-17-IND PROD": {
+      "eventDate": "2027-02-17",
+      "eventKey": "industrial-production",
+      "eventType": "Macro",
+      "importance": "High",
+      "timeET": "09:15",
+      "surpriseDirection": "unassessed",
+      "nasdaqReactionDirection": "unverified",
+      "dominantDriver": "industrial-production",
+      "confounders": []
+    },
+    "2027-02-17-Retail": {
+      "eventDate": "2027-02-17",
+      "eventKey": "retail-sales",
+      "eventType": "Macro",
+      "importance": "High",
+      "timeET": "08:30",
+      "surpriseDirection": "unassessed",
+      "nasdaqReactionDirection": "unverified",
+      "dominantDriver": "retail-sales",
+      "confounders": []
+    },
+    "2027-02-17-UST 20Y": {
+      "eventDate": "2027-02-17",
+      "eventKey": "treasury-20y",
+      "eventType": "Rates",
+      "importance": "High",
+      "timeET": "headline-driven",
+      "surpriseDirection": "unassessed",
+      "nasdaqReactionDirection": "unverified",
+      "dominantDriver": "treasury-20y",
+      "confounders": []
+    },
+    "2027-02-18-UST 30Y TIPS": {
+      "eventDate": "2027-02-18",
+      "eventKey": "treasury-30y-tips",
+      "eventType": "Rates",
+      "importance": "High",
+      "timeET": "headline-driven",
+      "surpriseDirection": "unassessed",
+      "nasdaqReactionDirection": "unverified",
+      "dominantDriver": "treasury-30y-tips",
+      "confounders": []
+    },
+    "2027-02-19-OPEX": {
+      "eventDate": "2027-02-19",
+      "eventKey": "monthly-options-expiration",
+      "eventType": "Market Structure",
+      "importance": "High",
+      "timeET": "headline-driven",
+      "surpriseDirection": "unassessed",
+      "nasdaqReactionDirection": "unverified",
+      "dominantDriver": "monthly-options-expiration",
+      "confounders": []
+    },
+    "2027-02-25-UST 7Y": {
+      "eventDate": "2027-02-25",
+      "eventKey": "treasury-7y",
+      "eventType": "Rates",
+      "importance": "High",
+      "timeET": "headline-driven",
+      "surpriseDirection": "unassessed",
+      "nasdaqReactionDirection": "unverified",
+      "dominantDriver": "treasury-7y",
+      "confounders": []
+    },
+    "2027-03-10-UST 10Y": {
+      "eventDate": "2027-03-10",
+      "eventKey": "treasury-10y",
+      "eventType": "Rates",
+      "importance": "High",
+      "timeET": "headline-driven",
+      "surpriseDirection": "unassessed",
+      "nasdaqReactionDirection": "unverified",
+      "dominantDriver": "treasury-10y",
+      "confounders": []
+    },
+    "2027-03-11-UST 30Y": {
+      "eventDate": "2027-03-11",
+      "eventKey": "treasury-30y",
+      "eventType": "Rates",
+      "importance": "High",
+      "timeET": "headline-driven",
+      "surpriseDirection": "unassessed",
+      "nasdaqReactionDirection": "unverified",
+      "dominantDriver": "treasury-30y",
+      "confounders": []
+    },
+    "2027-03-15-IND PROD": {
+      "eventDate": "2027-03-15",
+      "eventKey": "industrial-production",
+      "eventType": "Macro",
+      "importance": "High",
+      "timeET": "09:15",
+      "surpriseDirection": "unassessed",
+      "nasdaqReactionDirection": "unverified",
+      "dominantDriver": "industrial-production",
       "confounders": []
     }
   },
@@ -81173,7 +81492,8 @@
           "dayOpen": {
             "date": "2025-03-20",
             "value": 17586.06083346552
-          }
+          },
+          "beforeRelease": null
         },
         "sox": {
           "priorClose": {
@@ -81195,7 +81515,8 @@
           "dayOpen": {
             "date": "2025-03-20",
             "value": 4579.06435495359
-          }
+          },
+          "beforeRelease": null
         }
       },
       "missingFields": {},
@@ -83349,7 +83670,8 @@
           "dayOpen": {
             "date": "2025-06-25",
             "value": 20013.9466033208
-          }
+          },
+          "beforeRelease": null
         },
         "sox": {
           "priorClose": {
@@ -83371,7 +83693,8 @@
           "dayOpen": {
             "date": "2025-06-25",
             "value": 5461.15239762711
-          }
+          },
+          "beforeRelease": null
         }
       },
       "missingFields": {},
@@ -85525,7 +85848,8 @@
           "dayOpen": {
             "date": "2025-09-23",
             "value": 22782.71776693207
-          }
+          },
+          "beforeRelease": null
         },
         "sox": {
           "priorClose": {
@@ -85547,7 +85871,8 @@
           "dayOpen": {
             "date": "2025-09-23",
             "value": 6336.52797447176
-          }
+          },
+          "beforeRelease": null
         }
       },
       "missingFields": {},
@@ -87701,7 +88026,8 @@
           "dayOpen": {
             "date": "2025-12-17",
             "value": 23135.60942927654
-          }
+          },
+          "beforeRelease": null
         },
         "sox": {
           "priorClose": {
@@ -87723,7 +88049,8 @@
           "dayOpen": {
             "date": "2025-12-17",
             "value": 6993.09968316837
-          }
+          },
+          "beforeRelease": null
         }
       },
       "missingFields": {},
@@ -91062,16 +91389,13 @@
       "sourceUrl": null,
       "missingFields": {
         "previous": {
-          "status": "source-unavailable",
-          "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
+          "status": "awaiting-verification"
         },
         "actual": {
-          "status": "source-unavailable",
-          "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
+          "status": "awaiting-verification"
         },
         "surprise": {
-          "status": "source-unavailable",
-          "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
+          "status": "awaiting-verification"
         }
       },
       "indexLevels": {
@@ -92407,16 +92731,13 @@
       "sourceUrl": null,
       "missingFields": {
         "previous": {
-          "status": "source-unavailable",
-          "reason": "Official source HTTP 403; MarketWatch HTTP 401"
+          "status": "awaiting-verification"
         },
         "actual": {
-          "status": "source-unavailable",
-          "reason": "Official source HTTP 403; MarketWatch HTTP 401"
+          "status": "awaiting-verification"
         },
         "surprise": {
-          "status": "source-unavailable",
-          "reason": "Official source HTTP 403; MarketWatch HTTP 401"
+          "status": "awaiting-verification"
         }
       },
       "indexLevels": {
@@ -93656,15 +93977,74 @@
       "sourceUrl": null,
       "missingFields": {
         "previous": {
-          "status": "awaiting-verification"
+          "status": "source-unavailable",
+          "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
         },
         "actual": {
-          "status": "awaiting-verification"
+          "status": "source-unavailable",
+          "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
         },
         "surprise": {
-          "status": "awaiting-verification"
+          "status": "source-unavailable",
+          "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
         }
-      }
+      },
+      "indexLevels": {
+        "nasdaq": {
+          "priorClose": {
+            "date": "2026-12-11",
+            "value": 23587.96155941795
+          },
+          "beforeRelease": null,
+          "at15": null,
+          "at60": null,
+          "dayClose": {
+            "date": "2026-12-14",
+            "value": 23308.74938436262
+          },
+          "sourceUrl": "https://massive.com/docs/rest/indices/aggregates/custom-bars",
+          "releaseTimeET": "headline-driven",
+          "releaseLabel": "g20-leaders",
+          "intradayStatus": "awaiting-minute-bars"
+        },
+        "sox": {
+          "priorClose": {
+            "date": "2026-12-11",
+            "value": 9167.83758532869
+          },
+          "beforeRelease": null,
+          "at15": null,
+          "at60": null,
+          "dayClose": {
+            "date": "2026-12-14",
+            "value": 8886.08277723838
+          },
+          "sourceUrl": "https://massive.com/docs/rest/indices/aggregates/custom-bars",
+          "releaseTimeET": "headline-driven",
+          "releaseLabel": "g20-leaders",
+          "intradayStatus": "awaiting-minute-bars"
+        }
+      },
+      "capture": {
+        "nasdaq": {
+          "priorClose": "captured",
+          "dayClose": "captured",
+          "at15": "no-single-release-time",
+          "at60": "no-single-release-time",
+          "checkedAt": "2026-12-15T09:19:27.856Z"
+        },
+        "sox": {
+          "priorClose": "captured",
+          "dayClose": "captured",
+          "at15": "no-single-release-time",
+          "at60": "no-single-release-time",
+          "checkedAt": "2026-12-15T09:19:27.856Z"
+        }
+      },
+      "captureAttemptAt": "2026-12-15T09:19:27.856Z",
+      "outcomeStatus": "awaiting-verification",
+      "outcomeError": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401",
+      "outcomeRetryAt": "2026-12-15T09:49:27.856Z"
     },
     {
       "eventId": "2026-12-15-PPI",
@@ -93683,6 +94063,36 @@
         },
         "surprise": {
           "status": "awaiting-verification"
+        }
+      },
+      "indexLevels": {
+        "nasdaq": {
+          "priorClose": null,
+          "beforeRelease": null,
+          "at15": null,
+          "at60": null,
+          "dayClose": null
+        },
+        "sox": {
+          "priorClose": null,
+          "beforeRelease": null,
+          "at15": null,
+          "at60": null,
+          "dayClose": null
+        }
+      },
+      "capture": {
+        "nasdaq": {
+          "priorClose": "missing",
+          "dayClose": "pending",
+          "at15": "pending",
+          "at60": "pending"
+        },
+        "sox": {
+          "priorClose": "missing",
+          "dayClose": "pending",
+          "at15": "pending",
+          "at60": "pending"
         }
       }
     },
@@ -94120,16 +94530,13 @@
       "sourceUrl": null,
       "missingFields": {
         "previous": {
-          "status": "source-unavailable",
-          "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
+          "status": "awaiting-verification"
         },
         "actual": {
-          "status": "source-unavailable",
-          "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
+          "status": "awaiting-verification"
         },
         "surprise": {
-          "status": "source-unavailable",
-          "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
+          "status": "awaiting-verification"
         }
       },
       "indexLevels": {
@@ -111979,16 +112386,13 @@
       "sourceUrl": null,
       "missingFields": {
         "previous": {
-          "status": "source-unavailable",
-          "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
+          "status": "awaiting-verification"
         },
         "actual": {
-          "status": "source-unavailable",
-          "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
+          "status": "awaiting-verification"
         },
         "surprise": {
-          "status": "source-unavailable",
-          "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
+          "status": "awaiting-verification"
         }
       },
       "indexLevels": {
@@ -130326,16 +130730,13 @@
       "sourceUrl": null,
       "missingFields": {
         "previous": {
-          "status": "source-unavailable",
-          "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
+          "status": "awaiting-verification"
         },
         "actual": {
-          "status": "source-unavailable",
-          "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
+          "status": "awaiting-verification"
         },
         "surprise": {
-          "status": "source-unavailable",
-          "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
+          "status": "awaiting-verification"
         }
       },
       "indexLevels": {
@@ -146778,13 +147179,16 @@
       "sourceUrl": null,
       "missingFields": {
         "previous": {
-          "status": "awaiting-verification"
+          "status": "source-unavailable",
+          "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
         },
         "actual": {
-          "status": "awaiting-verification"
+          "status": "source-unavailable",
+          "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
         },
         "surprise": {
-          "status": "awaiting-verification"
+          "status": "source-unavailable",
+          "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
         }
       },
       "earningsCrossAssets": {
@@ -147761,7 +148165,63 @@
           }
         ],
         "updatedAt": "2026-12-12"
-      }
+      },
+      "indexLevels": {
+        "nasdaq": {
+          "priorClose": {
+            "date": "2026-12-11",
+            "value": 23587.96155941795
+          },
+          "beforeRelease": null,
+          "at15": null,
+          "at60": null,
+          "dayClose": {
+            "date": "2026-12-14",
+            "value": 23308.74938436262
+          },
+          "sourceUrl": "https://massive.com/docs/rest/indices/aggregates/custom-bars",
+          "releaseTimeET": "after-close",
+          "releaseLabel": "orcl-earnings",
+          "intradayStatus": "outside-index-session"
+        },
+        "sox": {
+          "priorClose": {
+            "date": "2026-12-11",
+            "value": 9167.83758532869
+          },
+          "beforeRelease": null,
+          "at15": null,
+          "at60": null,
+          "dayClose": {
+            "date": "2026-12-14",
+            "value": 8886.08277723838
+          },
+          "sourceUrl": "https://massive.com/docs/rest/indices/aggregates/custom-bars",
+          "releaseTimeET": "after-close",
+          "releaseLabel": "orcl-earnings",
+          "intradayStatus": "outside-index-session"
+        }
+      },
+      "capture": {
+        "nasdaq": {
+          "priorClose": "captured",
+          "dayClose": "captured",
+          "at15": "outside-index-session",
+          "at60": "outside-index-session",
+          "checkedAt": "2026-12-15T09:19:27.856Z"
+        },
+        "sox": {
+          "priorClose": "captured",
+          "dayClose": "captured",
+          "at15": "outside-index-session",
+          "at60": "outside-index-session",
+          "checkedAt": "2026-12-15T09:19:27.856Z"
+        }
+      },
+      "captureAttemptAt": "2026-12-15T09:19:27.856Z",
+      "outcomeStatus": "awaiting-verification",
+      "outcomeError": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401",
+      "outcomeRetryAt": "2026-12-15T09:49:27.856Z"
     },
     {
       "eventId": "2026-12-16-FLASH PMI",
@@ -150724,16 +151184,13 @@
       "sourceUrl": null,
       "missingFields": {
         "previous": {
-          "status": "source-unavailable",
-          "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
+          "status": "awaiting-verification"
         },
         "actual": {
-          "status": "source-unavailable",
-          "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
+          "status": "awaiting-verification"
         },
         "surprise": {
-          "status": "source-unavailable",
-          "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
+          "status": "awaiting-verification"
         }
       },
       "indexLevels": {
@@ -153766,16 +154223,13 @@
       "sourceUrl": null,
       "missingFields": {
         "previous": {
-          "status": "source-unavailable",
-          "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
+          "status": "awaiting-verification"
         },
         "actual": {
-          "status": "source-unavailable",
-          "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
+          "status": "awaiting-verification"
         },
         "surprise": {
-          "status": "source-unavailable",
-          "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
+          "status": "awaiting-verification"
         }
       },
       "indexLevels": {
@@ -182980,6 +183434,36 @@
         "surprise": {
           "status": "awaiting-verification"
         }
+      },
+      "indexLevels": {
+        "nasdaq": {
+          "priorClose": null,
+          "beforeRelease": null,
+          "at15": null,
+          "at60": null,
+          "dayClose": null
+        },
+        "sox": {
+          "priorClose": null,
+          "beforeRelease": null,
+          "at15": null,
+          "at60": null,
+          "dayClose": null
+        }
+      },
+      "capture": {
+        "nasdaq": {
+          "priorClose": "missing",
+          "dayClose": "missing",
+          "at15": "no-single-release-time",
+          "at60": "no-single-release-time"
+        },
+        "sox": {
+          "priorClose": "missing",
+          "dayClose": "missing",
+          "at15": "no-single-release-time",
+          "at60": "no-single-release-time"
+        }
       }
     },
     {
@@ -183212,16 +183696,13 @@
       "sourceUrl": null,
       "missingFields": {
         "previous": {
-          "status": "source-unavailable",
-          "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
+          "status": "awaiting-verification"
         },
         "actual": {
-          "status": "source-unavailable",
-          "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
+          "status": "awaiting-verification"
         },
         "surprise": {
-          "status": "source-unavailable",
-          "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
+          "status": "awaiting-verification"
         }
       },
       "indexLevels": {
@@ -183257,14 +183738,14 @@
       "capture": {
         "nasdaq": {
           "priorClose": "captured",
-          "dayClose": "pending",
+          "dayClose": "missing",
           "at15": "outside-index-session",
           "at60": "outside-index-session",
           "checkedAt": "2026-12-12T16:55:00.577Z"
         },
         "sox": {
           "priorClose": "captured",
-          "dayClose": "pending",
+          "dayClose": "missing",
           "at15": "outside-index-session",
           "at60": "outside-index-session",
           "checkedAt": "2026-12-12T16:55:00.577Z"
@@ -183285,15 +183766,68 @@
       "sourceUrl": null,
       "missingFields": {
         "previous": {
-          "status": "awaiting-verification"
+          "status": "source-unavailable",
+          "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
         },
         "actual": {
-          "status": "awaiting-verification"
+          "status": "source-unavailable",
+          "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
         },
         "surprise": {
-          "status": "awaiting-verification"
+          "status": "source-unavailable",
+          "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
         }
-      }
+      },
+      "indexLevels": {
+        "nasdaq": {
+          "priorClose": {
+            "date": "2026-12-14",
+            "value": 23308.74938436262
+          },
+          "beforeRelease": null,
+          "at15": null,
+          "at60": null,
+          "dayClose": null,
+          "sourceUrl": "https://massive.com/docs/rest/indices/aggregates/custom-bars",
+          "releaseTimeET": "headline-driven",
+          "releaseLabel": "bis-2026-25447-publication",
+          "intradayStatus": "awaiting-minute-bars"
+        },
+        "sox": {
+          "priorClose": {
+            "date": "2026-12-14",
+            "value": 8886.08277723838
+          },
+          "beforeRelease": null,
+          "at15": null,
+          "at60": null,
+          "dayClose": null,
+          "sourceUrl": "https://massive.com/docs/rest/indices/aggregates/custom-bars",
+          "releaseTimeET": "headline-driven",
+          "releaseLabel": "bis-2026-25447-publication",
+          "intradayStatus": "awaiting-minute-bars"
+        }
+      },
+      "capture": {
+        "nasdaq": {
+          "priorClose": "captured",
+          "dayClose": "pending",
+          "at15": "no-single-release-time",
+          "at60": "no-single-release-time",
+          "checkedAt": "2026-12-15T09:19:27.856Z"
+        },
+        "sox": {
+          "priorClose": "captured",
+          "dayClose": "pending",
+          "at15": "no-single-release-time",
+          "at60": "no-single-release-time",
+          "checkedAt": "2026-12-15T09:19:27.856Z"
+        }
+      },
+      "captureAttemptAt": "2026-12-15T09:19:27.856Z",
+      "outcomeStatus": "awaiting-verification",
+      "outcomeError": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401",
+      "outcomeRetryAt": "2026-12-15T09:49:27.856Z"
     },
     {
       "eventId": "2027-02-09-CYBER FUNDING REVIEW",
@@ -183339,6 +183873,909 @@
       "eventId": "2027-03-12-PPI",
       "status": "pending",
       "expected": "BLS confirms March 12 at 08:30 ET. No dependable February PPI consensus is verified; October final-demand PPI rose 0.3% m/m, but intervening releases will supersede this baseline.",
+      "previous": null,
+      "actual": null,
+      "surprise": null,
+      "sourceUrl": null,
+      "missingFields": {
+        "previous": {
+          "status": "awaiting-verification"
+        },
+        "actual": {
+          "status": "awaiting-verification"
+        },
+        "surprise": {
+          "status": "awaiting-verification"
+        }
+      }
+    },
+    {
+      "eventId": "2026-12-14-COOK HEARING",
+      "status": "pending",
+      "expected": "Reuters quotes the White House confirming the December 14 hearing will proceed despite counsel’s objections. Cook’s attendance and the outcome remain uncertain; a hearing does not establish removal or guilt.",
+      "previous": null,
+      "actual": null,
+      "surprise": null,
+      "sourceUrl": null,
+      "missingFields": {
+        "previous": {
+          "status": "awaiting-verification"
+        },
+        "actual": {
+          "status": "awaiting-verification"
+        },
+        "surprise": {
+          "status": "awaiting-verification"
+        }
+      },
+      "indexLevels": {
+        "nasdaq": {
+          "priorClose": null,
+          "beforeRelease": null,
+          "at15": null,
+          "at60": null,
+          "dayClose": null
+        },
+        "sox": {
+          "priorClose": null,
+          "beforeRelease": null,
+          "at15": null,
+          "at60": null,
+          "dayClose": null
+        }
+      },
+      "capture": {
+        "nasdaq": {
+          "priorClose": "missing",
+          "dayClose": "missing",
+          "at15": "no-single-release-time",
+          "at60": "no-single-release-time"
+        },
+        "sox": {
+          "priorClose": "missing",
+          "dayClose": "missing",
+          "at15": "no-single-release-time",
+          "at60": "no-single-release-time"
+        }
+      }
+    },
+    {
+      "eventId": "2026-12-14-EU RUSSIA SANCTIONS",
+      "status": "pending",
+      "expected": "Reuters reports December 14 political agreement on a 22nd Russia sanctions package. Formal legal adoption, publication and operative dates have not been independently confirmed; separate EU hybrid-activity designations are distinct measures.",
+      "previous": null,
+      "actual": null,
+      "surprise": null,
+      "sourceUrl": null,
+      "missingFields": {
+        "previous": {
+          "status": "awaiting-verification"
+        },
+        "actual": {
+          "status": "awaiting-verification"
+        },
+        "surprise": {
+          "status": "awaiting-verification"
+        }
+      },
+      "indexLevels": {
+        "nasdaq": {
+          "priorClose": null,
+          "beforeRelease": null,
+          "at15": null,
+          "at60": null,
+          "dayClose": null
+        },
+        "sox": {
+          "priorClose": null,
+          "beforeRelease": null,
+          "at15": null,
+          "at60": null,
+          "dayClose": null
+        }
+      },
+      "capture": {
+        "nasdaq": {
+          "priorClose": "missing",
+          "dayClose": "missing",
+          "at15": "outside-index-session",
+          "at60": "outside-index-session"
+        },
+        "sox": {
+          "priorClose": "missing",
+          "dayClose": "missing",
+          "at15": "outside-index-session",
+          "at60": "outside-index-session"
+        }
+      }
+    },
+    {
+      "eventId": "2026-12-14-FED RESERVE PURCHASES",
+      "status": "pending",
+      "expected": "New York Fed plans approximately $10 billion in reserve-management purchases plus $12.4 billion in reinvestments over December 14–January 14. These are monthly totals, not a single-day purchase or a new policy-rate decision.",
+      "previous": null,
+      "actual": null,
+      "surprise": null,
+      "sourceUrl": null,
+      "missingFields": {
+        "previous": {
+          "status": "awaiting-verification"
+        },
+        "actual": {
+          "status": "awaiting-verification"
+        },
+        "surprise": {
+          "status": "awaiting-verification"
+        }
+      },
+      "indexLevels": {
+        "nasdaq": {
+          "priorClose": null,
+          "beforeRelease": null,
+          "at15": null,
+          "at60": null,
+          "dayClose": null
+        },
+        "sox": {
+          "priorClose": null,
+          "beforeRelease": null,
+          "at15": null,
+          "at60": null,
+          "dayClose": null
+        }
+      },
+      "capture": {
+        "nasdaq": {
+          "priorClose": "missing",
+          "dayClose": "missing",
+          "at15": "no-single-release-time",
+          "at60": "no-single-release-time"
+        },
+        "sox": {
+          "priorClose": "missing",
+          "dayClose": "missing",
+          "at15": "no-single-release-time",
+          "at60": "no-single-release-time"
+        }
+      }
+    },
+    {
+      "eventId": "2026-12-14-MUSALEM CNBC",
+      "status": "pending",
+      "expected": "TD Economics and Wrightson ICAP independently list the CNBC appearance at 08:30 ET. No dependable content forecast is verified; interview remarks are not a committee decision.",
+      "previous": null,
+      "actual": null,
+      "surprise": null,
+      "sourceUrl": null,
+      "missingFields": {
+        "previous": {
+          "status": "awaiting-verification"
+        },
+        "actual": {
+          "status": "awaiting-verification"
+        },
+        "surprise": {
+          "status": "awaiting-verification"
+        }
+      },
+      "indexLevels": {
+        "nasdaq": {
+          "priorClose": null,
+          "beforeRelease": null,
+          "at15": null,
+          "at60": null,
+          "dayClose": null
+        },
+        "sox": {
+          "priorClose": null,
+          "beforeRelease": null,
+          "at15": null,
+          "at60": null,
+          "dayClose": null
+        }
+      },
+      "capture": {
+        "nasdaq": {
+          "priorClose": "missing",
+          "dayClose": "missing",
+          "at15": "outside-index-session",
+          "at60": "outside-index-session"
+        },
+        "sox": {
+          "priorClose": "missing",
+          "dayClose": "missing",
+          "at15": "outside-index-session",
+          "at60": "outside-index-session"
+        }
+      }
+    },
+    {
+      "eventId": "2026-12-14-NDAA RULES",
+      "status": "pending",
+      "expected": "The Rules Committee reports Rule II, H.Res. 1699, by 8–3 on December 14. The earlier December 10 floor rule failed. Committee reporting is separate from House rule adoption, final bill passage and enactment.",
+      "previous": null,
+      "actual": null,
+      "surprise": null,
+      "sourceUrl": null,
+      "missingFields": {
+        "previous": {
+          "status": "awaiting-verification"
+        },
+        "actual": {
+          "status": "awaiting-verification"
+        },
+        "surprise": {
+          "status": "awaiting-verification"
+        }
+      },
+      "indexLevels": {
+        "nasdaq": {
+          "priorClose": null,
+          "beforeRelease": null,
+          "at15": null,
+          "at60": null,
+          "dayClose": null
+        },
+        "sox": {
+          "priorClose": null,
+          "beforeRelease": null,
+          "at15": null,
+          "at60": null,
+          "dayClose": null
+        }
+      },
+      "capture": {
+        "nasdaq": {
+          "priorClose": "missing",
+          "dayClose": "missing",
+          "at15": "outside-index-session",
+          "at60": "outside-index-session"
+        },
+        "sox": {
+          "priorClose": "missing",
+          "dayClose": "missing",
+          "at15": "outside-index-session",
+          "at60": "outside-index-session"
+        }
+      }
+    },
+    {
+      "eventId": "2026-12-14-US VIETNAM SIGNING",
+      "status": "pending",
+      "expected": "The December 14 White House fact sheet confirms a signed joint statement announcing substantial conclusion. Vietnam’s tariff and digital-trade commitments are conditional on finalization; no implemented successor U.S. duty rate or start date is verified.",
+      "previous": null,
+      "actual": null,
+      "surprise": null,
+      "sourceUrl": null,
+      "missingFields": {
+        "previous": {
+          "status": "awaiting-verification"
+        },
+        "actual": {
+          "status": "awaiting-verification"
+        },
+        "surprise": {
+          "status": "awaiting-verification"
+        }
+      },
+      "indexLevels": {
+        "nasdaq": {
+          "priorClose": null,
+          "beforeRelease": null,
+          "at15": null,
+          "at60": null,
+          "dayClose": null
+        },
+        "sox": {
+          "priorClose": null,
+          "beforeRelease": null,
+          "at15": null,
+          "at60": null,
+          "dayClose": null
+        }
+      },
+      "capture": {
+        "nasdaq": {
+          "priorClose": "missing",
+          "dayClose": "missing",
+          "at15": "no-single-release-time",
+          "at60": "no-single-release-time"
+        },
+        "sox": {
+          "priorClose": "missing",
+          "dayClose": "missing",
+          "at15": "no-single-release-time",
+          "at60": "no-single-release-time"
+        }
+      }
+    },
+    {
+      "eventId": "2026-12-15-BOWMAN SENATE",
+      "status": "pending",
+      "expected": "The Fed’s official calendar confirms Senate Banking testimony on prudential regulators. No dependable regulatory-outcome consensus is verified; this is separate from her next-day monetary-policy speech.",
+      "previous": null,
+      "actual": null,
+      "surprise": null,
+      "sourceUrl": null,
+      "missingFields": {
+        "previous": {
+          "status": "awaiting-verification"
+        },
+        "actual": {
+          "status": "awaiting-verification"
+        },
+        "surprise": {
+          "status": "awaiting-verification"
+        }
+      },
+      "indexLevels": {
+        "nasdaq": {
+          "priorClose": null,
+          "beforeRelease": null,
+          "at15": null,
+          "at60": null,
+          "dayClose": null
+        },
+        "sox": {
+          "priorClose": null,
+          "beforeRelease": null,
+          "at15": null,
+          "at60": null,
+          "dayClose": null
+        }
+      },
+      "capture": {
+        "nasdaq": {
+          "priorClose": "missing",
+          "dayClose": "pending",
+          "at15": "pending",
+          "at60": "pending"
+        },
+        "sox": {
+          "priorClose": "missing",
+          "dayClose": "pending",
+          "at15": "pending",
+          "at60": "pending"
+        }
+      }
+    },
+    {
+      "eventId": "2026-12-15-NDAA FLOOR RULE",
+      "status": "pending",
+      "expected": "The official December 15 agenda lists H.Res. 1699 as legislation that may be considered. The Rules Committee reported it 8–3 on December 14. This is a possible procedural floor step, not confirmed passage of the NDAA or enactment of chip controls.",
+      "previous": null,
+      "actual": null,
+      "surprise": null,
+      "sourceUrl": null,
+      "missingFields": {
+        "previous": {
+          "status": "awaiting-verification"
+        },
+        "actual": {
+          "status": "awaiting-verification"
+        },
+        "surprise": {
+          "status": "awaiting-verification"
+        }
+      },
+      "indexLevels": {
+        "nasdaq": {
+          "priorClose": null,
+          "beforeRelease": null,
+          "at15": null,
+          "at60": null,
+          "dayClose": null
+        },
+        "sox": {
+          "priorClose": null,
+          "beforeRelease": null,
+          "at15": null,
+          "at60": null,
+          "dayClose": null
+        }
+      },
+      "capture": {
+        "nasdaq": {
+          "priorClose": "missing",
+          "dayClose": "pending",
+          "at15": "pending",
+          "at60": "pending"
+        },
+        "sox": {
+          "priorClose": "missing",
+          "dayClose": "pending",
+          "at15": "pending",
+          "at60": "pending"
+        }
+      }
+    },
+    {
+      "eventId": "2026-12-15-TRUMP XI DINNER",
+      "status": "pending",
+      "expected": "Tuesday-evening talks remain scheduled after contrasting G20 positions on tariffs. The White House’s stated baseline is broad discussion without formal announcements. No implemented January 10 truce extension, new duty rate or exact start time is verified.",
+      "previous": null,
+      "actual": null,
+      "surprise": null,
+      "sourceUrl": null,
+      "missingFields": {
+        "previous": {
+          "status": "source-unavailable",
+          "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
+        },
+        "actual": {
+          "status": "source-unavailable",
+          "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
+        },
+        "surprise": {
+          "status": "source-unavailable",
+          "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
+        }
+      },
+      "indexLevels": {
+        "nasdaq": {
+          "priorClose": {
+            "date": "2026-12-14",
+            "value": 23308.74938436262
+          },
+          "beforeRelease": null,
+          "at15": null,
+          "at60": null,
+          "dayClose": null,
+          "sourceUrl": "https://massive.com/docs/rest/indices/aggregates/custom-bars",
+          "releaseTimeET": "headline-driven",
+          "releaseLabel": "trump-xi-g20-dinner",
+          "intradayStatus": "awaiting-minute-bars"
+        },
+        "sox": {
+          "priorClose": {
+            "date": "2026-12-14",
+            "value": 8886.08277723838
+          },
+          "beforeRelease": null,
+          "at15": null,
+          "at60": null,
+          "dayClose": null,
+          "sourceUrl": "https://massive.com/docs/rest/indices/aggregates/custom-bars",
+          "releaseTimeET": "headline-driven",
+          "releaseLabel": "trump-xi-g20-dinner",
+          "intradayStatus": "awaiting-minute-bars"
+        }
+      },
+      "capture": {
+        "nasdaq": {
+          "priorClose": "captured",
+          "dayClose": "pending",
+          "at15": "no-single-release-time",
+          "at60": "no-single-release-time",
+          "checkedAt": "2026-12-15T09:19:27.856Z"
+        },
+        "sox": {
+          "priorClose": "captured",
+          "dayClose": "pending",
+          "at15": "no-single-release-time",
+          "at60": "no-single-release-time",
+          "checkedAt": "2026-12-15T09:19:27.856Z"
+        }
+      },
+      "captureAttemptAt": "2026-12-15T09:19:27.856Z",
+      "outcomeStatus": "awaiting-verification",
+      "outcomeError": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401",
+      "outcomeRetryAt": "2026-12-15T09:49:27.856Z"
+    },
+    {
+      "eventId": "2026-12-15-WILLIAMS GIC",
+      "status": "pending",
+      "expected": "The New York Fed schedules keynote remarks, moderated Q&A and media availability. No dependable content forecast exists; the current target range is 4.00%–4.25%.",
+      "previous": null,
+      "actual": null,
+      "surprise": null,
+      "sourceUrl": null,
+      "missingFields": {
+        "previous": {
+          "status": "awaiting-verification"
+        },
+        "actual": {
+          "status": "awaiting-verification"
+        },
+        "surprise": {
+          "status": "awaiting-verification"
+        }
+      },
+      "indexLevels": {
+        "nasdaq": {
+          "priorClose": null,
+          "beforeRelease": null,
+          "at15": null,
+          "at60": null,
+          "dayClose": null
+        },
+        "sox": {
+          "priorClose": null,
+          "beforeRelease": null,
+          "at15": null,
+          "at60": null,
+          "dayClose": null
+        }
+      },
+      "capture": {
+        "nasdaq": {
+          "priorClose": "missing",
+          "dayClose": "pending",
+          "at15": "pending",
+          "at60": "pending"
+        },
+        "sox": {
+          "priorClose": "missing",
+          "dayClose": "pending",
+          "at15": "pending",
+          "at60": "pending"
+        }
+      }
+    },
+    {
+      "eventId": "2026-12-16-BATTERY 232 NOTICE",
+      "status": "pending",
+      "expected": "The official notice schedules December 16 publication for an investigation initiated November 3. Scope includes batteries, storage and power-conversion equipment. Comments run 21 days from actual publication; no new tariff rate or effective date is established.",
+      "previous": null,
+      "actual": null,
+      "surprise": null,
+      "sourceUrl": null,
+      "missingFields": {
+        "previous": {
+          "status": "awaiting-verification"
+        },
+        "actual": {
+          "status": "awaiting-verification"
+        },
+        "surprise": {
+          "status": "awaiting-verification"
+        }
+      }
+    },
+    {
+      "eventId": "2026-12-16-BOWMAN POLICY",
+      "status": "pending",
+      "expected": "The official Fed calendar confirms a monetary-policy and supervision speech at 09:00 ET. No dependable speech-content consensus exists; retail sales arrive earlier and Flash PMI follows at 09:45.",
+      "previous": null,
+      "actual": null,
+      "surprise": null,
+      "sourceUrl": null,
+      "missingFields": {
+        "previous": {
+          "status": "awaiting-verification"
+        },
+        "actual": {
+          "status": "awaiting-verification"
+        },
+        "surprise": {
+          "status": "awaiting-verification"
+        }
+      }
+    },
+    {
+      "eventId": "2026-12-21-NDX RECONSTITUTION",
+      "status": "pending",
+      "expected": "Nasdaq’s December 11 issuer announcement confirms December 21 before-open effectiveness. Anthropic, GM, Hilton, Kimberly-Clark and Medline enter; Alnylam, CoreWeave, DexCom, Microchip and Old Dominion leave. No dependable net-flow or directional consensus is verified.",
+      "previous": null,
+      "actual": null,
+      "surprise": null,
+      "sourceUrl": null,
+      "missingFields": {
+        "previous": {
+          "status": "awaiting-verification"
+        },
+        "actual": {
+          "status": "awaiting-verification"
+        },
+        "surprise": {
+          "status": "awaiting-verification"
+        }
+      }
+    },
+    {
+      "eventId": "2026-12-23-UST 5Y TIPS",
+      "status": "pending",
+      "expected": "Treasury’s official tentative schedule lists this auction. $24 billion reopening projected in November refunding. No dependable tail or bidder-share forecast exists; assess demand against the contemporaneous when-issued yield.",
+      "previous": null,
+      "actual": null,
+      "surprise": null,
+      "sourceUrl": null,
+      "missingFields": {
+        "previous": {
+          "status": "awaiting-verification"
+        },
+        "actual": {
+          "status": "awaiting-verification"
+        },
+        "surprise": {
+          "status": "awaiting-verification"
+        }
+      }
+    },
+    {
+      "eventId": "2027-01-01-NEW YEAR CLOSE",
+      "status": "pending",
+      "expected": "Nasdaq confirms this full-day cash-equity holiday. The closure has no dependable directional implication; derivatives, overseas markets and agency release calendars have separate rules.",
+      "previous": null,
+      "actual": null,
+      "surprise": null,
+      "sourceUrl": null,
+      "missingFields": {
+        "previous": {
+          "status": "awaiting-verification"
+        },
+        "actual": {
+          "status": "awaiting-verification"
+        },
+        "surprise": {
+          "status": "awaiting-verification"
+        }
+      }
+    },
+    {
+      "eventId": "2027-01-18-MLK CLOSE",
+      "status": "pending",
+      "expected": "Nasdaq confirms this full-day cash-equity holiday. The closure has no dependable directional implication; derivatives, overseas markets and agency release calendars have separate rules.",
+      "previous": null,
+      "actual": null,
+      "surprise": null,
+      "sourceUrl": null,
+      "missingFields": {
+        "previous": {
+          "status": "awaiting-verification"
+        },
+        "actual": {
+          "status": "awaiting-verification"
+        },
+        "surprise": {
+          "status": "awaiting-verification"
+        }
+      }
+    },
+    {
+      "eventId": "2027-01-21-UST 10Y TIPS",
+      "status": "pending",
+      "expected": "Treasury’s official tentative schedule lists this auction. $21 billion new issue projected in November refunding. No dependable tail or bidder-share forecast exists; assess demand against the contemporaneous when-issued yield.",
+      "previous": null,
+      "actual": null,
+      "surprise": null,
+      "sourceUrl": null,
+      "missingFields": {
+        "previous": {
+          "status": "awaiting-verification"
+        },
+        "actual": {
+          "status": "awaiting-verification"
+        },
+        "surprise": {
+          "status": "awaiting-verification"
+        }
+      }
+    },
+    {
+      "eventId": "2027-02-10-UST 10Y",
+      "status": "pending",
+      "expected": "Treasury’s official tentative schedule lists this auction. Final size is not yet announced. No dependable tail or bidder-share forecast exists; assess demand against the contemporaneous when-issued yield.",
+      "previous": null,
+      "actual": null,
+      "surprise": null,
+      "sourceUrl": null,
+      "missingFields": {
+        "previous": {
+          "status": "awaiting-verification"
+        },
+        "actual": {
+          "status": "awaiting-verification"
+        },
+        "surprise": {
+          "status": "awaiting-verification"
+        }
+      }
+    },
+    {
+      "eventId": "2027-02-11-UST 30Y",
+      "status": "pending",
+      "expected": "Treasury’s official tentative schedule lists this auction. Final size is not yet announced. No dependable tail or bidder-share forecast exists; assess demand against the contemporaneous when-issued yield.",
+      "previous": null,
+      "actual": null,
+      "surprise": null,
+      "sourceUrl": null,
+      "missingFields": {
+        "previous": {
+          "status": "awaiting-verification"
+        },
+        "actual": {
+          "status": "awaiting-verification"
+        },
+        "surprise": {
+          "status": "awaiting-verification"
+        }
+      }
+    },
+    {
+      "eventId": "2027-02-15-PRESIDENTS CLOSE",
+      "status": "pending",
+      "expected": "Nasdaq confirms this full-day cash-equity holiday. The closure has no dependable directional implication; derivatives, overseas markets and agency release calendars have separate rules.",
+      "previous": null,
+      "actual": null,
+      "surprise": null,
+      "sourceUrl": null,
+      "missingFields": {
+        "previous": {
+          "status": "awaiting-verification"
+        },
+        "actual": {
+          "status": "awaiting-verification"
+        },
+        "surprise": {
+          "status": "awaiting-verification"
+        }
+      }
+    },
+    {
+      "eventId": "2027-02-17-IND PROD",
+      "status": "pending",
+      "expected": "The Fed confirms February 17 at the regular 09:15 ET release time. No dependable January forecast exists; the latest annual revision and intervening monthly releases must be distinguished from older pre-benchmark comparisons.",
+      "previous": null,
+      "actual": null,
+      "surprise": null,
+      "sourceUrl": null,
+      "missingFields": {
+        "previous": {
+          "status": "awaiting-verification"
+        },
+        "actual": {
+          "status": "awaiting-verification"
+        },
+        "surprise": {
+          "status": "awaiting-verification"
+        }
+      }
+    },
+    {
+      "eventId": "2027-02-17-Retail",
+      "status": "pending",
+      "expected": "Census confirms February 17 for January advance sales. No dependable January forecast is verified; October nominal sales rose 0.2% m/m, and several intervening releases will reset that baseline.",
+      "previous": null,
+      "actual": null,
+      "surprise": null,
+      "sourceUrl": null,
+      "missingFields": {
+        "previous": {
+          "status": "awaiting-verification"
+        },
+        "actual": {
+          "status": "awaiting-verification"
+        },
+        "surprise": {
+          "status": "awaiting-verification"
+        }
+      }
+    },
+    {
+      "eventId": "2027-02-17-UST 20Y",
+      "status": "pending",
+      "expected": "Treasury’s official tentative schedule lists this auction. Final size is not yet announced. No dependable tail or bidder-share forecast exists; assess demand against the contemporaneous when-issued yield.",
+      "previous": null,
+      "actual": null,
+      "surprise": null,
+      "sourceUrl": null,
+      "missingFields": {
+        "previous": {
+          "status": "awaiting-verification"
+        },
+        "actual": {
+          "status": "awaiting-verification"
+        },
+        "surprise": {
+          "status": "awaiting-verification"
+        }
+      }
+    },
+    {
+      "eventId": "2027-02-18-UST 30Y TIPS",
+      "status": "pending",
+      "expected": "Treasury’s official tentative schedule lists this auction. Final size is not yet announced. No dependable tail or bidder-share forecast exists; assess demand against the contemporaneous when-issued yield.",
+      "previous": null,
+      "actual": null,
+      "surprise": null,
+      "sourceUrl": null,
+      "missingFields": {
+        "previous": {
+          "status": "awaiting-verification"
+        },
+        "actual": {
+          "status": "awaiting-verification"
+        },
+        "surprise": {
+          "status": "awaiting-verification"
+        }
+      }
+    },
+    {
+      "eventId": "2027-02-19-OPEX",
+      "status": "pending",
+      "expected": "The official OCC 2027 calendar marks February 19 for equity and P.M.-settled index expiration, with the A.M.-settled index cutoff February 18. No dependable directional-flow consensus is verified.",
+      "previous": null,
+      "actual": null,
+      "surprise": null,
+      "sourceUrl": null,
+      "missingFields": {
+        "previous": {
+          "status": "awaiting-verification"
+        },
+        "actual": {
+          "status": "awaiting-verification"
+        },
+        "surprise": {
+          "status": "awaiting-verification"
+        }
+      }
+    },
+    {
+      "eventId": "2027-02-25-UST 7Y",
+      "status": "pending",
+      "expected": "Treasury’s official tentative schedule lists this auction. Final size is not yet announced. No dependable tail or bidder-share forecast exists; assess demand against the contemporaneous when-issued yield.",
+      "previous": null,
+      "actual": null,
+      "surprise": null,
+      "sourceUrl": null,
+      "missingFields": {
+        "previous": {
+          "status": "awaiting-verification"
+        },
+        "actual": {
+          "status": "awaiting-verification"
+        },
+        "surprise": {
+          "status": "awaiting-verification"
+        }
+      }
+    },
+    {
+      "eventId": "2027-03-10-UST 10Y",
+      "status": "pending",
+      "expected": "Treasury’s official tentative schedule lists this auction. Final size is not yet announced. No dependable tail or bidder-share forecast exists; assess demand against the contemporaneous when-issued yield.",
+      "previous": null,
+      "actual": null,
+      "surprise": null,
+      "sourceUrl": null,
+      "missingFields": {
+        "previous": {
+          "status": "awaiting-verification"
+        },
+        "actual": {
+          "status": "awaiting-verification"
+        },
+        "surprise": {
+          "status": "awaiting-verification"
+        }
+      }
+    },
+    {
+      "eventId": "2027-03-11-UST 30Y",
+      "status": "pending",
+      "expected": "Treasury’s official tentative schedule lists this auction. Final size is not yet announced. No dependable tail or bidder-share forecast exists; assess demand against the contemporaneous when-issued yield.",
+      "previous": null,
+      "actual": null,
+      "surprise": null,
+      "sourceUrl": null,
+      "missingFields": {
+        "previous": {
+          "status": "awaiting-verification"
+        },
+        "actual": {
+          "status": "awaiting-verification"
+        },
+        "surprise": {
+          "status": "awaiting-verification"
+        }
+      }
+    },
+    {
+      "eventId": "2027-03-15-IND PROD",
+      "status": "pending",
+      "expected": "The official G.17 calendar confirms March 15 at 09:15 ET. No dependable February production consensus is available. The November 24 annual benchmark and intervening monthly reports will determine the comparison base.",
       "previous": null,
       "actual": null,
       "surprise": null,
@@ -183988,5 +185425,5 @@
       ]
     }
   },
-  "updatedAt": "2026-12-12T16:55:00.577Z"
+  "updatedAt": "2026-12-15T09:19:27.856Z"
 }
