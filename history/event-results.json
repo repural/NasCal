@@ -92549,13 +92549,16 @@
       "sourceUrl": null,
       "missingFields": {
         "previous": {
-          "status": "awaiting-verification"
+          "status": "source-unavailable",
+          "reason": "Published date or supported outcome fields could not be verified.; MarketWatch HTTP 401"
         },
         "actual": {
-          "status": "awaiting-verification"
+          "status": "source-unavailable",
+          "reason": "Published date or supported outcome fields could not be verified.; MarketWatch HTTP 401"
         },
         "surprise": {
-          "status": "awaiting-verification"
+          "status": "source-unavailable",
+          "reason": "Published date or supported outcome fields could not be verified.; MarketWatch HTTP 401"
         }
       },
       "indexLevels": {
@@ -92618,7 +92621,7 @@
           "dayClose": "captured",
           "at15": "captured",
           "at60": "captured",
-          "checkedAt": "2026-11-26T20:49:19.161Z",
+          "checkedAt": "2026-12-16T13:29:07.762Z",
           "minuteRetryAt": "2026-11-05T19:14:03.633Z"
         },
         "sox": {
@@ -92626,14 +92629,14 @@
           "dayClose": "captured",
           "at15": "captured",
           "at60": "captured",
-          "checkedAt": "2026-11-26T20:49:19.161Z",
+          "checkedAt": "2026-12-16T13:29:07.762Z",
           "minuteRetryAt": "2026-11-05T19:14:03.633Z"
         }
       },
-      "captureAttemptAt": "2026-11-26T20:49:19.161Z",
+      "captureAttemptAt": "2026-12-16T13:29:07.762Z",
       "outcomeStatus": "awaiting-verification",
       "outcomeError": "Published date or supported outcome fields could not be verified.; MarketWatch HTTP 401",
-      "outcomeRetryAt": "2026-11-26T21:19:19.161Z"
+      "outcomeRetryAt": "2026-12-16T13:59:07.762Z"
     },
     {
       "eventId": "2026-11-05-PRODUCTIVITY",
@@ -143136,13 +143139,16 @@
       "sourceUrl": null,
       "missingFields": {
         "previous": {
-          "status": "awaiting-verification"
+          "status": "source-unavailable",
+          "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
         },
         "actual": {
-          "status": "awaiting-verification"
+          "status": "source-unavailable",
+          "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
         },
         "surprise": {
-          "status": "awaiting-verification"
+          "status": "source-unavailable",
+          "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
         }
       },
       "earningsCrossAssets": {
@@ -145234,20 +145240,20 @@
           "dayClose": "captured",
           "at15": "outside-index-session",
           "at60": "outside-index-session",
-          "checkedAt": "2026-11-26T20:49:19.161Z"
+          "checkedAt": "2026-12-16T13:29:07.762Z"
         },
         "sox": {
           "priorClose": "captured",
           "dayClose": "captured",
           "at15": "outside-index-session",
           "at60": "outside-index-session",
-          "checkedAt": "2026-11-26T20:49:19.161Z"
+          "checkedAt": "2026-12-16T13:29:07.762Z"
         }
       },
-      "captureAttemptAt": "2026-11-26T20:49:19.161Z",
+      "captureAttemptAt": "2026-12-16T13:29:07.762Z",
       "outcomeStatus": "awaiting-verification",
       "outcomeError": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401",
-      "outcomeRetryAt": "2026-11-26T21:19:19.161Z"
+      "outcomeRetryAt": "2026-12-16T13:59:07.762Z"
     },
     {
       "eventId": "2026-11-20-OPEX",
@@ -151458,13 +151464,16 @@
       "sourceUrl": null,
       "missingFields": {
         "previous": {
-          "status": "awaiting-verification"
+          "status": "source-unavailable",
+          "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
         },
         "actual": {
-          "status": "awaiting-verification"
+          "status": "source-unavailable",
+          "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
         },
         "surprise": {
-          "status": "awaiting-verification"
+          "status": "source-unavailable",
+          "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
         }
       },
       "indexLevels": {
@@ -151521,7 +151530,7 @@
           "dayClose": "captured",
           "at15": "captured",
           "at60": "outside-index-session",
-          "checkedAt": "2026-11-26T20:49:19.161Z",
+          "checkedAt": "2026-12-16T13:29:07.762Z",
           "minuteRetryAt": "2026-11-12T00:01:48.144Z"
         },
         "sox": {
@@ -151529,14 +151538,14 @@
           "dayClose": "captured",
           "at15": "captured",
           "at60": "outside-index-session",
-          "checkedAt": "2026-11-26T20:49:19.161Z",
+          "checkedAt": "2026-12-16T13:29:07.762Z",
           "minuteRetryAt": "2026-11-12T00:01:48.144Z"
         }
       },
-      "captureAttemptAt": "2026-11-26T20:49:19.161Z",
+      "captureAttemptAt": "2026-12-16T13:29:07.762Z",
       "outcomeStatus": "awaiting-verification",
       "outcomeError": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401",
-      "outcomeRetryAt": "2026-11-26T21:19:19.161Z"
+      "outcomeRetryAt": "2026-12-16T13:59:07.762Z"
     },
     {
       "eventId": "2026-11-10-BOWMAN OUTLOOK",
@@ -182203,16 +182212,13 @@
       "sourceUrl": null,
       "missingFields": {
         "previous": {
-          "status": "source-unavailable",
-          "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
+          "status": "awaiting-verification"
         },
         "actual": {
-          "status": "source-unavailable",
-          "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
+          "status": "awaiting-verification"
         },
         "surprise": {
-          "status": "source-unavailable",
-          "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
+          "status": "awaiting-verification"
         }
       },
       "indexLevels": {
@@ -184911,16 +184917,13 @@
       "sourceUrl": null,
       "missingFields": {
         "previous": {
-          "status": "source-unavailable",
-          "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
+          "status": "awaiting-verification"
         },
         "actual": {
-          "status": "source-unavailable",
-          "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
+          "status": "awaiting-verification"
         },
         "surprise": {
-          "status": "source-unavailable",
-          "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
+          "status": "awaiting-verification"
         }
       },
       "indexLevels": {
@@ -184990,16 +184993,13 @@
       "sourceUrl": null,
       "missingFields": {
         "previous": {
-          "status": "source-unavailable",
-          "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
+          "status": "awaiting-verification"
         },
         "actual": {
-          "status": "source-unavailable",
-          "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
+          "status": "awaiting-verification"
         },
         "surprise": {
-          "status": "source-unavailable",
-          "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
+          "status": "awaiting-verification"
         }
       },
       "indexLevels": {
@@ -185069,45 +185069,74 @@
       "sourceUrl": null,
       "missingFields": {
         "previous": {
-          "status": "awaiting-verification"
+          "status": "source-unavailable",
+          "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
         },
         "actual": {
-          "status": "awaiting-verification"
+          "status": "source-unavailable",
+          "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
         },
         "surprise": {
-          "status": "awaiting-verification"
+          "status": "source-unavailable",
+          "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
         }
       },
       "indexLevels": {
         "nasdaq": {
-          "priorClose": null,
+          "priorClose": {
+            "date": "2026-12-11",
+            "value": 23587.96155941795
+          },
           "beforeRelease": null,
           "at15": null,
           "at60": null,
-          "dayClose": null
+          "dayClose": {
+            "date": "2026-12-14",
+            "value": 23308.74938436262
+          },
+          "sourceUrl": "https://massive.com/docs/rest/indices/aggregates/custom-bars",
+          "releaseTimeET": "headline-driven",
+          "releaseLabel": "us-vietnam-g20-signing",
+          "intradayStatus": "awaiting-minute-bars"
         },
         "sox": {
-          "priorClose": null,
+          "priorClose": {
+            "date": "2026-12-11",
+            "value": 9167.83758532869
+          },
           "beforeRelease": null,
           "at15": null,
           "at60": null,
-          "dayClose": null
+          "dayClose": {
+            "date": "2026-12-14",
+            "value": 8886.08277723838
+          },
+          "sourceUrl": "https://massive.com/docs/rest/indices/aggregates/custom-bars",
+          "releaseTimeET": "headline-driven",
+          "releaseLabel": "us-vietnam-g20-signing",
+          "intradayStatus": "awaiting-minute-bars"
         }
       },
       "capture": {
         "nasdaq": {
-          "priorClose": "missing",
-          "dayClose": "missing",
+          "priorClose": "captured",
+          "dayClose": "captured",
           "at15": "no-single-release-time",
-          "at60": "no-single-release-time"
+          "at60": "no-single-release-time",
+          "checkedAt": "2026-12-16T13:29:07.762Z"
         },
         "sox": {
-          "priorClose": "missing",
-          "dayClose": "missing",
+          "priorClose": "captured",
+          "dayClose": "captured",
           "at15": "no-single-release-time",
-          "at60": "no-single-release-time"
+          "at60": "no-single-release-time",
+          "checkedAt": "2026-12-16T13:29:07.762Z"
         }
-      }
+      },
+      "captureAttemptAt": "2026-12-16T13:29:07.762Z",
+      "outcomeStatus": "awaiting-verification",
+      "outcomeError": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401",
+      "outcomeRetryAt": "2026-12-16T13:59:07.762Z"
     },
     {
       "eventId": "2026-12-15-BOWMAN SENATE",
@@ -185417,16 +185446,13 @@
       "sourceUrl": null,
       "missingFields": {
         "previous": {
-          "status": "source-unavailable",
-          "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
+          "status": "awaiting-verification"
         },
         "actual": {
-          "status": "source-unavailable",
-          "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
+          "status": "awaiting-verification"
         },
         "surprise": {
-          "status": "source-unavailable",
-          "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
+          "status": "awaiting-verification"
         }
       },
       "indexLevels": {
@@ -186623,5 +186649,5 @@
       ]
     }
   },
-  "updatedAt": "2026-12-16T05:29:17.897Z"
+  "updatedAt": "2026-12-16T13:29:07.762Z"
 }
