@@ -1,0 +1,2031 @@
+{
+  "asOf": "2026-12-22",
+  "checkedAt": "2026-12-22T04:33:04.991Z",
+  "collector": {
+    "sha": "90a40e290b08775ec6cab07ae7ba7c1f1143da70",
+    "checkedAt": "2026-10-10T10:11:31.811Z",
+    "stale": true,
+    "proposals": [],
+    "sourceHealth": "HistoricalMW401/BLS403/PMI403 and oldDOL/BEA/Fed success are not fresh health; current62-source attempts stored separately.",
+    "announcements": "OnlyOctober9SCF in collector; independent legislation, Fed, sanctions, geopolitics and schedule research completed.",
+    "nextFlashPmi": "ObsoleteOctober23 flags not used. January22USFlash09:45ET supported professionally, issuerblocked."
+  },
+  "comparison": {
+    "mainLiveSha": "6634962f4bf1a93c9ff4840a676e73b5af6dc0d4",
+    "siteVersion": 105,
+    "libraryVersion": 95,
+    "siteHtmlAndLibraryByteEqual": true
+  },
+  "addedIds": [
+    "2027-03-16-UST 20Y",
+    "2027-03-18-UST 10Y TIPS"
+  ],
+  "rescheduled": [
+    {
+      "id": "2026-12-24-CLAIMS",
+      "from": "2026-12-24",
+      "to": "2026-12-23",
+      "timeET": "08:30",
+      "source": "https://oui.doleta.gov/unemploy/archive.asp",
+      "verification": "Official table indexed today explicitly names December23; direct endpoint blocked. Not inferred from holiday closure."
+    }
+  ],
+  "cancellations": [],
+  "sources": [
+    "https://oui.doleta.gov/unemploy/archive.asp",
+    "https://www.dol.gov/ui/data.pdf",
+    "https://www.reuters.com/business/us-weekly-jobless-claims-back-more-than-57-year-lows-2026-12-17/",
+    "https://clerk.house.gov/Votes/2026382?Page=1",
+    "https://clerk.house.gov/static/",
+    "https://docs.house.gov/billsthisweek/20261221/ROS26J83.pdf",
+    "https://www.reuters.com/world/us-house-vote-sweeping-chips-export-control-legislation-2026-12-21/",
+    "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-22/",
+    "https://www.reuters.com/world/india/gold-steadies-markets-await-us-inflation-data-rate-clues-2026-12-22/",
+    "https://home.treasury.gov/system/files/221/Tentative-Auction-Schedule.pdf",
+    "https://kalshi.com/economics/cpi-predictions",
+    "https://www.fxempire.com/tools/economic-calendar/united-states/composite-pmi",
+    "https://www.usbank.com/content/dam/usbank/en/documents/pdfs/corporate-and-commercial-banking/econ-weekly-pdf-12-18-26.pdf"
+  ],
+  "sourceChecks": [
+    {
+      "batch": 0,
+      "status": "fulfilled",
+      "headers": [
+        "【turn235975727view0】 [wordlim: 200] Crawled: today; Content type: application/pdf; Number of pages: 2; Source: open({\"ref_id\":\"https://media.bis.gov/media/documents/faq-12.1.2026.pdf\",\"lineno\":null}); Total lines: 61",
+        "【turn235975727view1】 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({\"ref_id\":\"https://www.globenewswire.com/de/news-release/2026/12/12/3420290/0/en/nasdaq-announces-annual-reconstitution-of-the-nasdaq-100-index.html\",\"lineno\":null}); Total lines: 64",
+        "【turn235975727view2】 [wordlim: 200] Crawled: today; Content type: application/pdf; Number of pages: 4; Source: open({\"ref_id\":\"https://home.treasury.gov/system/files/221/TentativeAuctionScheduleQ32026.pdf\",\"lineno\":null}); Total lines: 229",
+        "【turn235975727view3】 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({\"ref_id\":\"https://www.bls.gov/news.release/archives/cpi_11102026.htm\",\"lineno\":null}); Total lines: 1998"
+      ]
+    },
+    {
+      "batch": 1,
+      "status": "fulfilled",
+      "headers": [
+        "【turn922642379view0】 [wordlim: 200] Crawled: today; Content type: application/pdf; Number of pages: 7; Source: open({\"ref_id\":\"https://www.census.gov/manufacturing/m3/adv/pdf/durgd.pdf?ts=20261027\",\"lineno\":null}); Total lines: 350",
+        "【turn922642379view1】 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({\"ref_id\":\"https://www.bea.gov/news/schedule\",\"lineno\":null}); Total lines: 28",
+        "【turn922642379view2】 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({\"ref_id\":\"https://www.bea.gov/news/2026/gdp-second-estimate-and-corporate-profits-3rd-quarter-2026\",\"lineno\":null}); Total lines: 108",
+        "【turn922642379view3】 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({\"ref_id\":\"https://www.bea.gov/news/2026/personal-income-and-outlays-october-2026\",\"lineno\":null}); Total lines: 95"
+      ]
+    },
+    {
+      "batch": 2,
+      "status": "fulfilled",
+      "headers": [
+        "【turn162533490view0】 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({\"ref_id\":\"https://www.bea.gov/data/personal-consumption-expenditures-price-index\",\"lineno\":null}); Total lines: 49",
+        "【turn162533490view1】 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({\"ref_id\":\"https://www.bls.gov/news.release/archives/empsit_12042026.htm\",\"lineno\":null}); Total lines: 2183",
+        "【turn162533490view2】 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({\"ref_id\":\"https://kalshi.com/economics/cpi-predictions\",\"lineno\":null}); Total lines: 260",
+        "【turn162533490view3】 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({\"ref_id\":\"https://www.bls.gov/news.release/cpi.nr0.htm\",\"lineno\":null}); Total lines: 506"
+      ]
+    },
+    {
+      "batch": 3,
+      "status": "fulfilled",
+      "headers": [
+        "【turn859918316view0】 [wordlim: 200] Crawled: today; Content type: application/pdf; Number of pages: 4; Source: open({\"ref_id\":\"https://home.treasury.gov/system/files/221/Tentative-Auction-Schedule.pdf\",\"lineno\":null}); Total lines: 248",
+        "【turn859918316view1】 [wordlim: 200] Source: open({\"ref_id\":\"https://oui.doleta.gov/unemploy/claims_arch.asp\",\"lineno\":null}); ",
+        "URL https://oui.doleta.gov/unemploy/claims_arch.asp is not accessible via this tool.",
+        "【turn859918316view2】 [wordlim: 200] Crawled: today; Content type: application/pdf; Number of pages: 9; Source: open({\"ref_id\":\"https://www.dol.gov/sites/dolgov/files/OPA/newsreleases/ui-claims/20261732.pdf\",\"lineno\":null}); Total lines: 403",
+        "【turn859918316view3】 [wordlim: 200] Crawled: today; Content type: application/pdf; Number of pages: 9; Source: open({\"ref_id\":\"https://www.dol.gov/sites/dolgov/files/OPA/newsreleases/ui-claims/20261749.pdf\",\"lineno\":null}); Total lines: 345"
+      ]
+    },
+    {
+      "batch": 4,
+      "status": "fulfilled",
+      "headers": [
+        "【turn645185332view0】 [wordlim: 200] Crawled: today; Content type: application/pdf; Number of pages: 9; Source: open({\"ref_id\":\"https://www.dol.gov/ui/data.pdf\",\"lineno\":null}); Total lines: 369",
+        "【turn645185332view1】 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({\"ref_id\":\"https://www.nasdaq.com/market-activity/stock-market-holiday-schedule\",\"lineno\":null}); Total lines: 199",
+        "【turn645185332view2】 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({\"ref_id\":\"https://cacs.mofcom.gov.cn/cacscms/article/jkdc?articleId=189382&type=11\",\"lineno\":null}); Total lines: 93",
+        "【turn645185332view3】 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({\"ref_id\":\"https://trb.mofcom.gov.cn/mybldc/art/2026/art_a9e8355f3cf148eca2a0e32c0e3af70a.html\",\"lineno\":null}); Total lines: 18"
+      ]
+    },
+    {
+      "batch": 5,
+      "status": "fulfilled",
+      "headers": [
+        "【turn423062879view0】 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({\"ref_id\":\"https://www.federalreserve.gov/newsevents/2026-december.htm\",\"lineno\":null}); Total lines: 264",
+        "【turn423062879view1】 [wordlim: 200] Source: open({\"ref_id\":\"https://www.reuters.com/business/autos-transportation/trump-says-he-will-raise-tariffs-all-cars-trucks-50-amid-canada-trade-spat-2026-08-24/\",\"lineno\":null}); ",
+        "URL https://www.reuters.com/business/autos-transportation/trump-says-he-will-raise-tariffs-all-cars-trucks-50-amid-canada-trade-spat-2026-08-24/ is not accessible via this tool.",
+        "【turn423062879view2】 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({\"ref_id\":\"https://www.consilium.europa.eu/en/press/press-releases/2026/12/16/pablo-hernandez-de-cos-appointed-president-of-the-european-central-bank/\",\"lineno\":null}); Total lines: 99",
+        "【turn423062879view3】 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({\"ref_id\":\"https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/pmi/november/\",\"lineno\":null}); Total lines: 442"
+      ]
+    },
+    {
+      "batch": 6,
+      "status": "fulfilled",
+      "headers": [
+        "【turn554368094view0】 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({\"ref_id\":\"https://www.ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-makes-determinations-and-proposes-actions-14-section-301-investigations-relating-structural\",\"lineno\":null}); Total lines: 162",
+        "【turn554368094view1】 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({\"ref_id\":\"https://www.bls.gov/schedule/2027/01_sched_list.htm\",\"lineno\":null}); Total lines: 279",
+        "【turn554368094view2】 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({\"ref_id\":\"https://www.bls.gov/news.release/jolts.nr0.htm\",\"lineno\":null}); Total lines: 317",
+        "【turn554368094view3】 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({\"ref_id\":\"https://adpemploymentreport.com/Default.aspx\",\"lineno\":null}); Total lines: 1"
+      ]
+    },
+    {
+      "batch": 7,
+      "status": "fulfilled",
+      "headers": [
+        "【turn265253045view0】 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({\"ref_id\":\"https://regulations.justia.com/regulations/fedreg/2026/12/16/2026-25552.html\",\"lineno\":null}); Total lines: 334",
+        "【turn265253045view1】 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({\"ref_id\":\"https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/services/november/\",\"lineno\":null}); Total lines: 416",
+        "【turn265253045view2】 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({\"ref_id\":\"https://eur-lex.europa.eu/eli/reg/2026/2846/oj/eng\",\"lineno\":null}); Total lines: 3",
+        "【turn265253045view3】 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({\"ref_id\":\"https://www.bls.gov/news.release/empsit.nr0.htm\",\"lineno\":null}); Total lines: 409"
+      ]
+    },
+    {
+      "batch": 8,
+      "status": "fulfilled",
+      "headers": [
+        "【turn811830667view0】 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({\"ref_id\":\"https://investor.tsmc.com/english/financial-calendar\",\"lineno\":null}); Total lines: 1626",
+        "【turn811830667view1】 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({\"ref_id\":\"https://investor.tsmc.com/english/monthly-revenue/2026\",\"lineno\":null}); Total lines: 333",
+        "【turn811830667view2】 [wordlim: 200] Crawled: today; Content type: application/pdf; Number of pages: 6; Source: open({\"ref_id\":\"https://ustr.gov/sites/default/files/files/Issue_Areas/Enforcement/Section%20301/USTR%20FRN%20Extending%20Section%20301%20China%20FTT%20Exclusions%20to%20Jan%202027.pdf\",\"lineno\":null}); Total lines: 114",
+        "【turn811830667view3】 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({\"ref_id\":\"https://www.federalregister.gov/d/2026-22793\",\"lineno\":null}); Redirected to URL: https://www.federalregister.gov/documents/2026/11/09/2026-22793/extension-of-the-suspension-of-expansion-of-end-user-controls-for-affiliates-of-certain-listed; Total lines: 200"
+      ]
+    },
+    {
+      "batch": 9,
+      "status": "fulfilled",
+      "headers": [
+        "【turn856880127view0】 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({\"ref_id\":\"https://english.www.gov.cn/news/202609/28/content_WS6aba53c5c6d00ca5f9a0d803.html\",\"lineno\":null}); Total lines: 75",
+        "【turn856880127view1】 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({\"ref_id\":\"https://www.bea.gov/news/schedule/next-year\",\"lineno\":null}); Total lines: 77",
+        "【turn856880127view2】 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({\"ref_id\":\"https://www.bls.gov/schedule/news_release/cpi.htm\",\"lineno\":null}); Total lines: 281",
+        "【turn856880127view3】 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({\"ref_id\":\"https://www.federalregister.gov/documents/2026/12/15/2026-25447/implementation-of-certain-controls-on-critical-quantum-and-semiconductor-technologies\",\"lineno\":null}); Total lines: 1401"
+      ]
+    },
+    {
+      "batch": 10,
+      "status": "fulfilled",
+      "headers": [
+        "【turn685866928view0】 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({\"ref_id\":\"https://www.bls.gov/news.release/ppi.nr0.htm\",\"lineno\":null}); Total lines: 553",
+        "【turn685866928view1】 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({\"ref_id\":\"https://www.federalreserve.gov/releases/g17/\",\"lineno\":null}); Total lines: 559",
+        "【turn685866928view2】 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({\"ref_id\":\"https://www.federalreserve.gov/releases/g17/Current/\",\"lineno\":null}); Total lines: 158",
+        "【turn685866928view3】 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({\"ref_id\":\"https://www.optionseducation.org/referencelibrary/expiration-calendar\",\"lineno\":null}); Total lines: 111"
+      ]
+    },
+    {
+      "batch": 11,
+      "status": "fulfilled",
+      "headers": [
+        "【turn893128503view0】 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({\"ref_id\":\"https://www.census.gov/retail/release_schedule.html\",\"lineno\":null}); Total lines: 138",
+        "【turn893128503view1】 [wordlim: 200] Crawled: today; Content type: application/pdf; Number of pages: 6; Source: open({\"ref_id\":\"https://www.census.gov/retail/marts/www/marts_current.pdf\",\"lineno\":null}); Total lines: 286",
+        "【turn893128503view2】 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({\"ref_id\":\"https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm\",\"lineno\":null}); Total lines: 326",
+        "【turn893128503view3】 [wordlim: 200] Crawled: yesterday; Content type: text/html; Source: open({\"ref_id\":\"https://www.cmegroup.com/education/events/econoday/712540\",\"lineno\":null}); Total lines: 22"
+      ]
+    },
+    {
+      "batch": 12,
+      "status": "fulfilled",
+      "headers": [
+        "【turn922219869view0】 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({\"ref_id\":\"https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm\",\"lineno\":null}); Total lines: 813",
+        "【turn922219869view1】 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({\"ref_id\":\"https://www.mofcom.gov.cn/zcfb/dwmygl/art/2026/art_1bb17d2be5de433283d33f213f0824ef.html\",\"lineno\":null}); Total lines: 40",
+        "【turn922219869view2】 [wordlim: 200] Source: open({\"ref_id\":\"https://www.bea.gov/news/next-year\",\"lineno\":null}); ",
+        "URL https://www.bea.gov/news/next-year is not accessible via this tool.",
+        "【turn922219869view3】 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({\"ref_id\":\"https://www.bls.gov/schedule/news_release/eci.htm\",\"lineno\":null}); Total lines: 272"
+      ]
+    },
+    {
+      "batch": 13,
+      "status": "fulfilled",
+      "headers": [
+        "【turn990597783view0】 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({\"ref_id\":\"https://www.bls.gov/news.release/eci.nr0.htm\",\"lineno\":null}); Total lines: 321",
+        "【turn990597783view1】 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({\"ref_id\":\"https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/\",\"lineno\":null}); Total lines: 134",
+        "【turn990597783view2】 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({\"ref_id\":\"https://www.bls.gov/schedule/2027/02_sched_list.htm\",\"lineno\":null}); Total lines: 277",
+        "【turn990597783view3】 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({\"ref_id\":\"https://home.treasury.gov/news/press-releases/sb0678/\",\"lineno\":null}); Total lines: 375"
+      ]
+    },
+    {
+      "batch": 14,
+      "status": "fulfilled",
+      "headers": [
+        "【turn791608210view0】 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({\"ref_id\":\"https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2027/february-2027\",\"lineno\":null}); Total lines: 50",
+        "【turn791608210view1】 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({\"ref_id\":\"https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html\",\"lineno\":null}); Total lines: 190",
+        "【turn791608210view2】 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({\"ref_id\":\"https://www.bls.gov/news.release/prod2.nr0.htm\",\"lineno\":null}); Total lines: 433",
+        "【turn791608210view3】 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({\"ref_id\":\"https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/\",\"lineno\":null}); Total lines: 316"
+      ]
+    },
+    {
+      "batch": 15,
+      "status": "fulfilled",
+      "headers": [
+        "【turn805218737view0】 [wordlim: 200] Crawled: today; Content type: application/pdf; Number of pages: 1; Source: open({\"ref_id\":\"https://www.optionseducation.org/getmedia/210094f5-fac1-48e2-a148-74c52d8ea628/2027-Expiration-Calendar.pdf?ext=.pdf\",\"lineno\":null}); Redirected to URL: https://www.optionseducation.org/getcontentasset/210094f5-fac1-48e2-a148-74c52d8ea628/dfc3d011-8f63-43f6-9ed8-4b444333a1d0/2027-expiration-calendar.pdf; Total lines: 1",
+        "【turn805218737view1】 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({\"ref_id\":\"https://www.bls.gov/schedule/2027/03_sched_list.htm\",\"lineno\":null}); Total lines: 280"
+      ]
+    }
+  ],
+  "announcements": [
+    {
+      "entity": "House export bill",
+      "conclusion": "Clerk rollcall382 verifies331–0 passage. Updated same historical entity; no presidential signature, signing date or enactment-relative deadline inferred."
+    },
+    {
+      "entity": "Treasury schedule omissions",
+      "conclusion": "Official PDF confirms March16nominal20Y and March18real10YTIPS reopening auctions. Announcement/auction/settlement columns distinguished; dates tentative, size/time unconfirmed."
+    },
+    {
+      "entity": "Labor data",
+      "conclusion": "Official DOL exceptions table resolves earlier timing uncertainty. Latest181k baseline still qualified by reputable reporting on filing-system disruptions; later release consensus not invented."
+    },
+    {
+      "entity": "Fed communications review",
+      "conclusion": "Reuters reports prospective2027 communication changes/taskforce recommendations, without a fixed new date. Existing SEP figure remains a dated baseline, not a commitment."
+    },
+    {
+      "entity": "Breaking geopolitics",
+      "conclusion": "Independent checks cover Iran/tanker flows, sanctions and trade negotiations. No verified new fixed-date summit/emergencyFed event established."
+    }
+  ],
+  "limitations": [
+    "DOL archive.asp date/time verified through fresh indexed official text; direct endpoint blocked. Collector still points to inaccessible obsolete claims_arch.asp.",
+    "Official S&P calendar blocked; latest FXEmpire professional listing supports January22 at09:45ET. CME date fields dynamic; noFebruarydate inferred.",
+    "Presidential signature/enactment ofS.6088 unverified. No future signing or implementation dates invented.",
+    "Consensus snapshots remain explicitly dated; PCE annual expectations differ. No new broad poll verified. Treasury figures are market quotes, not official par closes.",
+    "EUR-Lex and some dynamicADP/BEA endpoints unavailable; prior verified dates retained without cancellation inference.",
+    "All108 existing upcoming entries individually read; two additions also reviewed. Historical stores retained, design/date-click code unchanged. Programmatic checks, no browser visualQA."
+  ],
+  "fieldReview": [
+    {
+      "id": "2026-12-22-CB CONFIDENCE",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://www.conference-board.org/topics/consumer-confidence/",
+        "https://www.conference-board.org/topics/consumer-confidence/",
+        "https://www.usbank.com/content/dam/usbank/en/documents/pdfs/corporate-and-commercial-banking/econ-weekly-pdf-12-18-26.pdf"
+      ],
+      "decision": "Individually reassessed against fresh issuer checks and dated expectations; House passage, reliable labor reporting, yields near5% and final implementation risk considered. Wording retained only where still supported."
+    },
+    {
+      "id": "2026-12-23-UST 20Y",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://home.treasury.gov/system/files/221/TentativeAuctionScheduleQ32026.pdf",
+        "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?%3Bfield_tdr_date_value=2025&page=29&type=daily_treasury_yield_curve",
+        "https://www.fidelity.com/news/article/us-markets/202612181456RTRSNEWSCOMBINED_L2N47T0MN_1"
+      ],
+      "decision": "Individually reassessed against fresh issuer checks and dated expectations; House passage, reliable labor reporting, yields near5% and final implementation risk considered. Wording retained only where still supported."
+    },
+    {
+      "id": "2026-12-23-DURABLE GOODS",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://www.census.gov/manufacturing/m3/adv/pdf/durgd.pdf?ts=20261027",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-10/",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/"
+      ],
+      "decision": "Individually reassessed against fresh issuer checks and dated expectations; House passage, reliable labor reporting, yields near5% and final implementation risk considered. Wording retained only where still supported."
+    },
+    {
+      "id": "2026-12-23-GDP",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://www.bea.gov/news/schedule",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/",
+        "https://www.usbank.com/content/dam/usbank/en/documents/pdfs/corporate-and-commercial-banking/econ-weekly-pdf-12-18-26.pdf"
+      ],
+      "decision": "Individually reassessed against fresh issuer checks and dated expectations; House passage, reliable labor reporting, yields near5% and final implementation risk considered. Wording retained only where still supported."
+    },
+    {
+      "id": "2026-12-23-PCE",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.bea.gov/news/schedule",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-21/",
+        "https://www.fidelity.com/news/article/us-markets/202612180500RTRSNEWSCOMBINED_L6N47R1AL_1"
+      ],
+      "decision": "Individually reassessed against fresh issuer checks and dated expectations; House passage, reliable labor reporting, yields near5% and final implementation risk considered. Wording retained only where still supported."
+    },
+    {
+      "id": "2026-12-23-UST 5Y TIPS",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://home.treasury.gov/system/files/221/Tentative-Auction-Schedule.pdf",
+        "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?%3Bfield_tdr_date_value=2025&page=29&type=daily_treasury_yield_curve",
+        "https://www.fidelity.com/news/article/us-markets/202612181456RTRSNEWSCOMBINED_L2N47T0MN_1"
+      ],
+      "decision": "Individually reassessed against fresh issuer checks and dated expectations; House passage, reliable labor reporting, yields near5% and final implementation risk considered. Wording retained only where still supported."
+    },
+    {
+      "id": "2026-12-24-CLAIMS",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://oui.doleta.gov/unemploy/archive.asp",
+        "https://www.usbank.com/content/dam/usbank/en/documents/pdfs/corporate-and-commercial-banking/econ-weekly-pdf-12-18-26.pdf",
+        "https://www.reuters.com/business/us-weekly-jobless-claims-back-more-than-57-year-lows-2026-12-17/"
+      ],
+      "decision": "Individually reassessed against fresh issuer checks and dated expectations; House passage, reliable labor reporting, yields near5% and final implementation risk considered. Wording retained only where still supported."
+    },
+    {
+      "id": "2026-12-24-EARLY CLOSE",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://www.nasdaq.com/market-activity/stock-market-holiday-schedule",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/",
+        "https://www.whitehouse.gov/presidential-actions/2026/12/providing-for-the-closing-of-executive-departments-and-agencies-of-the-federal-government-on-december-24-2026/"
+      ],
+      "decision": "Individually reassessed against fresh issuer checks and dated expectations; House passage, reliable labor reporting, yields near5% and final implementation risk considered. Wording retained only where still supported."
+    },
+    {
+      "id": "2026-12-25-CHRISTMAS CLOSE",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://www.nasdaq.com/market-activity/stock-market-holiday-schedule",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-10/",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/"
+      ],
+      "decision": "Individually reassessed against fresh issuer checks and dated expectations; House passage, reliable labor reporting, yields near5% and final implementation risk considered. Wording retained only where still supported."
+    },
+    {
+      "id": "2026-12-27-BOJ SUMMARY",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "expects"
+      ],
+      "evidence": [
+        "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf",
+        "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf"
+      ],
+      "decision": "Individually reassessed against fresh issuer checks and dated expectations; House passage, reliable labor reporting, yields near5% and final implementation risk considered. Wording retained only where still supported."
+    },
+    {
+      "id": "2026-12-27-China Green Probe",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://cacs.mofcom.gov.cn/cacscms/article/jkdc?articleId=189382&type=11",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-10/",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/"
+      ],
+      "decision": "Individually reassessed against fresh issuer checks and dated expectations; House passage, reliable labor reporting, yields near5% and final implementation risk considered. Wording retained only where still supported."
+    },
+    {
+      "id": "2026-12-27-China Supply Probe",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://trb.mofcom.gov.cn/mybldc/art/2026/art_a9e8355f3cf148eca2a0e32c0e3af70a.html",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-10/",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/"
+      ],
+      "decision": "Individually reassessed against fresh issuer checks and dated expectations; House passage, reliable labor reporting, yields near5% and final implementation risk considered. Wording retained only where still supported."
+    },
+    {
+      "id": "2026-12-29-UST 7Y",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://home.treasury.gov/system/files/221/TentativeAuctionScheduleQ32026.pdf",
+        "https://www.fidelity.com/news/article/us-markets/202612181456RTRSNEWSCOMBINED_L2N47T0MN_1",
+        "https://home.treasury.gov/system/files/221/Tentative-Auction-Schedule.pdf"
+      ],
+      "decision": "Individually reassessed against fresh issuer checks and dated expectations; House passage, reliable labor reporting, yields near5% and final implementation risk considered. Wording retained only where still supported."
+    },
+    {
+      "id": "2026-12-30-FOMC MINUTES",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "negative"
+      ],
+      "evidence": [
+        "https://www.federalreserve.gov/newsevents/2026-december.htm",
+        "https://docs.house.gov/billsthisweek/20261221/ROS26J83.pdf",
+        "https://clerk.house.gov/Votes/2026382?Page=1"
+      ],
+      "decision": "Individually reassessed against fresh issuer checks and dated expectations; House passage, reliable labor reporting, yields near5% and final implementation risk considered. Wording retained only where still supported."
+    },
+    {
+      "id": "2026-12-31-CLAIMS",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://oui.doleta.gov/unemploy/claims_arch.asp",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/",
+        "https://www.investing.com/news/economic-indicators/us-consumer-sentiment-improves-in-december-5095300"
+      ],
+      "decision": "Individually reassessed against fresh issuer checks and dated expectations; House passage, reliable labor reporting, yields near5% and final implementation risk considered. Wording retained only where still supported."
+    },
+    {
+      "id": "2027-01-01-CANADA AUTO TARIFF",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://www.reuters.com/business/autos-transportation/trump-says-he-will-raise-tariffs-all-cars-trucks-50-amid-canada-trade-spat-2026-08-24/",
+        "https://public-inspection.federalregister.gov/2026-25552.pdf",
+        "https://www.cbc.ca/news/politics/hoekstra-carney-trump-tariffs-january-threat-9.7465697"
+      ],
+      "decision": "Individually reassessed against fresh issuer checks and dated expectations; House passage, reliable labor reporting, yields near5% and final implementation risk considered. Wording retained only where still supported."
+    },
+    {
+      "id": "2027-01-01-NEW YEAR CLOSE",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://www.nasdaq.com/market-activity/stock-market-holiday-schedule",
+        "https://www.nasdaq.com/market-activity/stock-market-holiday-schedule"
+      ],
+      "decision": "Individually reassessed against fresh issuer checks and dated expectations; House passage, reliable labor reporting, yields near5% and final implementation risk considered. Wording retained only where still supported."
+    },
+    {
+      "id": "2027-01-03-CONGRESS TERM",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://www.archives.gov/founding-docs/amendments-11-27",
+        "https://www.archives.gov/founding-docs/amendments-11-27",
+        "https://bna.content.cirrus.bloomberg.com/bgov2023/insights/congress/congressional-calendar-and-legislative-schedule/"
+      ],
+      "decision": "Individually reassessed against fresh issuer checks and dated expectations; House passage, reliable labor reporting, yields near5% and final implementation risk considered. Wording retained only where still supported."
+    },
+    {
+      "id": "2027-01-03-NVDA BOOKER RESPONSE",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "negative"
+      ],
+      "evidence": [
+        "https://www.booker.senate.gov/news/press/booker-presses-nvidia-on-board-talks-with-bessent-and-clayton-after-huangs-resignation",
+        "https://docs.house.gov/billsthisweek/20261221/ROS26J83.pdf",
+        "https://clerk.house.gov/Votes/2026382?Page=1"
+      ],
+      "decision": "Individually reassessed against fresh issuer checks and dated expectations; House passage, reliable labor reporting, yields near5% and final implementation risk considered. Wording retained only where still supported."
+    },
+    {
+      "id": "2027-01-04-ECB BOONE START",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://www.consilium.europa.eu/en/press/press-releases/2026/12/16/pablo-hernandez-de-cos-appointed-president-of-the-european-central-bank/",
+        "https://www.consilium.europa.eu/en/press/press-releases/2026/12/16/pablo-hernandez-de-cos-appointed-president-of-the-european-central-bank/"
+      ],
+      "decision": "Individually reassessed against fresh issuer checks and dated expectations; House passage, reliable labor reporting, yields near5% and final implementation risk considered. Wording retained only where still supported."
+    },
+    {
+      "id": "2027-01-04-ISM MFG",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/pmi/november/",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-10/",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/"
+      ],
+      "decision": "Individually reassessed against fresh issuer checks and dated expectations; House passage, reliable labor reporting, yields near5% and final implementation risk considered. Wording retained only where still supported."
+    },
+    {
+      "id": "2027-01-05-301 COMMENTS",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://www.ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-makes-determinations-and-proposes-actions-14-section-301-investigations-relating-structural",
+        "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-bolsters-united-states-economic-relationship-with-vietnam-in-historic-trade-deal-strengthening-american-workers/",
+        "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/ambassador-greer-issues-statement-us-india-bilateral-trade-agreement"
+      ],
+      "decision": "Individually reassessed against fresh issuer checks and dated expectations; House passage, reliable labor reporting, yields near5% and final implementation risk considered. Wording retained only where still supported."
+    },
+    {
+      "id": "2027-01-05-JOLTS",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://www.bls.gov/schedule/2027/01_sched_list.htm",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-10/",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/"
+      ],
+      "decision": "Individually reassessed against fresh issuer checks and dated expectations; House passage, reliable labor reporting, yields near5% and final implementation risk considered. Wording retained only where still supported."
+    },
+    {
+      "id": "2027-01-06-ADP",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://adpemploymentreport.com/Default.aspx",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-10/",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/"
+      ],
+      "decision": "Individually reassessed against fresh issuer checks and dated expectations; House passage, reliable labor reporting, yields near5% and final implementation risk considered. Wording retained only where still supported."
+    },
+    {
+      "id": "2027-01-06-BATTERY 232 COMMENTS",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://regulations.justia.com/regulations/fedreg/2026/12/16/2026-25552.html",
+        "https://regulations.justia.com/regulations/fedreg/2026/12/16/2026-25552.html",
+        "https://www.federalregister.gov/documents/2026/12/16/2026-25552"
+      ],
+      "decision": "Individually reassessed against fresh issuer checks and dated expectations; House passage, reliable labor reporting, yields near5% and final implementation risk considered. Wording retained only where still supported."
+    },
+    {
+      "id": "2027-01-06-ISM SERVICES",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/services/november/",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-10/",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/"
+      ],
+      "decision": "Individually reassessed against fresh issuer checks and dated expectations; House passage, reliable labor reporting, yields near5% and final implementation risk considered. Wording retained only where still supported."
+    },
+    {
+      "id": "2027-01-07-CLAIMS",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://oui.doleta.gov/unemploy/claims_arch.asp",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/",
+        "https://www.investing.com/news/economic-indicators/us-consumer-sentiment-improves-in-december-5095300"
+      ],
+      "decision": "Individually reassessed against fresh issuer checks and dated expectations; House passage, reliable labor reporting, yields near5% and final implementation risk considered. Wording retained only where still supported."
+    },
+    {
+      "id": "2027-01-07-EU FINANCIAL WINDDOWN",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://eur-lex.europa.eu/eli/reg/2026/2846/oj/eng",
+        "https://eur-lex.europa.eu/eli/reg/2026/2846/oj/eng"
+      ],
+      "decision": "Individually reassessed against fresh issuer checks and dated expectations; House passage, reliable labor reporting, yields near5% and final implementation risk considered. Wording retained only where still supported."
+    },
+    {
+      "id": "2027-01-07-EU KYRGYZ CRYPTO",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://eur-lex.europa.eu/eli/reg/2026/2846/oj/eng",
+        "https://eur-lex.europa.eu/eli/reg/2026/2846/oj/eng",
+        "https://www.consilium.europa.eu/en/press/press-releases/2026/12/17/22nd-package-of-sanctions-eu-extends-sanctions-for-three-more-years-and-cuts-off-russia-s-financial-networks-revenue-streams-and-access-to-the-eu/"
+      ],
+      "decision": "Individually reassessed against fresh issuer checks and dated expectations; House passage, reliable labor reporting, yields near5% and final implementation risk considered. Wording retained only where still supported."
+    },
+    {
+      "id": "2027-01-08-JOBS",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://www.bls.gov/schedule/2027/01_sched_list.htm",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/",
+        "https://www.investing.com/news/economic-indicators/us-consumer-sentiment-improves-in-december-5095300"
+      ],
+      "decision": "Individually reassessed against fresh issuer checks and dated expectations; House passage, reliable labor reporting, yields near5% and final implementation risk considered. Wording retained only where still supported."
+    },
+    {
+      "id": "2027-01-08-TSMC Sales",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://investor.tsmc.com/english/financial-calendar",
+        "https://docs.house.gov/billsthisweek/20261221/ROS26J83.pdf",
+        "https://www.reuters.com/world/us-house-vote-sweeping-chips-export-control-legislation-2026-12-21/"
+      ],
+      "decision": "Individually reassessed against fresh issuer checks and dated expectations; House passage, reliable labor reporting, yields near5% and final implementation risk considered. Wording retained only where still supported."
+    },
+    {
+      "id": "2027-01-09-301 EXCLUSIONS EXPIRY",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://ustr.gov/sites/default/files/files/Issue_Areas/Enforcement/Section%20301/USTR%20FRN%20Extending%20Section%20301%20China%20FTT%20Exclusions%20to%20Jan%202027.pdf",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-10/",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/"
+      ],
+      "decision": "Individually reassessed against fresh issuer checks and dated expectations; House passage, reliable labor reporting, yields near5% and final implementation risk considered. Wording retained only where still supported."
+    },
+    {
+      "id": "2026-11-10-BIS AFFILIATES",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.federalregister.gov/d/2026-22793",
+        "https://docs.house.gov/billsthisweek/20261221/ROS26J83.pdf",
+        "https://clerk.house.gov/Votes/2026382?Page=1"
+      ],
+      "decision": "Individually reassessed against fresh issuer checks and dated expectations; House passage, reliable labor reporting, yields near5% and final implementation risk considered. Wording retained only where still supported."
+    },
+    {
+      "id": "2027-01-10-US-CHINA-TRUCE",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "expects",
+        "negative"
+      ],
+      "evidence": [
+        "https://english.www.gov.cn/news/202609/28/content_WS6aba53c5c6d00ca5f9a0d803.html",
+        "https://clerk.house.gov/Votes/2026382?Page=1",
+        "https://www.reuters.com/world/us-house-vote-sweeping-chips-export-control-legislation-2026-12-21/"
+      ],
+      "decision": "Individually reassessed against fresh issuer checks and dated expectations; House passage, reliable labor reporting, yields near5% and final implementation risk considered. Wording retained only where still supported."
+    },
+    {
+      "id": "2027-01-12-UST 10Y",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://home.treasury.gov/system/files/221/Tentative-Auction-Schedule.pdf",
+        "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?%3Bfield_tdr_date_value=2025&page=29&type=daily_treasury_yield_curve",
+        "https://www.fidelity.com/news/article/us-markets/202612181456RTRSNEWSCOMBINED_L2N47T0MN_1"
+      ],
+      "decision": "Individually reassessed against fresh issuer checks and dated expectations; House passage, reliable labor reporting, yields near5% and final implementation risk considered. Wording retained only where still supported."
+    },
+    {
+      "id": "2027-01-13-CPI",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.bls.gov/schedule/news_release/cpi.htm",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-18/"
+      ],
+      "decision": "Individually reassessed against fresh issuer checks and dated expectations; House passage, reliable labor reporting, yields near5% and final implementation risk considered. Wording retained only where still supported."
+    },
+    {
+      "id": "2027-01-13-UST 30Y",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://home.treasury.gov/system/files/221/Tentative-Auction-Schedule.pdf",
+        "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?%3Bfield_tdr_date_value=2025&page=29&type=daily_treasury_yield_curve",
+        "https://www.fidelity.com/news/article/us-markets/202612181456RTRSNEWSCOMBINED_L2N47T0MN_1"
+      ],
+      "decision": "Individually reassessed against fresh issuer checks and dated expectations; House passage, reliable labor reporting, yields near5% and final implementation risk considered. Wording retained only where still supported."
+    },
+    {
+      "id": "2027-01-14-BIS QUANTUM SAVINGS",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://www.federalregister.gov/documents/2026/12/15/2026-25447/implementation-of-certain-controls-on-critical-quantum-and-semiconductor-technologies",
+        "https://www.federalregister.gov/documents/2026/12/15/2026-25447/implementation-of-certain-controls-on-critical-quantum-and-semiconductor-technologies"
+      ],
+      "decision": "Individually reassessed against fresh issuer checks and dated expectations; House passage, reliable labor reporting, yields near5% and final implementation risk considered. Wording retained only where still supported."
+    },
+    {
+      "id": "2027-01-14-CLAIMS",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://oui.doleta.gov/unemploy/claims_arch.asp",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/",
+        "https://www.investing.com/news/economic-indicators/us-consumer-sentiment-improves-in-december-5095300"
+      ],
+      "decision": "Individually reassessed against fresh issuer checks and dated expectations; House passage, reliable labor reporting, yields near5% and final implementation risk considered. Wording retained only where still supported."
+    },
+    {
+      "id": "2027-01-14-PPI",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.bls.gov/schedule/2027/01_sched_list.htm",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-18/"
+      ],
+      "decision": "Individually reassessed against fresh issuer checks and dated expectations; House passage, reliable labor reporting, yields near5% and final implementation risk considered. Wording retained only where still supported."
+    },
+    {
+      "id": "2027-01-15-IND PROD",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://www.federalreserve.gov/releases/g17/",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-10/",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/"
+      ],
+      "decision": "Individually reassessed against fresh issuer checks and dated expectations; House passage, reliable labor reporting, yields near5% and final implementation risk considered. Wording retained only where still supported."
+    },
+    {
+      "id": "2027-01-15-OPEX",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.optionseducation.org/referencelibrary/expiration-calendar",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-18/",
+        "https://docs.house.gov/billsthisweek/20261221/ROS26J83.pdf"
+      ],
+      "decision": "Individually reassessed against fresh issuer checks and dated expectations; House passage, reliable labor reporting, yields near5% and final implementation risk considered. Wording retained only where still supported."
+    },
+    {
+      "id": "2027-01-15-Retail",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://www.census.gov/retail/release_schedule.html",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/",
+        "https://www.investing.com/news/economic-indicators/us-consumer-sentiment-improves-in-december-5095300"
+      ],
+      "decision": "Individually reassessed against fresh issuer checks and dated expectations; House passage, reliable labor reporting, yields near5% and final implementation risk considered. Wording retained only where still supported."
+    },
+    {
+      "id": "2027-01-18-MLK CLOSE",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://www.nasdaq.com/market-activity/stock-market-holiday-schedule",
+        "https://www.nasdaq.com/market-activity/stock-market-holiday-schedule"
+      ],
+      "decision": "Individually reassessed against fresh issuer checks and dated expectations; House passage, reliable labor reporting, yields near5% and final implementation risk considered. Wording retained only where still supported."
+    },
+    {
+      "id": "2027-01-19-BIS ENTITY SAVINGS",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://public-inspection.federalregister.gov/2026-26009.pdf",
+        "https://docs.house.gov/billsthisweek/20261221/ROS26J83.pdf",
+        "https://clerk.house.gov/Votes/2026382?Page=1"
+      ],
+      "decision": "Individually reassessed against fresh issuer checks and dated expectations; House passage, reliable labor reporting, yields near5% and final implementation risk considered. Wording retained only where still supported."
+    },
+    {
+      "id": "2027-01-20-UST 20Y",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://home.treasury.gov/system/files/221/Tentative-Auction-Schedule.pdf",
+        "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?%3Bfield_tdr_date_value=2025&page=29&type=daily_treasury_yield_curve",
+        "https://www.fidelity.com/news/article/us-markets/202612181456RTRSNEWSCOMBINED_L2N47T0MN_1"
+      ],
+      "decision": "Individually reassessed against fresh issuer checks and dated expectations; House passage, reliable labor reporting, yields near5% and final implementation risk considered. Wording retained only where still supported."
+    },
+    {
+      "id": "2027-01-21-CLAIMS",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://oui.doleta.gov/unemploy/claims_arch.asp",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/",
+        "https://www.investing.com/news/economic-indicators/us-consumer-sentiment-improves-in-december-5095300"
+      ],
+      "decision": "Individually reassessed against fresh issuer checks and dated expectations; House passage, reliable labor reporting, yields near5% and final implementation risk considered. Wording retained only where still supported."
+    },
+    {
+      "id": "2027-01-21-UST 10Y TIPS",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://home.treasury.gov/system/files/221/Tentative-Auction-Schedule.pdf",
+        "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?%3Bfield_tdr_date_value=2025&page=29&type=daily_treasury_yield_curve",
+        "https://www.fidelity.com/news/article/us-markets/202612181456RTRSNEWSCOMBINED_L2N47T0MN_1"
+      ],
+      "decision": "Individually reassessed against fresh issuer checks and dated expectations; House passage, reliable labor reporting, yields near5% and final implementation risk considered. Wording retained only where still supported."
+    },
+    {
+      "id": "2027-01-22-BOJ",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "expects"
+      ],
+      "evidence": [
+        "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm",
+        "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm",
+        "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf"
+      ],
+      "decision": "Individually reassessed against fresh issuer checks and dated expectations; House passage, reliable labor reporting, yields near5% and final implementation risk considered. Wording retained only where still supported."
+    },
+    {
+      "id": "2027-01-22-FLASH PMI",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://www.cmegroup.com/education/events/econoday/712540",
+        "https://www.reuters.com/business/us-business-activity-slows-sharply-factory-output-contracts-survey-shows-2026-12-16/",
+        "https://www.fxempire.com/tools/economic-calendar/united-states/composite-pmi"
+      ],
+      "decision": "Individually reassessed against fresh issuer checks and dated expectations; House passage, reliable labor reporting, yields near5% and final implementation risk considered. Wording retained only where still supported."
+    },
+    {
+      "id": "2027-01-25-301 HEARING",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://www.ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-makes-determinations-and-proposes-actions-14-section-301-investigations-relating-structural",
+        "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-bolsters-united-states-economic-relationship-with-vietnam-in-historic-trade-deal-strengthening-american-workers/",
+        "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/ambassador-greer-issues-statement-us-india-bilateral-trade-agreement"
+      ],
+      "decision": "Individually reassessed against fresh issuer checks and dated expectations; House passage, reliable labor reporting, yields near5% and final implementation risk considered. Wording retained only where still supported."
+    },
+    {
+      "id": "2027-01-26-BOJ MINUTES",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf",
+        "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf"
+      ],
+      "decision": "Individually reassessed against fresh issuer checks and dated expectations; House passage, reliable labor reporting, yields near5% and final implementation risk considered. Wording retained only where still supported."
+    },
+    {
+      "id": "2027-01-26-FOMC 1",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+        "https://www.federalreserve.gov/newsevents/speech/bowman20261216a.htm",
+        "https://www.aol.com/articles/feds-hammack-says-few-more-124301000.html"
+      ],
+      "decision": "Individually reassessed against fresh issuer checks and dated expectations; House passage, reliable labor reporting, yields near5% and final implementation risk considered. Wording retained only where still supported."
+    },
+    {
+      "id": "2026-11-27-CHINA DUAL USE",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://www.mofcom.gov.cn/zcfb/dwmygl/art/2026/art_1bb17d2be5de433283d33f213f0824ef.html",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-10/",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/"
+      ],
+      "decision": "Individually reassessed against fresh issuer checks and dated expectations; House passage, reliable labor reporting, yields near5% and final implementation risk considered. Wording retained only where still supported."
+    },
+    {
+      "id": "2027-01-27-FED",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "expects"
+      ],
+      "evidence": [
+        "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-21/",
+        "https://www.reuters.com/world/india/gold-steadies-markets-await-us-inflation-data-rate-clues-2026-12-22/"
+      ],
+      "decision": "Individually reassessed against fresh issuer checks and dated expectations; House passage, reliable labor reporting, yields near5% and final implementation risk considered. Wording retained only where still supported."
+    },
+    {
+      "id": "2027-01-28-CLAIMS",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://oui.doleta.gov/unemploy/claims_arch.asp",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/",
+        "https://www.investing.com/news/economic-indicators/us-consumer-sentiment-improves-in-december-5095300"
+      ],
+      "decision": "Individually reassessed against fresh issuer checks and dated expectations; House passage, reliable labor reporting, yields near5% and final implementation risk considered. Wording retained only where still supported."
+    },
+    {
+      "id": "2027-01-28-GDP",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://www.bea.gov/news/schedule/next-year",
+        "https://www.bea.gov/news/next-year",
+        "https://www.atlantafed.org/research-and-data/data/gdpnow/current-and-past-gdpnow-commentaries"
+      ],
+      "decision": "Individually reassessed against fresh issuer checks and dated expectations; House passage, reliable labor reporting, yields near5% and final implementation risk considered. Wording retained only where still supported."
+    },
+    {
+      "id": "2027-01-28-PCE",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.bea.gov/news/schedule/next-year",
+        "https://www.investing.com/news/economic-indicators/us-consumer-sentiment-improves-in-december-5095300",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-18/"
+      ],
+      "decision": "Individually reassessed against fresh issuer checks and dated expectations; House passage, reliable labor reporting, yields near5% and final implementation risk considered. Wording retained only where still supported."
+    },
+    {
+      "id": "2027-01-28-UST 7Y",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://home.treasury.gov/system/files/221/Tentative-Auction-Schedule.pdf",
+        "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?%3Bfield_tdr_date_value=2025&page=29&type=daily_treasury_yield_curve",
+        "https://www.fidelity.com/news/article/us-markets/202612181456RTRSNEWSCOMBINED_L2N47T0MN_1"
+      ],
+      "decision": "Individually reassessed against fresh issuer checks and dated expectations; House passage, reliable labor reporting, yields near5% and final implementation risk considered. Wording retained only where still supported."
+    },
+    {
+      "id": "2027-01-29-ECI",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://www.bls.gov/schedule/news_release/eci.htm",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-10/",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/"
+      ],
+      "decision": "Individually reassessed against fresh issuer checks and dated expectations; House passage, reliable labor reporting, yields near5% and final implementation risk considered. Wording retained only where still supported."
+    },
+    {
+      "id": "2027-02-01-ISM MFG",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-10/",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/"
+      ],
+      "decision": "Individually reassessed against fresh issuer checks and dated expectations; House passage, reliable labor reporting, yields near5% and final implementation risk considered. Wording retained only where still supported."
+    },
+    {
+      "id": "2027-02-02-JOLTS",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://www.bls.gov/schedule/2027/02_sched_list.htm",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-10/",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/"
+      ],
+      "decision": "Individually reassessed against fresh issuer checks and dated expectations; House passage, reliable labor reporting, yields near5% and final implementation risk considered. Wording retained only where still supported."
+    },
+    {
+      "id": "2027-02-03-ADP",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://adpemploymentreport.com/Default.aspx",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-10/",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/"
+      ],
+      "decision": "Individually reassessed against fresh issuer checks and dated expectations; House passage, reliable labor reporting, yields near5% and final implementation risk considered. Wording retained only where still supported."
+    },
+    {
+      "id": "2027-02-03-ISM SERVICES",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-10/",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/"
+      ],
+      "decision": "Individually reassessed against fresh issuer checks and dated expectations; House passage, reliable labor reporting, yields near5% and final implementation risk considered. Wording retained only where still supported."
+    },
+    {
+      "id": "2027-02-03-TREASURY REFUNDING",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://home.treasury.gov/news/press-releases/sb0678/",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/",
+        "https://www.federalreserve.gov/data/scoos/scoos-202612.htm"
+      ],
+      "decision": "Individually reassessed against fresh issuer checks and dated expectations; House passage, reliable labor reporting, yields near5% and final implementation risk considered. Wording retained only where still supported."
+    },
+    {
+      "id": "2027-02-04-BOE",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2027/february-2027",
+        "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026?type=content",
+        "https://www.brecorder.com/news/amp/40454180"
+      ],
+      "decision": "Individually reassessed against fresh issuer checks and dated expectations; House passage, reliable labor reporting, yields near5% and final implementation risk considered. Wording retained only where still supported."
+    },
+    {
+      "id": "2027-02-04-CLAIMS",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://oui.doleta.gov/unemploy/claims_arch.asp",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/",
+        "https://www.investing.com/news/economic-indicators/us-consumer-sentiment-improves-in-december-5095300"
+      ],
+      "decision": "Individually reassessed against fresh issuer checks and dated expectations; House passage, reliable labor reporting, yields near5% and final implementation risk considered. Wording retained only where still supported."
+    },
+    {
+      "id": "2027-02-04-ECB",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html",
+        "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+        "https://www.reuters.com/markets/europe/boe-rate-pause-ecb-hike-open-door-possible-policy-divergence-fed-2026-12-17/"
+      ],
+      "decision": "Individually reassessed against fresh issuer checks and dated expectations; House passage, reliable labor reporting, yields near5% and final implementation risk considered. Wording retained only where still supported."
+    },
+    {
+      "id": "2027-02-04-PRODUCTIVITY",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://www.bls.gov/schedule/2027/02_sched_list.htm",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-10/",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/"
+      ],
+      "decision": "Individually reassessed against fresh issuer checks and dated expectations; House passage, reliable labor reporting, yields near5% and final implementation risk considered. Wording retained only where still supported."
+    },
+    {
+      "id": "2027-02-05-JOBS",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://www.bls.gov/schedule/2027/02_sched_list.htm",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/",
+        "https://www.investing.com/news/economic-indicators/us-consumer-sentiment-improves-in-december-5095300"
+      ],
+      "decision": "Individually reassessed against fresh issuer checks and dated expectations; House passage, reliable labor reporting, yields near5% and final implementation risk considered. Wording retained only where still supported."
+    },
+    {
+      "id": "2027-02-08-ECB PRESIDENT START",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://www.consilium.europa.eu/en/press/press-releases/2026/12/16/pablo-hernandez-de-cos-appointed-president-of-the-european-central-bank/",
+        "https://www.consilium.europa.eu/en/press/press-releases/2026/12/16/pablo-hernandez-de-cos-appointed-president-of-the-european-central-bank/",
+        "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202602853"
+      ],
+      "decision": "Individually reassessed against fresh issuer checks and dated expectations; House passage, reliable labor reporting, yields near5% and final implementation risk considered. Wording retained only where still supported."
+    },
+    {
+      "id": "2027-02-09-CYBER FUNDING REVIEW",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/",
+        "https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/"
+      ],
+      "decision": "Individually reassessed against fresh issuer checks and dated expectations; House passage, reliable labor reporting, yields near5% and final implementation risk considered. Wording retained only where still supported."
+    },
+    {
+      "id": "2027-02-10-UST 10Y",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://home.treasury.gov/system/files/221/Tentative-Auction-Schedule.pdf",
+        "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?%3Bfield_tdr_date_value=2025&page=29&type=daily_treasury_yield_curve",
+        "https://www.fidelity.com/news/article/us-markets/202612181456RTRSNEWSCOMBINED_L2N47T0MN_1"
+      ],
+      "decision": "Individually reassessed against fresh issuer checks and dated expectations; House passage, reliable labor reporting, yields near5% and final implementation risk considered. Wording retained only where still supported."
+    },
+    {
+      "id": "2027-02-11-CPI",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.bls.gov/schedule/2027/02_sched_list.htm",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-18/"
+      ],
+      "decision": "Individually reassessed against fresh issuer checks and dated expectations; House passage, reliable labor reporting, yields near5% and final implementation risk considered. Wording retained only where still supported."
+    },
+    {
+      "id": "2027-02-11-TSMC Sales",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://investor.tsmc.com/english/financial-calendar",
+        "https://docs.house.gov/billsthisweek/20261221/ROS26J83.pdf",
+        "https://www.reuters.com/world/us-house-vote-sweeping-chips-export-control-legislation-2026-12-21/"
+      ],
+      "decision": "Individually reassessed against fresh issuer checks and dated expectations; House passage, reliable labor reporting, yields near5% and final implementation risk considered. Wording retained only where still supported."
+    },
+    {
+      "id": "2027-02-11-UST 30Y",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://home.treasury.gov/system/files/221/Tentative-Auction-Schedule.pdf",
+        "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?%3Bfield_tdr_date_value=2025&page=29&type=daily_treasury_yield_curve",
+        "https://www.fidelity.com/news/article/us-markets/202612181456RTRSNEWSCOMBINED_L2N47T0MN_1"
+      ],
+      "decision": "Individually reassessed against fresh issuer checks and dated expectations; House passage, reliable labor reporting, yields near5% and final implementation risk considered. Wording retained only where still supported."
+    },
+    {
+      "id": "2027-02-12-PPI",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.bls.gov/schedule/2027/02_sched_list.htm",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-18/"
+      ],
+      "decision": "Individually reassessed against fresh issuer checks and dated expectations; House passage, reliable labor reporting, yields near5% and final implementation risk considered. Wording retained only where still supported."
+    },
+    {
+      "id": "2027-02-15-PRESIDENTS CLOSE",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://www.nasdaq.com/market-activity/stock-market-holiday-schedule",
+        "https://www.nasdaq.com/market-activity/stock-market-holiday-schedule"
+      ],
+      "decision": "Individually reassessed against fresh issuer checks and dated expectations; House passage, reliable labor reporting, yields near5% and final implementation risk considered. Wording retained only where still supported."
+    },
+    {
+      "id": "2027-02-16-BIS QUANTUM COMMENTS",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://www.federalregister.gov/documents/2026/12/15/2026-25447/implementation-of-certain-controls-on-critical-quantum-and-semiconductor-technologies",
+        "https://www.federalregister.gov/documents/2026/12/15/2026-25447/implementation-of-certain-controls-on-critical-quantum-and-semiconductor-technologies"
+      ],
+      "decision": "Individually reassessed against fresh issuer checks and dated expectations; House passage, reliable labor reporting, yields near5% and final implementation risk considered. Wording retained only where still supported."
+    },
+    {
+      "id": "2027-02-17-BIS REMOTE AUTH",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://media.bis.gov/media/documents/faq-12.1.2026.pdf",
+        "https://docs.house.gov/billsthisweek/20261221/ROS26J83.pdf",
+        "https://clerk.house.gov/Votes/2026382?Page=1"
+      ],
+      "decision": "Individually reassessed against fresh issuer checks and dated expectations; House passage, reliable labor reporting, yields near5% and final implementation risk considered. Wording retained only where still supported."
+    },
+    {
+      "id": "2027-02-17-IND PROD",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://www.federalreserve.gov/releases/g17/",
+        "https://www.federalreserve.gov/releases/g17/",
+        "https://www.federalreserve.gov/releases/g17/Current/"
+      ],
+      "decision": "Individually reassessed against fresh issuer checks and dated expectations; House passage, reliable labor reporting, yields near5% and final implementation risk considered. Wording retained only where still supported."
+    },
+    {
+      "id": "2027-02-17-Retail",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://www.census.gov/retail/release_schedule.html",
+        "https://www.census.gov/retail/marts/www/marts_current.pdf",
+        "https://www.investing.com/news/economic-indicators/us-consumer-sentiment-improves-in-december-5095300"
+      ],
+      "decision": "Individually reassessed against fresh issuer checks and dated expectations; House passage, reliable labor reporting, yields near5% and final implementation risk considered. Wording retained only where still supported."
+    },
+    {
+      "id": "2027-02-17-UST 20Y",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://home.treasury.gov/system/files/221/Tentative-Auction-Schedule.pdf",
+        "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?%3Bfield_tdr_date_value=2025&page=29&type=daily_treasury_yield_curve",
+        "https://www.fidelity.com/news/article/us-markets/202612181456RTRSNEWSCOMBINED_L2N47T0MN_1"
+      ],
+      "decision": "Individually reassessed against fresh issuer checks and dated expectations; House passage, reliable labor reporting, yields near5% and final implementation risk considered. Wording retained only where still supported."
+    },
+    {
+      "id": "2027-02-18-UST 30Y TIPS",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://home.treasury.gov/system/files/221/Tentative-Auction-Schedule.pdf",
+        "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?%3Bfield_tdr_date_value=2025&page=29&type=daily_treasury_yield_curve",
+        "https://www.fidelity.com/news/article/us-markets/202612181456RTRSNEWSCOMBINED_L2N47T0MN_1"
+      ],
+      "decision": "Individually reassessed against fresh issuer checks and dated expectations; House passage, reliable labor reporting, yields near5% and final implementation risk considered. Wording retained only where still supported."
+    },
+    {
+      "id": "2027-02-19-OPEX",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.optionseducation.org/getmedia/210094f5-fac1-48e2-a148-74c52d8ea628/2027-Expiration-Calendar.pdf?ext=.pdf",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-18/",
+        "https://docs.house.gov/billsthisweek/20261221/ROS26J83.pdf"
+      ],
+      "decision": "Individually reassessed against fresh issuer checks and dated expectations; House passage, reliable labor reporting, yields near5% and final implementation risk considered. Wording retained only where still supported."
+    },
+    {
+      "id": "2027-02-25-GDP",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://www.bea.gov/news/schedule/next-year",
+        "https://www.bea.gov/news/next-year",
+        "https://www.atlantafed.org/research-and-data/data/gdpnow/current-and-past-gdpnow-commentaries"
+      ],
+      "decision": "Individually reassessed against fresh issuer checks and dated expectations; House passage, reliable labor reporting, yields near5% and final implementation risk considered. Wording retained only where still supported."
+    },
+    {
+      "id": "2027-02-25-PCE",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.bea.gov/news/schedule/next-year",
+        "https://www.investing.com/news/economic-indicators/us-consumer-sentiment-improves-in-december-5095300",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-18/"
+      ],
+      "decision": "Individually reassessed against fresh issuer checks and dated expectations; House passage, reliable labor reporting, yields near5% and final implementation risk considered. Wording retained only where still supported."
+    },
+    {
+      "id": "2027-02-25-UST 7Y",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://home.treasury.gov/system/files/221/Tentative-Auction-Schedule.pdf",
+        "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?%3Bfield_tdr_date_value=2025&page=29&type=daily_treasury_yield_curve",
+        "https://www.fidelity.com/news/article/us-markets/202612181456RTRSNEWSCOMBINED_L2N47T0MN_1"
+      ],
+      "decision": "Individually reassessed against fresh issuer checks and dated expectations; House passage, reliable labor reporting, yields near5% and final implementation risk considered. Wording retained only where still supported."
+    },
+    {
+      "id": "2027-03-01-ISM MFG",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-10/",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/"
+      ],
+      "decision": "Individually reassessed against fresh issuer checks and dated expectations; House passage, reliable labor reporting, yields near5% and final implementation risk considered. Wording retained only where still supported."
+    },
+    {
+      "id": "2027-03-03-ISM SERVICES",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-10/",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/"
+      ],
+      "decision": "Individually reassessed against fresh issuer checks and dated expectations; House passage, reliable labor reporting, yields near5% and final implementation risk considered. Wording retained only where still supported."
+    },
+    {
+      "id": "2027-03-04-PRODUCTIVITY",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://www.bls.gov/schedule/2027/03_sched_list.htm",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-10/",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/"
+      ],
+      "decision": "Individually reassessed against fresh issuer checks and dated expectations; House passage, reliable labor reporting, yields near5% and final implementation risk considered. Wording retained only where still supported."
+    },
+    {
+      "id": "2027-03-05-JOBS",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://www.bls.gov/schedule/2027/03_sched_list.htm",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/",
+        "https://www.investing.com/news/economic-indicators/us-consumer-sentiment-improves-in-december-5095300"
+      ],
+      "decision": "Individually reassessed against fresh issuer checks and dated expectations; House passage, reliable labor reporting, yields near5% and final implementation risk considered. Wording retained only where still supported."
+    },
+    {
+      "id": "2027-03-09-JOLTS",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://www.bls.gov/schedule/2027/03_sched_list.htm",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-10/",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/"
+      ],
+      "decision": "Individually reassessed against fresh issuer checks and dated expectations; House passage, reliable labor reporting, yields near5% and final implementation risk considered. Wording retained only where still supported."
+    },
+    {
+      "id": "2027-03-10-CPI",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.bls.gov/schedule/2027/03_sched_list.htm",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-18/"
+      ],
+      "decision": "Individually reassessed against fresh issuer checks and dated expectations; House passage, reliable labor reporting, yields near5% and final implementation risk considered. Wording retained only where still supported."
+    },
+    {
+      "id": "2027-03-10-TSMC Sales",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://investor.tsmc.com/english/financial-calendar",
+        "https://docs.house.gov/billsthisweek/20261221/ROS26J83.pdf",
+        "https://www.reuters.com/world/us-house-vote-sweeping-chips-export-control-legislation-2026-12-21/"
+      ],
+      "decision": "Individually reassessed against fresh issuer checks and dated expectations; House passage, reliable labor reporting, yields near5% and final implementation risk considered. Wording retained only where still supported."
+    },
+    {
+      "id": "2027-03-10-UST 10Y",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://home.treasury.gov/system/files/221/Tentative-Auction-Schedule.pdf",
+        "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?%3Bfield_tdr_date_value=2025&page=29&type=daily_treasury_yield_curve",
+        "https://www.fidelity.com/news/article/us-markets/202612181456RTRSNEWSCOMBINED_L2N47T0MN_1"
+      ],
+      "decision": "Individually reassessed against fresh issuer checks and dated expectations; House passage, reliable labor reporting, yields near5% and final implementation risk considered. Wording retained only where still supported."
+    },
+    {
+      "id": "2027-03-11-CYBER ZERO TRUST PLAN",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/",
+        "https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/"
+      ],
+      "decision": "Individually reassessed against fresh issuer checks and dated expectations; House passage, reliable labor reporting, yields near5% and final implementation risk considered. Wording retained only where still supported."
+    },
+    {
+      "id": "2027-03-11-UST 30Y",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://home.treasury.gov/system/files/221/Tentative-Auction-Schedule.pdf",
+        "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?%3Bfield_tdr_date_value=2025&page=29&type=daily_treasury_yield_curve",
+        "https://www.fidelity.com/news/article/us-markets/202612181456RTRSNEWSCOMBINED_L2N47T0MN_1"
+      ],
+      "decision": "Individually reassessed against fresh issuer checks and dated expectations; House passage, reliable labor reporting, yields near5% and final implementation risk considered. Wording retained only where still supported."
+    },
+    {
+      "id": "2027-03-12-PPI",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.bls.gov/schedule/2027/03_sched_list.htm",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-18/"
+      ],
+      "decision": "Individually reassessed against fresh issuer checks and dated expectations; House passage, reliable labor reporting, yields near5% and final implementation risk considered. Wording retained only where still supported."
+    },
+    {
+      "id": "2027-03-15-IND PROD",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://www.federalreserve.gov/releases/g17/",
+        "https://www.federalreserve.gov/releases/g17/",
+        "https://www.federalreserve.gov/releases/g17/Current/"
+      ],
+      "decision": "Individually reassessed against fresh issuer checks and dated expectations; House passage, reliable labor reporting, yields near5% and final implementation risk considered. Wording retained only where still supported."
+    },
+    {
+      "id": "2027-03-16-FOMC 1",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+        "https://www.federalreserve.gov/newsevents/speech/bowman20261216a.htm",
+        "https://www.aol.com/articles/feds-hammack-says-few-more-124301000.html"
+      ],
+      "decision": "Individually reassessed against fresh issuer checks and dated expectations; House passage, reliable labor reporting, yields near5% and final implementation risk considered. Wording retained only where still supported."
+    },
+    {
+      "id": "2027-03-16-Retail",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://www.census.gov/retail/release_schedule.html",
+        "https://www.census.gov/retail/marts/www/marts_current.pdf",
+        "https://www.investing.com/news/economic-indicators/us-consumer-sentiment-improves-in-december-5095300"
+      ],
+      "decision": "Individually reassessed against fresh issuer checks and dated expectations; House passage, reliable labor reporting, yields near5% and final implementation risk considered. Wording retained only where still supported."
+    },
+    {
+      "id": "2027-03-16-UST 20Y",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://home.treasury.gov/system/files/221/Tentative-Auction-Schedule.pdf",
+        "https://home.treasury.gov/system/files/221/Tentative-Auction-Schedule.pdf"
+      ],
+      "decision": "Individually reassessed against fresh issuer checks and dated expectations; House passage, reliable labor reporting, yields near5% and final implementation risk considered. Wording retained only where still supported."
+    },
+    {
+      "id": "2027-03-17-FED",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "expects"
+      ],
+      "evidence": [
+        "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+        "https://en.sedaily.com/world/2026/12/18/fed-officials-say-ai-driven-inflation-outweighs-tariff",
+        "https://www.reuters.com/world/india/gold-steadies-markets-await-us-inflation-data-rate-clues-2026-12-22/"
+      ],
+      "decision": "Individually reassessed against fresh issuer checks and dated expectations; House passage, reliable labor reporting, yields near5% and final implementation risk considered. Wording retained only where still supported."
+    },
+    {
+      "id": "2027-03-18-BOJ",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "expects"
+      ],
+      "evidence": [
+        "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm",
+        "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm",
+        "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf"
+      ],
+      "decision": "Individually reassessed against fresh issuer checks and dated expectations; House passage, reliable labor reporting, yields near5% and final implementation risk considered. Wording retained only where still supported."
+    },
+    {
+      "id": "2027-03-18-ECB",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html",
+        "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html",
+        "https://www.reuters.com/markets/europe/boe-rate-pause-ecb-hike-open-door-possible-policy-divergence-fed-2026-12-17/"
+      ],
+      "decision": "Individually reassessed against fresh issuer checks and dated expectations; House passage, reliable labor reporting, yields near5% and final implementation risk considered. Wording retained only where still supported."
+    },
+    {
+      "id": "2027-03-18-UST 10Y TIPS",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://home.treasury.gov/system/files/221/Tentative-Auction-Schedule.pdf",
+        "https://home.treasury.gov/system/files/221/Tentative-Auction-Schedule.pdf"
+      ],
+      "decision": "Individually reassessed against fresh issuer checks and dated expectations; House passage, reliable labor reporting, yields near5% and final implementation risk considered. Wording retained only where still supported."
+    },
+    {
+      "id": "2027-03-19-EU REFINED PRODUCTS",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://eur-lex.europa.eu/eli/reg/2026/2846/oj/eng",
+        "https://eur-lex.europa.eu/eli/reg/2026/2846/oj/eng",
+        "https://regelex.com/legislation/32026R2846"
+      ],
+      "decision": "Individually reassessed against fresh issuer checks and dated expectations; House passage, reliable labor reporting, yields near5% and final implementation risk considered. Wording retained only where still supported."
+    },
+    {
+      "id": "2027-03-19-EU TANKER INSURANCE",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [],
+      "evidence": [
+        "https://eur-lex.europa.eu/eli/reg/2026/2846/oj/eng",
+        "https://eur-lex.europa.eu/eli/reg/2026/2846/oj/eng",
+        "https://regelex.com/legislation/32026R2846"
+      ],
+      "decision": "Individually reassessed against fresh issuer checks and dated expectations; House passage, reliable labor reporting, yields near5% and final implementation risk considered. Wording retained only where still supported."
+    },
+    {
+      "id": "2027-03-19-OPEX",
+      "fieldsReviewed": [
+        "expects",
+        "positive",
+        "negative"
+      ],
+      "changedFields": [
+        "positive",
+        "negative"
+      ],
+      "evidence": [
+        "https://www.nasdaq.com/docs/2027-trading-calendar",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-18/",
+        "https://docs.house.gov/billsthisweek/20261221/ROS26J83.pdf"
+      ],
+      "decision": "Individually reassessed against fresh issuer checks and dated expectations; House passage, reliable labor reporting, yields near5% and final implementation risk considered. Wording retained only where still supported."
+    }
+  ]
+}
