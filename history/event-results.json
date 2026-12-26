@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "lastUpdated": "2026-12-25",
+  "lastUpdated": "2026-12-26",
   "datasetPurpose": "Append-only event outcomes for historical analysis and forecast calibration. Existing records should be corrected with an audit note, never silently overwritten. QQQ 15m and 1h measure price changes at exact release windows when available.",
   "analysisFields": {
     "eventKey": "Stable recurring event family used to compare like-for-like releases",
@@ -5445,6 +5445,61 @@
       "surpriseDirection": "unassessed",
       "nasdaqReactionDirection": "unverified",
       "dominantDriver": "treasury-7y-note-auction-2027-march",
+      "confounders": []
+    },
+    "2026-12-28-UST 2Y": {
+      "eventDate": "2026-12-28",
+      "eventKey": "treasury-2y-note-auction-december-2026",
+      "eventType": "Rates",
+      "importance": "High",
+      "timeET": "headline-driven",
+      "surpriseDirection": "unassessed",
+      "nasdaqReactionDirection": "unverified",
+      "dominantDriver": "treasury-2y-note-auction-december-2026",
+      "confounders": []
+    },
+    "2026-12-28-UST 5Y": {
+      "eventDate": "2026-12-28",
+      "eventKey": "treasury-5y-note-auction-december-2026",
+      "eventType": "Rates",
+      "importance": "High",
+      "timeET": "headline-driven",
+      "surpriseDirection": "unassessed",
+      "nasdaqReactionDirection": "unverified",
+      "dominantDriver": "treasury-5y-note-auction-december-2026",
+      "confounders": []
+    },
+    "2026-12-30-UKRAINE NEW YEAR TRUCE": {
+      "eventDate": "2026-12-30",
+      "eventKey": "ukraine-new-year-holiday-ceasefire-2027",
+      "eventType": "Political",
+      "importance": "High",
+      "timeET": "16:01",
+      "surpriseDirection": "unassessed",
+      "nasdaqReactionDirection": "unverified",
+      "dominantDriver": "ukraine-new-year-holiday-ceasefire-2027",
+      "confounders": []
+    },
+    "2027-01-05-UKRAINE ORTHODOX TRUCE": {
+      "eventDate": "2027-01-05",
+      "eventKey": "ukraine-orthodox-christmas-holiday-ceasefire-2027",
+      "eventType": "Political",
+      "importance": "High",
+      "timeET": "16:01",
+      "surpriseDirection": "unassessed",
+      "nasdaqReactionDirection": "unverified",
+      "dominantDriver": "ukraine-orthodox-christmas-holiday-ceasefire-2027",
+      "confounders": []
+    },
+    "2027-03-26-GOOD FRIDAY CLOSE": {
+      "eventDate": "2027-03-26",
+      "eventKey": "nasdaq-good-friday-closure-2027",
+      "eventType": "Market",
+      "importance": "High",
+      "timeET": "headline-driven",
+      "surpriseDirection": "unassessed",
+      "nasdaqReactionDirection": "unverified",
+      "dominantDriver": "nasdaq-good-friday-closure-2027",
       "confounders": []
     }
   },
@@ -89555,16 +89610,13 @@
       },
       "missingFields": {
         "previous": {
-          "status": "source-unavailable",
-          "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
+          "status": "awaiting-verification"
         },
         "actual": {
-          "status": "source-unavailable",
-          "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
+          "status": "awaiting-verification"
         },
         "surprise": {
-          "status": "source-unavailable",
-          "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
+          "status": "awaiting-verification"
         }
       },
       "captureAttemptAt": "2026-12-25T22:55:58.428Z"
@@ -94462,16 +94514,13 @@
       "sourceUrl": null,
       "missingFields": {
         "previous": {
-          "status": "source-unavailable",
-          "reason": "Official source HTTP 403; MarketWatch HTTP 401"
+          "status": "awaiting-verification"
         },
         "actual": {
-          "status": "source-unavailable",
-          "reason": "Official source HTTP 403; MarketWatch HTTP 401"
+          "status": "awaiting-verification"
         },
         "surprise": {
-          "status": "source-unavailable",
-          "reason": "Official source HTTP 403; MarketWatch HTTP 401"
+          "status": "awaiting-verification"
         }
       },
       "indexLevels": {
@@ -95767,13 +95816,16 @@
       "sourceUrl": null,
       "missingFields": {
         "previous": {
-          "status": "awaiting-verification"
+          "status": "source-unavailable",
+          "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
         },
         "actual": {
-          "status": "awaiting-verification"
+          "status": "source-unavailable",
+          "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
         },
         "surprise": {
-          "status": "awaiting-verification"
+          "status": "source-unavailable",
+          "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
         }
       },
       "indexLevels": {
@@ -95836,7 +95888,7 @@
           "dayClose": "captured",
           "at15": "captured",
           "at60": "captured",
-          "checkedAt": "2026-12-11T05:07:15.987Z",
+          "checkedAt": "2026-12-26T08:40:22.145Z",
           "minuteRetryAt": "2026-11-26T20:56:51.566Z"
         },
         "sox": {
@@ -95844,14 +95896,14 @@
           "dayClose": "captured",
           "at15": "captured",
           "at60": "captured",
-          "checkedAt": "2026-12-11T05:07:15.987Z",
+          "checkedAt": "2026-12-26T08:40:22.145Z",
           "minuteRetryAt": "2026-11-26T20:56:51.566Z"
         }
       },
-      "captureAttemptAt": "2026-12-11T05:07:15.987Z",
+      "captureAttemptAt": "2026-12-26T08:40:22.145Z",
       "outcomeStatus": "awaiting-verification",
       "outcomeError": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401",
-      "outcomeRetryAt": "2026-12-11T05:37:15.987Z"
+      "outcomeRetryAt": "2026-12-26T09:10:22.145Z"
     },
     {
       "eventId": "2026-12-08-UST 10Y",
@@ -95959,13 +96011,16 @@
       "sourceUrl": null,
       "missingFields": {
         "previous": {
-          "status": "awaiting-verification"
+          "status": "source-unavailable",
+          "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
         },
         "actual": {
-          "status": "awaiting-verification"
+          "status": "source-unavailable",
+          "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
         },
         "surprise": {
-          "status": "awaiting-verification"
+          "status": "source-unavailable",
+          "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
         }
       },
       "indexLevels": {
@@ -95974,56 +96029,76 @@
             "date": "2026-12-09",
             "value": 24063.38192114265
           },
-          "beforeRelease": null,
-          "at15": null,
-          "at60": null,
-          "dayClose": null,
+          "beforeRelease": {
+            "minuteET": "12:59",
+            "close": 23490.84462523454
+          },
+          "at15": {
+            "minuteET": "13:14",
+            "close": 23439.70502494979
+          },
+          "at60": {
+            "minuteET": "13:59",
+            "close": 23419.29636668971
+          },
+          "dayClose": {
+            "date": "2026-12-10",
+            "value": 23334.33906169548
+          },
           "sourceUrl": "https://massive.com/docs/rest/indices/aggregates/custom-bars",
           "releaseTimeET": "13:00",
           "releaseLabel": "treasury-30y-auction",
-          "intradayStatus": "plan-not-authorized"
+          "intradayStatus": "measured"
         },
         "sox": {
           "priorClose": {
             "date": "2026-12-09",
             "value": 9228.14413159403
           },
-          "beforeRelease": null,
-          "at15": null,
-          "at60": null,
-          "dayClose": null,
+          "beforeRelease": {
+            "minuteET": "12:59",
+            "close": 8936.13009480348
+          },
+          "at15": {
+            "minuteET": "13:14",
+            "close": 8887.76701205405
+          },
+          "at60": {
+            "minuteET": "13:59",
+            "close": 8878.31720848817
+          },
+          "dayClose": {
+            "date": "2026-12-10",
+            "value": 8794.9454120945
+          },
           "sourceUrl": "https://massive.com/docs/rest/indices/aggregates/custom-bars",
           "releaseTimeET": "13:00",
           "releaseLabel": "treasury-30y-auction",
-          "intradayStatus": "plan-not-authorized"
+          "intradayStatus": "measured"
         }
       },
       "capture": {
         "nasdaq": {
           "priorClose": "captured",
-          "dayClose": "missing",
-          "at15": "missing",
-          "at60": "missing",
-          "error": "HTTP 403",
-          "checkedAt": "2026-12-11T05:07:15.987Z",
-          "retryAt": "2026-12-11T05:22:15.987Z",
+          "dayClose": "captured",
+          "at15": "captured",
+          "at60": "captured",
+          "checkedAt": "2026-12-26T08:40:22.145Z",
           "minuteRetryAt": "2026-12-12T05:07:15.987Z"
         },
         "sox": {
           "priorClose": "captured",
-          "dayClose": "missing",
-          "at15": "missing",
-          "at60": "missing",
-          "error": "HTTP 403",
-          "checkedAt": "2026-12-11T05:07:15.987Z",
-          "retryAt": "2026-12-11T05:22:15.987Z",
+          "dayClose": "captured",
+          "at15": "captured",
+          "at60": "captured",
+          "checkedAt": "2026-12-26T08:40:22.145Z",
           "minuteRetryAt": "2026-12-12T05:07:15.987Z"
         }
       },
-      "captureAttemptAt": "2026-12-11T05:07:15.987Z",
+      "captureAttemptAt": "2026-12-26T08:40:22.145Z",
       "outcomeStatus": "awaiting-verification",
       "outcomeError": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401",
-      "outcomeRetryAt": "2026-12-11T05:37:15.987Z"
+      "outcomeRetryAt": "2026-12-26T09:10:22.145Z"
     },
     {
       "eventId": "2026-12-23-UST 20Y",
@@ -111110,16 +111185,13 @@
       "sourceUrl": null,
       "missingFields": {
         "previous": {
-          "status": "source-unavailable",
-          "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
+          "status": "awaiting-verification"
         },
         "actual": {
-          "status": "source-unavailable",
-          "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
+          "status": "awaiting-verification"
         },
         "surprise": {
-          "status": "source-unavailable",
-          "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
+          "status": "awaiting-verification"
         }
       },
       "earningsCrossAssets": {
@@ -114818,16 +114890,13 @@
       "sourceUrl": null,
       "missingFields": {
         "previous": {
-          "status": "source-unavailable",
-          "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
+          "status": "awaiting-verification"
         },
         "actual": {
-          "status": "source-unavailable",
-          "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
+          "status": "awaiting-verification"
         },
         "surprise": {
-          "status": "source-unavailable",
-          "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
+          "status": "awaiting-verification"
         }
       },
       "indexLevels": {
@@ -121938,13 +122007,16 @@
       "sourceUrl": null,
       "missingFields": {
         "previous": {
-          "status": "awaiting-verification"
+          "status": "source-unavailable",
+          "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
         },
         "actual": {
-          "status": "awaiting-verification"
+          "status": "source-unavailable",
+          "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
         },
         "surprise": {
-          "status": "awaiting-verification"
+          "status": "source-unavailable",
+          "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
         }
       },
       "earningsCrossAssets": {
@@ -124036,20 +124108,20 @@
           "dayClose": "captured",
           "at15": "outside-index-session",
           "at60": "outside-index-session",
-          "checkedAt": "2026-12-11T05:07:15.987Z"
+          "checkedAt": "2026-12-26T08:40:22.145Z"
         },
         "sox": {
           "priorClose": "captured",
           "dayClose": "captured",
           "at15": "outside-index-session",
           "at60": "outside-index-session",
-          "checkedAt": "2026-12-11T05:07:15.987Z"
+          "checkedAt": "2026-12-26T08:40:22.145Z"
         }
       },
-      "captureAttemptAt": "2026-12-11T05:07:15.987Z",
+      "captureAttemptAt": "2026-12-26T08:40:22.145Z",
       "outcomeStatus": "awaiting-verification",
       "outcomeError": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401",
-      "outcomeRetryAt": "2026-12-11T05:37:15.987Z"
+      "outcomeRetryAt": "2026-12-26T09:10:22.145Z"
     },
     {
       "eventId": "2026-10-28-KLAC Earnings",
@@ -132745,13 +132817,16 @@
       "sourceUrl": null,
       "missingFields": {
         "previous": {
-          "status": "awaiting-verification"
+          "status": "source-unavailable",
+          "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
         },
         "actual": {
-          "status": "awaiting-verification"
+          "status": "source-unavailable",
+          "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
         },
         "surprise": {
-          "status": "awaiting-verification"
+          "status": "source-unavailable",
+          "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
         }
       },
       "indexLevels": {
@@ -132790,22 +132865,22 @@
           "dayClose": "missing",
           "at15": "no-single-release-time",
           "at60": "no-single-release-time",
-          "checkedAt": "2026-12-10T16:52:51.571Z",
-          "retryAt": "2026-12-10T17:07:51.571Z"
+          "checkedAt": "2026-12-26T08:40:22.145Z",
+          "retryAt": "2026-12-26T08:55:22.145Z"
         },
         "sox": {
           "priorClose": "captured",
           "dayClose": "missing",
           "at15": "no-single-release-time",
           "at60": "no-single-release-time",
-          "checkedAt": "2026-12-10T16:52:51.571Z",
-          "retryAt": "2026-12-10T17:07:51.571Z"
+          "checkedAt": "2026-12-26T08:40:22.145Z",
+          "retryAt": "2026-12-26T08:55:22.145Z"
         }
       },
-      "captureAttemptAt": "2026-12-10T16:52:51.571Z",
+      "captureAttemptAt": "2026-12-26T08:40:22.145Z",
       "outcomeStatus": "awaiting-verification",
       "outcomeError": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401",
-      "outcomeRetryAt": "2026-12-10T17:22:51.571Z"
+      "outcomeRetryAt": "2026-12-26T09:10:22.145Z"
     },
     {
       "eventId": "2026-11-17-Retail",
@@ -133003,13 +133078,16 @@
       "sourceUrl": null,
       "missingFields": {
         "previous": {
-          "status": "awaiting-verification"
+          "status": "source-unavailable",
+          "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
         },
         "actual": {
-          "status": "awaiting-verification"
+          "status": "source-unavailable",
+          "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
         },
         "surprise": {
-          "status": "awaiting-verification"
+          "status": "source-unavailable",
+          "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
         }
       },
       "indexLevels": {
@@ -133054,14 +133132,14 @@
           "dayClose": "captured",
           "at15": "outside-index-session",
           "at60": "outside-index-session",
-          "checkedAt": "2026-12-11T05:07:15.987Z"
+          "checkedAt": "2026-12-26T08:40:22.145Z"
         },
         "sox": {
           "priorClose": "captured",
           "dayClose": "captured",
           "at15": "outside-index-session",
           "at60": "outside-index-session",
-          "checkedAt": "2026-12-11T05:07:15.987Z"
+          "checkedAt": "2026-12-26T08:40:22.145Z"
         }
       },
       "earningsCrossAssets": {
@@ -135111,10 +135189,10 @@
         ],
         "updatedAt": "2026-11-05"
       },
-      "captureAttemptAt": "2026-12-11T05:07:15.987Z",
+      "captureAttemptAt": "2026-12-26T08:40:22.145Z",
       "outcomeStatus": "awaiting-verification",
       "outcomeError": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401",
-      "outcomeRetryAt": "2026-12-11T05:37:15.987Z"
+      "outcomeRetryAt": "2026-12-26T09:10:22.145Z"
     },
     {
       "eventId": "2026-10-28-GOOGL Earnings",
@@ -139564,13 +139642,16 @@
       "sourceUrl": null,
       "missingFields": {
         "previous": {
-          "status": "awaiting-verification"
+          "status": "source-unavailable",
+          "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
         },
         "actual": {
-          "status": "awaiting-verification"
+          "status": "source-unavailable",
+          "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
         },
         "surprise": {
-          "status": "awaiting-verification"
+          "status": "source-unavailable",
+          "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
         }
       },
       "indexLevels": {
@@ -139609,22 +139690,22 @@
           "dayClose": "missing",
           "at15": "no-single-release-time",
           "at60": "no-single-release-time",
-          "checkedAt": "2026-12-11T05:07:15.987Z",
-          "retryAt": "2026-12-11T05:22:15.987Z"
+          "checkedAt": "2026-12-26T08:40:22.145Z",
+          "retryAt": "2026-12-26T08:55:22.145Z"
         },
         "sox": {
           "priorClose": "captured",
           "dayClose": "missing",
           "at15": "no-single-release-time",
           "at60": "no-single-release-time",
-          "checkedAt": "2026-12-11T05:07:15.987Z",
-          "retryAt": "2026-12-11T05:22:15.987Z"
+          "checkedAt": "2026-12-26T08:40:22.145Z",
+          "retryAt": "2026-12-26T08:55:22.145Z"
         }
       },
-      "captureAttemptAt": "2026-12-11T05:07:15.987Z",
+      "captureAttemptAt": "2026-12-26T08:40:22.145Z",
       "outcomeStatus": "awaiting-verification",
       "outcomeError": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401",
-      "outcomeRetryAt": "2026-12-11T05:37:15.987Z"
+      "outcomeRetryAt": "2026-12-26T09:10:22.145Z"
     },
     {
       "eventId": "2026-10-22-TREASURY OUTBOUND INVESTMENT NPRM",
@@ -140132,16 +140213,13 @@
       "sourceUrl": null,
       "missingFields": {
         "previous": {
-          "status": "source-unavailable",
-          "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
+          "status": "awaiting-verification"
         },
         "actual": {
-          "status": "source-unavailable",
-          "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
+          "status": "awaiting-verification"
         },
         "surprise": {
-          "status": "source-unavailable",
-          "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
+          "status": "awaiting-verification"
         }
       },
       "indexLevels": {
@@ -157242,16 +157320,13 @@
       "sourceUrl": null,
       "missingFields": {
         "previous": {
-          "status": "source-unavailable",
-          "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
+          "status": "awaiting-verification"
         },
         "actual": {
-          "status": "source-unavailable",
-          "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
+          "status": "awaiting-verification"
         },
         "surprise": {
-          "status": "source-unavailable",
-          "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
+          "status": "awaiting-verification"
         }
       },
       "indexLevels": {
@@ -157469,13 +157544,16 @@
       "sourceUrl": null,
       "missingFields": {
         "previous": {
-          "status": "awaiting-verification"
+          "status": "source-unavailable",
+          "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
         },
         "actual": {
-          "status": "awaiting-verification"
+          "status": "source-unavailable",
+          "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
         },
         "surprise": {
-          "status": "awaiting-verification"
+          "status": "source-unavailable",
+          "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
         }
       },
       "indexLevels": {
@@ -157520,20 +157598,20 @@
           "dayClose": "captured",
           "at15": "no-single-release-time",
           "at60": "no-single-release-time",
-          "checkedAt": "2026-12-11T05:07:15.987Z"
+          "checkedAt": "2026-12-26T08:40:22.145Z"
         },
         "sox": {
           "priorClose": "captured",
           "dayClose": "captured",
           "at15": "no-single-release-time",
           "at60": "no-single-release-time",
-          "checkedAt": "2026-12-11T05:07:15.987Z"
+          "checkedAt": "2026-12-26T08:40:22.145Z"
         }
       },
-      "captureAttemptAt": "2026-12-11T05:07:15.987Z",
+      "captureAttemptAt": "2026-12-26T08:40:22.145Z",
       "outcomeStatus": "awaiting-verification",
       "outcomeError": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401",
-      "outcomeRetryAt": "2026-12-11T05:37:15.987Z"
+      "outcomeRetryAt": "2026-12-26T09:10:22.145Z"
     },
     {
       "eventId": "2026-11-10-CHINA TARIFF STAY",
@@ -172409,16 +172487,13 @@
       "sourceUrl": null,
       "missingFields": {
         "previous": {
-          "status": "source-unavailable",
-          "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
+          "status": "awaiting-verification"
         },
         "actual": {
-          "status": "source-unavailable",
-          "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
+          "status": "awaiting-verification"
         },
         "surprise": {
-          "status": "source-unavailable",
-          "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
+          "status": "awaiting-verification"
         }
       },
       "indexLevels": {
@@ -172455,7 +172530,7 @@
         "nasdaq": {
           "priorClose": "captured",
           "dayClose": "missing",
-          "at15": "exact-bars-missing",
+          "at15": "missing",
           "at60": "outside-index-session",
           "checkedAt": "2026-12-25T22:55:58.428Z",
           "retryAt": "2026-12-25T23:10:58.428Z"
@@ -172463,7 +172538,7 @@
         "sox": {
           "priorClose": "captured",
           "dayClose": "missing",
-          "at15": "exact-bars-missing",
+          "at15": "missing",
           "at60": "outside-index-session",
           "checkedAt": "2026-12-25T22:55:58.428Z",
           "retryAt": "2026-12-25T23:10:58.428Z"
@@ -172656,13 +172731,16 @@
       "sourceUrl": null,
       "missingFields": {
         "previous": {
-          "status": "awaiting-verification"
+          "status": "source-unavailable",
+          "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
         },
         "actual": {
-          "status": "awaiting-verification"
+          "status": "source-unavailable",
+          "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
         },
         "surprise": {
-          "status": "awaiting-verification"
+          "status": "source-unavailable",
+          "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
         }
       },
       "indexLevels": {
@@ -172707,20 +172785,20 @@
           "dayClose": "captured",
           "at15": "no-single-release-time",
           "at60": "no-single-release-time",
-          "checkedAt": "2026-12-11T05:07:15.987Z"
+          "checkedAt": "2026-12-26T08:40:22.145Z"
         },
         "sox": {
           "priorClose": "captured",
           "dayClose": "captured",
           "at15": "no-single-release-time",
           "at60": "no-single-release-time",
-          "checkedAt": "2026-12-11T05:07:15.987Z"
+          "checkedAt": "2026-12-26T08:40:22.145Z"
         }
       },
-      "captureAttemptAt": "2026-12-11T05:07:15.987Z",
+      "captureAttemptAt": "2026-12-26T08:40:22.145Z",
       "outcomeStatus": "awaiting-verification",
       "outcomeError": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401",
-      "outcomeRetryAt": "2026-12-11T05:37:15.987Z"
+      "outcomeRetryAt": "2026-12-26T09:10:22.145Z"
     },
     {
       "eventId": "2026-11-25-301 CAPACITY PROPOSAL",
@@ -186884,16 +186962,13 @@
       "sourceUrl": null,
       "missingFields": {
         "previous": {
-          "status": "source-unavailable",
-          "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
+          "status": "awaiting-verification"
         },
         "actual": {
-          "status": "source-unavailable",
-          "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
+          "status": "awaiting-verification"
         },
         "surprise": {
-          "status": "source-unavailable",
-          "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
+          "status": "awaiting-verification"
         }
       },
       "indexLevels": {
@@ -186936,8 +187011,8 @@
         "nasdaq": {
           "priorClose": "captured",
           "dayClose": "captured",
-          "at15": "exact-bars-missing",
-          "at60": "exact-bars-missing",
+          "at15": "missing",
+          "at60": "missing",
           "checkedAt": "2026-12-25T22:55:58.428Z",
           "retryAt": "2026-12-25T23:10:58.428Z",
           "minuteRetryAt": "2026-12-11T16:52:51.571Z"
@@ -186945,8 +187020,8 @@
         "sox": {
           "priorClose": "captured",
           "dayClose": "captured",
-          "at15": "exact-bars-missing",
-          "at60": "exact-bars-missing",
+          "at15": "missing",
+          "at60": "missing",
           "checkedAt": "2026-12-25T22:55:58.428Z",
           "retryAt": "2026-12-25T23:10:58.428Z",
           "minuteRetryAt": "2026-12-11T16:52:51.571Z"
@@ -193374,6 +193449,106 @@
           "status": "awaiting-verification"
         }
       }
+    },
+    {
+      "eventId": "2026-12-28-UST 2Y",
+      "status": "pending",
+      "expected": "Treasury schedules this nominal note sale for December 28, settling December 31. Final offering terms control; no dependable auction-demand forecast is verified. Compare the result with the contemporaneous when-issued yield.",
+      "previous": null,
+      "actual": null,
+      "surprise": null,
+      "sourceUrl": null,
+      "missingFields": {
+        "previous": {
+          "status": "awaiting-verification"
+        },
+        "actual": {
+          "status": "awaiting-verification"
+        },
+        "surprise": {
+          "status": "awaiting-verification"
+        }
+      }
+    },
+    {
+      "eventId": "2026-12-28-UST 5Y",
+      "status": "pending",
+      "expected": "Treasury schedules this nominal note sale for December 28, settling December 31. Final offering terms control; no dependable auction-demand forecast is verified. Compare the result with the contemporaneous when-issued yield.",
+      "previous": null,
+      "actual": null,
+      "surprise": null,
+      "sourceUrl": null,
+      "missingFields": {
+        "previous": {
+          "status": "awaiting-verification"
+        },
+        "actual": {
+          "status": "awaiting-verification"
+        },
+        "surprise": {
+          "status": "awaiting-verification"
+        }
+      }
+    },
+    {
+      "eventId": "2026-12-30-UKRAINE NEW YEAR TRUCE",
+      "status": "pending",
+      "expected": "An agreed 48-hour pause is scheduled from 00:01 Moscow/Istanbul on December 31 to 00:01 on January 2. European leaders and Reuters corroborate the window. No dependable market-impact consensus or continuous ceasefire is established; the first holiday pause ended with renewed Kyiv missile reports.",
+      "previous": null,
+      "actual": null,
+      "surprise": null,
+      "sourceUrl": null,
+      "missingFields": {
+        "previous": {
+          "status": "awaiting-verification"
+        },
+        "actual": {
+          "status": "awaiting-verification"
+        },
+        "surprise": {
+          "status": "awaiting-verification"
+        }
+      }
+    },
+    {
+      "eventId": "2027-01-05-UKRAINE ORTHODOX TRUCE",
+      "status": "pending",
+      "expected": "An agreed 48-hour pause is scheduled from 00:01 Moscow/Istanbul on January 6 to 00:01 on January 8. European leaders and Reuters corroborate the window. No dependable market-impact consensus or continuous ceasefire is established; the first holiday pause ended with renewed Kyiv missile reports.",
+      "previous": null,
+      "actual": null,
+      "surprise": null,
+      "sourceUrl": null,
+      "missingFields": {
+        "previous": {
+          "status": "awaiting-verification"
+        },
+        "actual": {
+          "status": "awaiting-verification"
+        },
+        "surprise": {
+          "status": "awaiting-verification"
+        }
+      }
+    },
+    {
+      "eventId": "2027-03-26-GOOD FRIDAY CLOSE",
+      "status": "pending",
+      "expected": "Nasdaq confirms the March 26 full-day cash-equity closure. No directional market consensus follows from a holiday; derivatives, overseas trading and government release calendars require separate checks.",
+      "previous": null,
+      "actual": null,
+      "surprise": null,
+      "sourceUrl": null,
+      "missingFields": {
+        "previous": {
+          "status": "awaiting-verification"
+        },
+        "actual": {
+          "status": "awaiting-verification"
+        },
+        "surprise": {
+          "status": "awaiting-verification"
+        }
+      }
     }
   ],
   "earnings": {
@@ -194008,5 +194183,5 @@
       ]
     }
   },
-  "updatedAt": "2026-12-25T22:55:58.428Z"
+  "updatedAt": "2026-12-26T08:40:22.145Z"
 }
