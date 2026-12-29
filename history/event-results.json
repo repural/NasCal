@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "lastUpdated": "2026-12-28",
+  "lastUpdated": "2026-12-29",
   "datasetPurpose": "Append-only event outcomes for historical analysis and forecast calibration. Existing records should be corrected with an audit note, never silently overwritten. QQQ 15m and 1h measure price changes at exact release windows when available.",
   "analysisFields": {
     "eventKey": "Stable recurring event family used to compare like-for-like releases",
@@ -5500,6 +5500,105 @@
       "surpriseDirection": "unassessed",
       "nasdaqReactionDirection": "unverified",
       "dominantDriver": "nasdaq-good-friday-closure-2027",
+      "confounders": []
+    },
+    "2026-12-29-FAA CUBA AIRSPACE": {
+      "eventDate": "2026-12-29",
+      "eventKey": "faa-cuba-notam-a0060-26-expiry",
+      "eventType": "Political",
+      "importance": "High",
+      "timeET": "09:00",
+      "surpriseDirection": "unassessed",
+      "nasdaqReactionDirection": "unverified",
+      "dominantDriver": "faa-cuba-notam-a0060-26-expiry",
+      "confounders": []
+    },
+    "2026-12-29-CXMT DELISTING": {
+      "eventDate": "2026-12-29",
+      "eventKey": "cxmt-1260h-delisting-notice-publication",
+      "eventType": "Policy",
+      "importance": "High",
+      "timeET": "headline-driven",
+      "surpriseDirection": "unassessed",
+      "nasdaqReactionDirection": "unverified",
+      "dominantDriver": "cxmt-1260h-delisting-notice-publication",
+      "confounders": []
+    },
+    "2027-01-04-EASA CUBA ADVISORY": {
+      "eventDate": "2027-01-04",
+      "eventKey": "easa-cuba-czib-2026-10-validity",
+      "eventType": "Political",
+      "importance": "High",
+      "timeET": "headline-driven",
+      "surpriseDirection": "unassessed",
+      "nasdaqReactionDirection": "unverified",
+      "dominantDriver": "easa-cuba-czib-2026-10-validity",
+      "confounders": []
+    },
+    "2027-01-06-NVDA ANALYST QA": {
+      "eventDate": "2027-01-06",
+      "eventKey": "nvidia-2027-january-investor-analyst-qa",
+      "eventType": "Earnings",
+      "importance": "High",
+      "timeET": "11:30",
+      "surpriseDirection": "unassessed",
+      "nasdaqReactionDirection": "unverified",
+      "dominantDriver": "nvidia-2027-january-investor-analyst-qa",
+      "confounders": []
+    },
+    "2027-01-14-TSMC Earnings": {
+      "eventDate": "2027-01-14",
+      "eventKey": "tsmc-4q2026-earnings-call",
+      "eventType": "Earnings",
+      "importance": "Critical",
+      "timeET": "01:00",
+      "surpriseDirection": "unassessed",
+      "nasdaqReactionDirection": "unverified",
+      "dominantDriver": "tsmc-4q2026-earnings-call",
+      "confounders": []
+    },
+    "2027-01-31-BOJ SUMMARY": {
+      "eventDate": "2027-01-31",
+      "eventKey": "boj-jan2027-summary-of-opinions",
+      "eventType": "Rates",
+      "importance": "High",
+      "timeET": "18:50",
+      "surpriseDirection": "unassessed",
+      "nasdaqReactionDirection": "unverified",
+      "dominantDriver": "boj-jan2027-summary-of-opinions",
+      "confounders": []
+    },
+    "2027-03-23-BOJ MINUTES": {
+      "eventDate": "2027-03-23",
+      "eventKey": "boj-jan2027-minutes",
+      "eventType": "Rates",
+      "importance": "High",
+      "timeET": "19:50",
+      "surpriseDirection": "unassessed",
+      "nasdaqReactionDirection": "unverified",
+      "dominantDriver": "boj-jan2027-minutes",
+      "confounders": []
+    },
+    "2027-03-28-BOJ SUMMARY": {
+      "eventDate": "2027-03-28",
+      "eventKey": "boj-mar2027-summary-of-opinions",
+      "eventType": "Rates",
+      "importance": "High",
+      "timeET": "19:50",
+      "surpriseDirection": "unassessed",
+      "nasdaqReactionDirection": "unverified",
+      "dominantDriver": "boj-mar2027-summary-of-opinions",
+      "confounders": []
+    },
+    "2027-02-21-MEGASPEED MENTION": {
+      "eventDate": "2027-02-21",
+      "eventKey": "megaspeed-singapore-further-mention-feb2027",
+      "eventType": "Policy",
+      "importance": "High",
+      "timeET": "20:00",
+      "surpriseDirection": "unassessed",
+      "nasdaqReactionDirection": "unverified",
+      "dominantDriver": "megaspeed-singapore-further-mention-feb2027",
       "confounders": []
     }
   },
@@ -91830,13 +91929,16 @@
       "sourceUrl": null,
       "missingFields": {
         "previous": {
-          "status": "awaiting-verification"
+          "status": "source-unavailable",
+          "reason": "Official source HTTP 403; MarketWatch HTTP 401"
         },
         "actual": {
-          "status": "awaiting-verification"
+          "status": "source-unavailable",
+          "reason": "Official source HTTP 403; MarketWatch HTTP 401"
         },
         "surprise": {
-          "status": "awaiting-verification"
+          "status": "source-unavailable",
+          "reason": "Official source HTTP 403; MarketWatch HTTP 401"
         }
       },
       "indexLevels": {
@@ -91881,20 +91983,20 @@
           "dayClose": "captured",
           "at15": "outside-index-session",
           "at60": "outside-index-session",
-          "checkedAt": "2026-12-12T04:57:28.837Z"
+          "checkedAt": "2026-12-29T09:38:29.171Z"
         },
         "sox": {
           "priorClose": "captured",
           "dayClose": "captured",
           "at15": "outside-index-session",
           "at60": "outside-index-session",
-          "checkedAt": "2026-12-12T04:57:28.837Z"
+          "checkedAt": "2026-12-29T09:38:29.171Z"
         }
       },
-      "captureAttemptAt": "2026-12-12T04:57:28.837Z",
+      "captureAttemptAt": "2026-12-29T09:38:29.171Z",
       "outcomeStatus": "awaiting-verification",
       "outcomeError": "Official source HTTP 403; MarketWatch HTTP 401",
-      "outcomeRetryAt": "2026-12-12T05:27:28.837Z"
+      "outcomeRetryAt": "2026-12-29T10:08:29.171Z"
     },
     {
       "eventId": "2026-10-15-Retail",
@@ -92656,16 +92758,13 @@
       "sourceUrl": null,
       "missingFields": {
         "previous": {
-          "status": "source-unavailable",
-          "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
+          "status": "awaiting-verification"
         },
         "actual": {
-          "status": "source-unavailable",
-          "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
+          "status": "awaiting-verification"
         },
         "surprise": {
-          "status": "source-unavailable",
-          "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
+          "status": "awaiting-verification"
         }
       },
       "indexLevels": {
@@ -92927,16 +93026,13 @@
       "sourceUrl": null,
       "missingFields": {
         "previous": {
-          "status": "source-unavailable",
-          "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
+          "status": "awaiting-verification"
         },
         "actual": {
-          "status": "source-unavailable",
-          "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
+          "status": "awaiting-verification"
         },
         "surprise": {
-          "status": "source-unavailable",
-          "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
+          "status": "awaiting-verification"
         }
       },
       "indexLevels": {
@@ -95342,16 +95438,13 @@
       "sourceUrl": null,
       "missingFields": {
         "previous": {
-          "status": "source-unavailable",
-          "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
+          "status": "awaiting-verification"
         },
         "actual": {
-          "status": "source-unavailable",
-          "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
+          "status": "awaiting-verification"
         },
         "surprise": {
-          "status": "source-unavailable",
-          "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
+          "status": "awaiting-verification"
         }
       },
       "indexLevels": {
@@ -96198,6 +96291,36 @@
         },
         "surprise": {
           "status": "awaiting-verification"
+        }
+      },
+      "indexLevels": {
+        "nasdaq": {
+          "priorClose": null,
+          "beforeRelease": null,
+          "at15": null,
+          "at60": null,
+          "dayClose": null
+        },
+        "sox": {
+          "priorClose": null,
+          "beforeRelease": null,
+          "at15": null,
+          "at60": null,
+          "dayClose": null
+        }
+      },
+      "capture": {
+        "nasdaq": {
+          "priorClose": "missing",
+          "dayClose": "pending",
+          "at15": "pending",
+          "at60": "pending"
+        },
+        "sox": {
+          "priorClose": "missing",
+          "dayClose": "pending",
+          "at15": "pending",
+          "at60": "pending"
         }
       }
     },
@@ -100601,16 +100724,13 @@
       "sourceUrl": null,
       "missingFields": {
         "previous": {
-          "status": "source-unavailable",
-          "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
+          "status": "awaiting-verification"
         },
         "actual": {
-          "status": "source-unavailable",
-          "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
+          "status": "awaiting-verification"
         },
         "surprise": {
-          "status": "source-unavailable",
-          "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
+          "status": "awaiting-verification"
         }
       },
       "earningsCrossAssets": {
@@ -109172,16 +109292,13 @@
       "sourceUrl": null,
       "missingFields": {
         "previous": {
-          "status": "source-unavailable",
-          "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
+          "status": "awaiting-verification"
         },
         "actual": {
-          "status": "source-unavailable",
-          "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
+          "status": "awaiting-verification"
         },
         "surprise": {
-          "status": "source-unavailable",
-          "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
+          "status": "awaiting-verification"
         }
       },
       "earningsCrossAssets": {
@@ -113839,13 +113956,16 @@
       "sourceUrl": null,
       "missingFields": {
         "previous": {
-          "status": "awaiting-verification"
+          "status": "source-unavailable",
+          "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
         },
         "actual": {
-          "status": "awaiting-verification"
+          "status": "source-unavailable",
+          "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
         },
         "surprise": {
-          "status": "awaiting-verification"
+          "status": "source-unavailable",
+          "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
         }
       },
       "indexLevels": {
@@ -113890,20 +114010,20 @@
           "dayClose": "captured",
           "at15": "outside-index-session",
           "at60": "outside-index-session",
-          "checkedAt": "2026-12-12T04:57:28.837Z"
+          "checkedAt": "2026-12-29T09:38:29.171Z"
         },
         "sox": {
           "priorClose": "captured",
           "dayClose": "captured",
           "at15": "outside-index-session",
           "at60": "outside-index-session",
-          "checkedAt": "2026-12-12T04:57:28.837Z"
+          "checkedAt": "2026-12-29T09:38:29.171Z"
         }
       },
-      "captureAttemptAt": "2026-12-12T04:57:28.837Z",
+      "captureAttemptAt": "2026-12-29T09:38:29.171Z",
       "outcomeStatus": "awaiting-verification",
       "outcomeError": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401",
-      "outcomeRetryAt": "2026-12-12T05:27:28.837Z"
+      "outcomeRetryAt": "2026-12-29T10:08:29.171Z"
     },
     {
       "eventId": "2026-10-22-CLAIMS",
@@ -117686,13 +117806,16 @@
       "sourceUrl": null,
       "missingFields": {
         "previous": {
-          "status": "awaiting-verification"
+          "status": "source-unavailable",
+          "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
         },
         "actual": {
-          "status": "awaiting-verification"
+          "status": "source-unavailable",
+          "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
         },
         "surprise": {
-          "status": "awaiting-verification"
+          "status": "source-unavailable",
+          "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
         }
       },
       "indexLevels": {
@@ -117737,20 +117860,20 @@
           "dayClose": "captured",
           "at15": "no-single-release-time",
           "at60": "no-single-release-time",
-          "checkedAt": "2026-12-12T04:57:28.837Z"
+          "checkedAt": "2026-12-29T09:38:29.171Z"
         },
         "sox": {
           "priorClose": "captured",
           "dayClose": "captured",
           "at15": "no-single-release-time",
           "at60": "no-single-release-time",
-          "checkedAt": "2026-12-12T04:57:28.837Z"
+          "checkedAt": "2026-12-29T09:38:29.171Z"
         }
       },
-      "captureAttemptAt": "2026-12-12T04:57:28.837Z",
+      "captureAttemptAt": "2026-12-29T09:38:29.171Z",
       "outcomeStatus": "awaiting-verification",
       "outcomeError": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401",
-      "outcomeRetryAt": "2026-12-12T05:27:28.837Z"
+      "outcomeRetryAt": "2026-12-29T10:08:29.171Z"
     },
     {
       "eventId": "2026-10-18-RUSSIA SANCTIONS DEADLINE",
@@ -117762,13 +117885,16 @@
       "sourceUrl": null,
       "missingFields": {
         "previous": {
-          "status": "awaiting-verification"
+          "status": "source-unavailable",
+          "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
         },
         "actual": {
-          "status": "awaiting-verification"
+          "status": "source-unavailable",
+          "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
         },
         "surprise": {
-          "status": "awaiting-verification"
+          "status": "source-unavailable",
+          "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
         }
       },
       "indexLevels": {
@@ -117807,22 +117933,22 @@
           "dayClose": "missing",
           "at15": "no-single-release-time",
           "at60": "no-single-release-time",
-          "checkedAt": "2026-12-12T04:57:28.837Z",
-          "retryAt": "2026-12-12T05:12:28.837Z"
+          "checkedAt": "2026-12-29T09:38:29.171Z",
+          "retryAt": "2026-12-29T09:53:29.171Z"
         },
         "sox": {
           "priorClose": "captured",
           "dayClose": "missing",
           "at15": "no-single-release-time",
           "at60": "no-single-release-time",
-          "checkedAt": "2026-12-12T04:57:28.837Z",
-          "retryAt": "2026-12-12T05:12:28.837Z"
+          "checkedAt": "2026-12-29T09:38:29.171Z",
+          "retryAt": "2026-12-29T09:53:29.171Z"
         }
       },
-      "captureAttemptAt": "2026-12-12T04:57:28.837Z",
+      "captureAttemptAt": "2026-12-29T09:38:29.171Z",
       "outcomeStatus": "awaiting-verification",
       "outcomeError": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401",
-      "outcomeRetryAt": "2026-12-12T05:27:28.837Z"
+      "outcomeRetryAt": "2026-12-29T10:08:29.171Z"
     },
     {
       "eventId": "2027-01-13-CPI",
@@ -154176,16 +154302,13 @@
       "sourceUrl": null,
       "missingFields": {
         "previous": {
-          "status": "source-unavailable",
-          "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
+          "status": "awaiting-verification"
         },
         "actual": {
-          "status": "source-unavailable",
-          "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
+          "status": "awaiting-verification"
         },
         "surprise": {
-          "status": "source-unavailable",
-          "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
+          "status": "awaiting-verification"
         }
       },
       "indexLevels": {
@@ -162426,13 +162549,16 @@
       "sourceUrl": null,
       "missingFields": {
         "previous": {
-          "status": "awaiting-verification"
+          "status": "source-unavailable",
+          "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
         },
         "actual": {
-          "status": "awaiting-verification"
+          "status": "source-unavailable",
+          "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
         },
         "surprise": {
-          "status": "awaiting-verification"
+          "status": "source-unavailable",
+          "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
         }
       },
       "indexLevels": {
@@ -162477,20 +162603,20 @@
           "dayClose": "captured",
           "at15": "no-single-release-time",
           "at60": "no-single-release-time",
-          "checkedAt": "2026-12-12T04:57:28.837Z"
+          "checkedAt": "2026-12-29T09:38:29.171Z"
         },
         "sox": {
           "priorClose": "captured",
           "dayClose": "captured",
           "at15": "no-single-release-time",
           "at60": "no-single-release-time",
-          "checkedAt": "2026-12-12T04:57:28.837Z"
+          "checkedAt": "2026-12-29T09:38:29.171Z"
         }
       },
-      "captureAttemptAt": "2026-12-12T04:57:28.837Z",
+      "captureAttemptAt": "2026-12-29T09:38:29.171Z",
       "outcomeStatus": "awaiting-verification",
       "outcomeError": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401",
-      "outcomeRetryAt": "2026-12-12T05:27:28.837Z"
+      "outcomeRetryAt": "2026-12-29T10:08:29.171Z"
     },
     {
       "eventId": "2026-11-20-EU UK SUMMIT",
@@ -172908,16 +173034,13 @@
       "sourceUrl": null,
       "missingFields": {
         "previous": {
-          "status": "source-unavailable",
-          "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
+          "status": "awaiting-verification"
         },
         "actual": {
-          "status": "source-unavailable",
-          "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
+          "status": "awaiting-verification"
         },
         "surprise": {
-          "status": "source-unavailable",
-          "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
+          "status": "awaiting-verification"
         }
       },
       "indexLevels": {
@@ -172987,16 +173110,13 @@
       "sourceUrl": null,
       "missingFields": {
         "previous": {
-          "status": "source-unavailable",
-          "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
+          "status": "awaiting-verification"
         },
         "actual": {
-          "status": "source-unavailable",
-          "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
+          "status": "awaiting-verification"
         },
         "surprise": {
-          "status": "source-unavailable",
-          "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
+          "status": "awaiting-verification"
         }
       },
       "indexLevels": {
@@ -193809,6 +193929,269 @@
           "status": "awaiting-verification"
         }
       }
+    },
+    {
+      "eventId": "2026-12-29-FAA CUBA AIRSPACE",
+      "status": "pending",
+      "expected": "The current FAA emergency notice prohibits covered operations in Habana FIR until December 29 at 14:00 UTC. Reopening or an extension is not confirmed. No dependable market-impact consensus exists.",
+      "previous": null,
+      "actual": null,
+      "surprise": null,
+      "sourceUrl": null,
+      "missingFields": {
+        "previous": {
+          "status": "awaiting-verification"
+        },
+        "actual": {
+          "status": "awaiting-verification"
+        },
+        "surprise": {
+          "status": "awaiting-verification"
+        }
+      },
+      "indexLevels": {
+        "nasdaq": {
+          "priorClose": null,
+          "beforeRelease": null,
+          "at15": null,
+          "at60": null,
+          "dayClose": null
+        },
+        "sox": {
+          "priorClose": null,
+          "beforeRelease": null,
+          "at15": null,
+          "at60": null,
+          "dayClose": null
+        }
+      },
+      "capture": {
+        "nasdaq": {
+          "priorClose": "missing",
+          "dayClose": "pending",
+          "at15": "pending",
+          "at60": "pending"
+        },
+        "sox": {
+          "priorClose": "missing",
+          "dayClose": "pending",
+          "at15": "pending",
+          "at60": "pending"
+        }
+      }
+    },
+    {
+      "eventId": "2026-12-29-CXMT DELISTING",
+      "status": "pending",
+      "expected": "DoD has decided to remove CXMT from the Section1260H list in response to the cited appeals ruling. The notice is scheduled for publication today and allows future relisting. No dependable earnings-impact consensus is verified.",
+      "previous": null,
+      "actual": null,
+      "surprise": null,
+      "sourceUrl": null,
+      "missingFields": {
+        "previous": {
+          "status": "source-unavailable",
+          "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
+        },
+        "actual": {
+          "status": "source-unavailable",
+          "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
+        },
+        "surprise": {
+          "status": "source-unavailable",
+          "reason": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401"
+        }
+      },
+      "indexLevels": {
+        "nasdaq": {
+          "priorClose": {
+            "date": "2026-12-28",
+            "value": 25090.63047132032
+          },
+          "beforeRelease": null,
+          "at15": null,
+          "at60": null,
+          "dayClose": null,
+          "sourceUrl": "https://massive.com/docs/rest/indices/aggregates/custom-bars",
+          "releaseTimeET": "headline-driven",
+          "releaseLabel": "cxmt-1260h-delisting-notice-publication",
+          "intradayStatus": "awaiting-minute-bars"
+        },
+        "sox": {
+          "priorClose": {
+            "date": "2026-12-28",
+            "value": 9825.0742193937
+          },
+          "beforeRelease": null,
+          "at15": null,
+          "at60": null,
+          "dayClose": null,
+          "sourceUrl": "https://massive.com/docs/rest/indices/aggregates/custom-bars",
+          "releaseTimeET": "headline-driven",
+          "releaseLabel": "cxmt-1260h-delisting-notice-publication",
+          "intradayStatus": "awaiting-minute-bars"
+        }
+      },
+      "capture": {
+        "nasdaq": {
+          "priorClose": "captured",
+          "dayClose": "pending",
+          "at15": "no-single-release-time",
+          "at60": "no-single-release-time",
+          "checkedAt": "2026-12-29T09:38:29.171Z"
+        },
+        "sox": {
+          "priorClose": "captured",
+          "dayClose": "pending",
+          "at15": "no-single-release-time",
+          "at60": "no-single-release-time",
+          "checkedAt": "2026-12-29T09:38:29.171Z"
+        }
+      },
+      "captureAttemptAt": "2026-12-29T09:38:29.171Z",
+      "outcomeStatus": "awaiting-verification",
+      "outcomeError": "Official outcome requires researched review; no deterministic adapter for this event.; MarketWatch HTTP 401",
+      "outcomeRetryAt": "2026-12-29T10:08:29.171Z"
+    },
+    {
+      "eventId": "2027-01-04-EASA CUBA ADVISORY",
+      "status": "pending",
+      "expected": "EASA recommends covered operators avoid Habana FIR at all altitudes; the active bulletin is valid until January4 unless reviewed earlier. No assured reopening or market-impact consensus is established.",
+      "previous": null,
+      "actual": null,
+      "surprise": null,
+      "sourceUrl": null,
+      "missingFields": {
+        "previous": {
+          "status": "awaiting-verification"
+        },
+        "actual": {
+          "status": "awaiting-verification"
+        },
+        "surprise": {
+          "status": "awaiting-verification"
+        }
+      }
+    },
+    {
+      "eventId": "2027-01-06-NVDA ANALYST QA",
+      "status": "pending",
+      "expected": "Nvidia confirms a live analyst Q&A, separate from its not-yet-confirmed next earnings date. No dependable event-specific forecast or promised new guidance is verified; export legislation and the newly charged Megaspeed case remain central context.",
+      "previous": null,
+      "actual": null,
+      "surprise": null,
+      "sourceUrl": null,
+      "missingFields": {
+        "previous": {
+          "status": "awaiting-verification"
+        },
+        "actual": {
+          "status": "awaiting-verification"
+        },
+        "surprise": {
+          "status": "awaiting-verification"
+        }
+      }
+    },
+    {
+      "eventId": "2027-01-14-TSMC Earnings",
+      "status": "pending",
+      "expected": "TSMC confirms the January14 conference. October15 company Q4 guidance is revenue US$52.3–54.3b, gross margin65–67% and operating margin56.5–58.5%; these are management ranges, not a fresh analyst poll. No dependable current consensus is verified.",
+      "previous": null,
+      "actual": null,
+      "surprise": null,
+      "sourceUrl": null,
+      "missingFields": {
+        "previous": {
+          "status": "awaiting-verification"
+        },
+        "actual": {
+          "status": "awaiting-verification"
+        },
+        "surprise": {
+          "status": "awaiting-verification"
+        }
+      }
+    },
+    {
+      "eventId": "2027-01-31-BOJ SUMMARY",
+      "status": "pending",
+      "expected": "The official schedule confirms this Summary of Opinions for the January21–22 meeting. No dependable content consensus exists. The current policy baseline is1.50%; intervening decisions will supersede it. December opinions highlight yen-related inflation alongside consumption and market risks.",
+      "previous": null,
+      "actual": null,
+      "surprise": null,
+      "sourceUrl": null,
+      "missingFields": {
+        "previous": {
+          "status": "awaiting-verification"
+        },
+        "actual": {
+          "status": "awaiting-verification"
+        },
+        "surprise": {
+          "status": "awaiting-verification"
+        }
+      }
+    },
+    {
+      "eventId": "2027-03-23-BOJ MINUTES",
+      "status": "pending",
+      "expected": "The official schedule confirms this full minutes for the January21–22 meeting. No dependable content consensus exists. The current policy baseline is1.50%; intervening decisions will supersede it. December opinions highlight yen-related inflation alongside consumption and market risks.",
+      "previous": null,
+      "actual": null,
+      "surprise": null,
+      "sourceUrl": null,
+      "missingFields": {
+        "previous": {
+          "status": "awaiting-verification"
+        },
+        "actual": {
+          "status": "awaiting-verification"
+        },
+        "surprise": {
+          "status": "awaiting-verification"
+        }
+      }
+    },
+    {
+      "eventId": "2027-03-28-BOJ SUMMARY",
+      "status": "pending",
+      "expected": "The official schedule confirms this Summary of Opinions for the March17–18 meeting. No dependable content consensus exists. The current policy baseline is1.50%; intervening decisions will supersede it. December opinions highlight yen-related inflation alongside consumption and market risks.",
+      "previous": null,
+      "actual": null,
+      "surprise": null,
+      "sourceUrl": null,
+      "missingFields": {
+        "previous": {
+          "status": "awaiting-verification"
+        },
+        "actual": {
+          "status": "awaiting-verification"
+        },
+        "surprise": {
+          "status": "awaiting-verification"
+        }
+      }
+    },
+    {
+      "eventId": "2027-02-21-MEGASPEED MENTION",
+      "status": "pending",
+      "expected": "The court confirms a further mention, after two criminal-proceeds charges concerning alleged transfers of576 Nvidia-equipped servers valued aroundUS$161.84m. No conviction, verdict date or dependable outcome consensus is established.",
+      "previous": null,
+      "actual": null,
+      "surprise": null,
+      "sourceUrl": null,
+      "missingFields": {
+        "previous": {
+          "status": "awaiting-verification"
+        },
+        "actual": {
+          "status": "awaiting-verification"
+        },
+        "surprise": {
+          "status": "awaiting-verification"
+        }
+      }
     }
   ],
   "earnings": {
@@ -194443,5 +194826,5 @@
       ]
     }
   },
-  "updatedAt": "2026-12-29T04:06:15.833Z"
+  "updatedAt": "2026-12-29T09:38:29.171Z"
 }
